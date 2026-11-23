@@ -109,7 +109,15 @@ window.BLAGUES = [
   { a: 'f', q: "Ma montre connectée m'a félicité pour mes 10 000 pas de la matinée.", r: "Je cherchais juste mes clés." },
   { a: 'f', q: "Cette année, j'ai voulu un sapin vraiment écolo.", r: "Le vendeur m'a donné une graine et m'a dit de revenir dans dix ans." },
   { a: 'f', q: "Le groupe des parents de la classe affiche 147 messages non lus.", r: "La question de départ, c'était : « Il y a école demain ? »" },
-  { a: 'f', q: "Un sandwich entre dans un bar.", r: "Le serveur lui dit : « Désolé, ici, on ne sert pas à manger. »" }
+  { a: 'f', q: "Un sandwich entre dans un bar.", r: "Le serveur lui dit : « Désolé, ici, on ne sert pas à manger. »" },
+  { a: 'p', q: "Quel est le légume préféré du bonhomme de neige ?", r: "La carotte, parce qu'elle lui va comme un nez !" },
+  { a: 'm', q: "Pourquoi les flocons de neige ne se disputent jamais ?", r: "Parce qu'ils sont tous très cool !" },
+  { a: 'g', q: "Quel est le comble pour un sapin de Noël ?", r: "D'avoir les boules avant les fêtes !" },
+  { a: 'f', q: "J'ai acheté les chocolats de Noël en avance cette année.", r: "Du coup, je dois retourner en acheter." },
+  { a: 'f', q: "Pourquoi les calendriers sont-ils toujours stressés ?", r: "Parce que leurs jours sont comptés." },
+  { a: 'f', q: "Pourquoi le Père Noël est-il si doué en informatique ?", r: "Parce qu'il sait toujours qui a été sage, grâce aux cookies." },
+  { a: 'f', q: "L'ordinateur m'a dit que mon mot de passe « 123456 » était trop faible.", r: "Alors j'ai mis « 1234567 ». On ne m'arrête plus." },
+  { a: 'f', q: "Ma voiture fait un drôle de bruit quand je freine.", r: "Le garagiste m'a rassuré : « C'est normal, c'est le bruit de la facture qui arrive. »" }
 ];
 
 window.DEVINETTES = [
@@ -138,7 +146,10 @@ window.DEVINETTES = [
   { a: 'g', q: "Je peux être cassée sans être touchée, donnée sans être reçue. Qui suis-je ?", r: "Une promesse" },
   { a: 'g', q: "Plus il y en a, moins tu vois. Qu'est-ce que c'est ?", r: "L'obscurité" },
   { a: 'g', q: "Qu'est-ce qui voyage partout dans le monde en restant dans son coin ?", r: "Un timbre" },
-  { a: 'g', q: "Je commence par un E, je finis par un E, et je ne contiens souvent qu'une seule lettre. Qui suis-je ?", r: "Une enveloppe" }
+  { a: 'g', q: "Je commence par un E, je finis par un E, et je ne contiens souvent qu'une seule lettre. Qui suis-je ?", r: "Une enveloppe" },
+  { a: 'p', q: "Je suis orange, je pousse dans la terre et les lapins me croquent. Qui suis-je ?", r: "La carotte" },
+  { a: 'm', q: "Je suis ronde, je brille accrochée au sapin, mais si je tombe, je peux me casser. Qui suis-je ?", r: "Une boule de Noël" },
+  { a: 'g', q: "Plus tu en fais, plus tu en laisses derrière toi. Que sont-ils ?", r: "Des pas" }
 ];
 
 window.ENIGMES = [
@@ -158,7 +169,9 @@ window.ENIGMES = [
   { a: 'g', q: "Quel est le prochain nombre : 2, 4, 8, 16, … ?", r: "32 : on double à chaque fois." },
   { a: 'g', q: "Deux pères et deux fils vont à la pêche. Chacun attrape un poisson, il y en a 3 au total. Comment ?", r: "Ils sont trois : un grand-père, son fils et son petit-fils." },
   { a: 'g', q: "Un escargot monte un mur de 10 m : 3 m le jour, il redescend de 2 m la nuit. En combien de jours arrive-t-il en haut ?", r: "8 jours : le 8e jour il atteint 10 m en journée et n'a plus à redescendre." },
-  { a: 'g', q: "Dans un tiroir tout noir, il y a 10 chaussettes rouges et 10 chaussettes bleues. Combien dois-tu en prendre au minimum pour être sûr d'avoir deux chaussettes de la même couleur ?", r: "3 : avec 3 chaussettes et seulement 2 couleurs, deux sont forcément pareilles." }
+  { a: 'g', q: "Dans un tiroir tout noir, il y a 10 chaussettes rouges et 10 chaussettes bleues. Combien dois-tu en prendre au minimum pour être sûr d'avoir deux chaussettes de la même couleur ?", r: "3 : avec 3 chaussettes et seulement 2 couleurs, deux sont forcément pareilles." },
+  { a: 'm', q: "Pour faire un bonhomme de neige, il faut 3 boules de neige. Combien de boules faut-il pour faire 4 bonshommes ?", r: "12 boules : 3 + 3 + 3 + 3 = 12." },
+  { a: 'g', q: "Dans une famille, chaque enfant a au moins un frère et au moins une sœur. Combien d'enfants y a-t-il au minimum ?", r: "4 enfants : 2 garçons et 2 filles. Chaque garçon a un frère et des sœurs, chaque fille a une sœur et des frères." }
 ];
 
 window.QUIZ = [
@@ -201,5 +214,8 @@ window.QUIZ = [
   { a: 'f', q: "À partir de quel âge peut-on donner du miel à un bébé ?", o: ["6 mois", "1 an", "3 mois"], r: 1 },
   { a: 'f', q: "Quel numéro appeler en France pour une urgence médicale ?", o: ["15", "17", "19"], r: 0 },
   { a: 'f', q: "Quel numéro européen fonctionne dans tous les pays de l'Union ?", o: ["112", "911", "100"], r: 0 },
-  { a: 'f', q: "Combien de dents de lait un enfant a-t-il en général à 3 ans ?", o: ["10", "20", "28"], r: 1 }
+  { a: 'f', q: "Combien de dents de lait un enfant a-t-il en général à 3 ans ?", o: ["10", "20", "28"], r: 1 },
+  { a: 'p', q: "Quels animaux tirent le traîneau du Père Noël ?", o: ["Les rennes", "Les vaches", "Les lapins"], r: 0 },
+  { a: 'm', q: "Quel jour fête-t-on la Saint-Nicolas ?", o: ["Le 6 décembre", "Le 25 décembre", "Le 1er janvier"], r: 0 },
+  { a: 'g', q: "Combien de dimanches compte la période de l'Avent, avant Noël ?", o: ["2", "4", "6"], r: 1 }
 ];

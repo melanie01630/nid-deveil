@@ -171,5 +171,35 @@ window.HISTOIRES = [
     "Pendant tout l'hiver, le club des tricoteurs s'est retrouvé chaque samedi. Ils ont apporté des dizaines de bonnets et d'écharpes à l'accueil de jour pour les personnes sans abri, à l'autre bout de la ville.",
     "Et chaque matin, rue des Tilleuls, la statue du petit chien portait un nouveau bonnet. À l'intérieur, il y avait toujours un minuscule nœud de laine bleue. Mais maintenant, tout le monde savait ce qu'il voulait dire."
   ],
-  q: "À ton avis, pourquoi Monsieur Kowalski ne voulait-il pas que l'on sache que c'était lui ? Et toi, qu'est-ce que tu pourrais faire pour les gens qui ont froid en hiver ?" }
+  q: "À ton avis, pourquoi Monsieur Kowalski ne voulait-il pas que l'on sache que c'était lui ? Et toi, qu'est-ce que tu pourrais faire pour les gens qui ont froid en hiver ?" },
+  { t: "Les bottes rouges de Yaya", a: '2-4', e: '👢', m: 3,
+  d: "Il a neigé toute la nuit : Yaya sort avec ses bottes rouges toutes neuves, qui font un drôle de bruit.",
+  p: [
+    "Ce matin, Yaya regarde par la fenêtre. Tout est blanc ! Il a neigé toute la nuit.",
+    "Vite, Yaya met son manteau et ses bottes rouges toutes neuves.",
+    "Dehors, Yaya fait un pas. Cric ! Encore un pas. Crac ! « Mes bottes chantent ! » dit Yaya en riant.",
+    "Cric, crac. Yaya se retourne. Dans la neige, il y a ses traces.",
+    "Tiens, des toutes petites traces en forme d'étoile. C'est un oiseau ! Cui cui !",
+    "Plus loin, des traces rondes. C'est Mousse, le chat des voisins. Miaou ! Brrr, la neige, c'est froid !",
+    "Et voilà de grandes, grandes traces. C'est papa, avec une carotte ! « On fait un bonhomme de neige ? »",
+    "Yaya roule une petite boule. Papa roule une grosse boule. Hop, l'une sur l'autre ! Une carotte pour le nez, deux cailloux pour les yeux.",
+    "Le bonhomme de neige sourit. Et les bottes rouges de Yaya chantent encore, jusqu'à la maison : cric, crac, cric, crac."
+  ],
+  q: "Quel bruit font les bottes de Yaya dans la neige ? Et toi, à quoi ressemblent tes traces quand tu marches ?" },
+  { t: "Le calendrier des petits bonheurs", a: '6-8', e: '🗓️', m: 5,
+  d: "Cette année, le calendrier de l'Avent de Tiago n'a pas de chocolats, mais des missions secrètes. Il est d'abord très déçu…",
+  p: [
+    "Le 1er décembre, Tiago s'est levé d'un bond. Dans la cuisine, maman avait accroché un calendrier de l'Avent fait maison : vingt-quatre petites enveloppes sur une ficelle.",
+    "Tiago a ouvert la première enveloppe. Il s'attendait à un chocolat. À la place, il a trouvé un papier plié en quatre. Dessus, maman avait écrit : « Mission du jour : fais rire quelqu'un. »",
+    "« C'est tout ? » a demandé Tiago, la bouche toute triste. « Même pas un bonbon ? » Maman a souri. « Cette année, c'est un calendrier des petits bonheurs. Tu verras bien. »",
+    "Tiago a boudé jusqu'à l'école. Mais à la récréation, il a vu Nour, assise toute seule sur un banc. Elle était nouvelle et ne connaissait personne. Tiago s'est souvenu de sa mission. Il lui a raconté sa meilleure blague de fantôme. Nour a éclaté de rire. Le lendemain, elle jouait au loup avec toute la bande.",
+    "Le 2 décembre, la mission disait : « Dessine quelque chose pour une personne que tu aimes. » Tiago a dessiné un sapin plein de boules pour Mamie Rosa, qui habitait loin. Au téléphone, Mamie avait la voix toute émue. « Je l'ai accroché au-dessus de mon lit ! »",
+    "Les jours passaient. Tiago a aidé le gardien à ramasser les feuilles. Il a laissé sa place sur le canapé à sa petite sœur Inaya. Un soir, il a même rangé sa chambre sans qu'on le lui demande !",
+    "Peu à peu, Tiago s'est rendu compte d'une chose bizarre. Chaque fois qu'il faisait un petit bonheur pour quelqu'un, il avait chaud dans le ventre. Comme avec un chocolat chaud, mais en mieux.",
+    "Le 23 décembre, la mission était : « Écris un mot gentil et glisse-le sous une porte de l'immeuble. » Tiago a choisi la porte de Monsieur Haddad, le voisin du troisième, qui ne parlait jamais à personne. Il a écrit : « Joyeux Noël, Monsieur Haddad. Vous avez un très beau chapeau. »",
+    "Le 24 au matin, quand Tiago a ouvert la dernière enveloppe, il n'y avait pas de mission. Il y avait seulement : « Va voir sur le palier. »",
+    "Devant la porte, il y avait une boîte en fer. Dedans, des biscuits à la cannelle encore tièdes et un petit mot tremblé : « Merci pour ton message, jeune homme. Personne ne m'avait écrit depuis longtemps. Ces biscuits sont la recette de ma femme. Viens donc goûter avec ta famille cet après-midi. »",
+    "L'après-midi, chez Monsieur Haddad, il y avait des rires et des histoires de son pays. En rentrant, Tiago a pris maman par la main. « L'année prochaine, je pourrai faire le calendrier pour toi ? »"
+  ],
+  q: "Quelle mission de Tiago aimerais-tu faire toi aussi ? Quel petit bonheur pourrais-tu offrir à quelqu'un cette semaine ?" }
 ];

@@ -18,6 +18,7 @@ Object.assign(window.ECOLE, {
     "Quelle figure de style : « Il est fort comme un lion » ?|Comparaison;Métaphore;Personnification|« Comme » introduit une comparaison.",
     "Combien de syllabes dans un alexandrin ?|12;10;8|L'alexandrin est un vers de 12 syllabes.",
     "Quel est le passé composé de « ils descendent l'escalier » ?|ils ont descendu l'escalier;ils sont descendus l'escalier;ils ont descendus l'escalier|Avec un COD, descendre se conjugue avec avoir.",
+    "Quelle est la nature du mot « rapidement » ?|Un adverbe;Un adjectif;Un verbe|Beaucoup de mots en -ment formés à partir d'un adjectif sont des adverbes.",
   ],
   ma: [
     "Quelle est la somme des angles d'un triangle ?|180°;360°;90°|Dans tout triangle, les trois angles font 180°.",
@@ -28,6 +29,7 @@ Object.assign(window.ECOLE, {
     "Quel est le périmètre d'un cercle de diamètre 10 cm (π ≈ 3,14) ?|31,4 cm;78,5 cm;15,7 cm|Périmètre = π × diamètre ≈ 31,4 cm.",
     "Quel est le quotient de 84 par 7 ?|12;14;11|7 × 12 = 84, donc 84 ÷ 7 = 12.",
     "Combien vaut 0,1 × 45 ?|4,5;0,45;45,1|Multiplier par 0,1, c'est diviser par 10 : 45 ÷ 10 = 4,5.",
+    "Quel est le périmètre d'un rectangle de 8 cm sur 3 cm ?|22 cm;24 cm;11 cm|Périmètre = 2 × (8 + 3) = 22 cm.",
   ],
   sci: [
     "Quelle est l'unité de base du vivant ?|La cellule;L'atome;L'organe|Tous les êtres vivants sont faits de cellules.",
@@ -40,6 +42,7 @@ Object.assign(window.ECOLE, {
     "Quelle source d'énergie est renouvelable ?|Le soleil;Le gaz naturel;Le pétrole|Le soleil ne s'épuisera pas à notre échelle.",
     "Les êtres vivants sont classés selon…|les caractères qu'ils partagent;leur couleur;leur taille|On regroupe ceux qui ont des attributs communs (vertèbres, poils…).",
     "Quel est le rôle des racines ?|Puiser l'eau et les sels minéraux;Faire des fleurs;Capter la lumière|Les racines fixent la plante et puisent l'eau.",
+    "Comment appelle-t-on un animal qui mange des végétaux et des animaux ?|Un omnivore;Un herbivore;Un carnivore|L'omnivore a un régime varié, comme le sanglier ou l'être humain.",
   ],
   hg: [
     "Dans quelle région du monde sont apparues les premières écritures ?|En Mésopotamie;En Amérique;En Australie|Vers 3300 avant J.-C., en Mésopotamie (l'Irak actuel).",
@@ -92,6 +95,7 @@ Object.assign(window.ECOLE, {
     "Dans un parallélogramme, les côtés opposés sont…|parallèles et de même longueur;perpendiculaires;toujours différents|C'est la définition du parallélogramme.",
     "Combien vaut 5 - 9 ?|-4;4;-14|On part de 5 et on recule de 9 : on arrive à -4.",
     "Quelle est la moyenne de 8, 12 et 16 ?|12;36;10|On additionne puis on divise par le nombre de valeurs : 36 ÷ 3 = 12.",
+    "Quelle est l'aire d'un disque de rayon 3 cm (π ≈ 3,14) ?|28,26 cm²;18,84 cm²;9,42 cm²|Aire = π × r × r = 3,14 × 3 × 3 = 28,26 cm².",
   ],
   sci: [
     "Quel organe permet les échanges de gaz chez l'humain ?|Les poumons;L'estomac;Le foie|Dans les alvéoles des poumons, le sang prend le dioxygène.",
@@ -116,6 +120,7 @@ Object.assign(window.ECOLE, {
     "Quel continent est le plus peuplé ?|L'Asie;L'Afrique;L'Europe|Environ 60 % de l'humanité vit en Asie.",
     "Qu'est-ce que la transition énergétique ?|Passer à des énergies moins polluantes;Augmenter le pétrole;Fermer les écoles|Elle vise à réduire les énergies fossiles.",
     "Quel empire avait pour capitale Constantinople ?|L'Empire byzantin;L'Empire romain d'Occident;L'Empire aztèque|Constantinople est l'actuelle Istanbul.",
+    "Quel roi de France signe l'édit de Nantes en 1598 ?|Henri IV;Louis XIV;François Ier|L'édit de Nantes accorde aux protestants la liberté de culte, avec des limites.",
   ],
   en: [
     "Complète : Yesterday, she ___ to the cinema.|went;goes;go|Prétérit de go : went.",
@@ -168,6 +173,7 @@ Object.assign(window.ECOLE, {
     "Qu'est-ce qu'un séisme ?|Un tremblement de terre;Une tempête;Une éruption|Il est dû au mouvement des plaques tectoniques.",
     "Où se forment les cellules sexuelles chez la femme ?|Dans les ovaires;Dans le cœur;Dans l'estomac|Les ovaires produisent les ovules.",
     "Quelle est l'unité de la masse volumique dans le système international ?|kg/m³;m/s;N|Masse ÷ volume.",
+    "Quelle est la plus grande planète du système solaire ?|Jupiter;Saturne;Neptune|Jupiter est une planète géante gazeuse, bien plus grosse que la Terre.",
   ],
   hg: [
     "Qu'est-ce que les Lumières au XVIIIe siècle ?|Un mouvement d'idées qui défend la raison et la liberté;L'invention de l'électricité;Une guerre|Voltaire, Rousseau et Diderot en sont des figures.",
@@ -192,6 +198,7 @@ Object.assign(window.ECOLE, {
     "Que veut dire « She has been working for two hours » ?|Elle travaille depuis deux heures;Elle a travaillé il y a deux heures;Elle travaillera deux heures|Present perfect continu = depuis.",
     "Complète : This is the girl ___ won the race.|who;which;what|Who pour une personne.",
     "Que veut dire « to look forward to » ?|Avoir hâte de;Regarder devant;Chercher|I'm looking forward to the holidays.",
+    "Complète : I ___ TV when the phone rang.|was watching;am watching;watch|Le prétérit en be + -ing décrit une action en cours dans le passé.",
   ],
 },
 '3e': {
@@ -220,6 +227,7 @@ Object.assign(window.ECOLE, {
     "Un prix augmente de 10 % puis baisse de 10 %. Il est…|plus bas qu'au départ;égal;plus haut|×1,1 puis ×0,9 = ×0,99.",
     "Quelles sont les solutions de l'équation x² = 25 ?|x = 5 ou x = -5;x = 5 seulement;x = 12,5|5 × 5 = 25 et (-5) × (-5) = 25 : il y a deux solutions.",
     "Quel est le plus grand diviseur commun de 12 et 18 ?|6;3;36|Les diviseurs communs de 12 et 18 sont 1, 2, 3 et 6. Le plus grand est 6.",
+    "Quelle est l'écriture scientifique de 45 000 ?|4,5 × 10⁴;45 × 10³;4,5 × 10³|En écriture scientifique, le premier nombre est entre 1 et 10 : 4,5 × 10 000.",
   ],
   sci: [
     "Qu'est-ce que l'ADN ?|La molécule qui porte l'information génétique;Une protéine du muscle;Un sucre|L'ADN se trouve dans le noyau des cellules.",
@@ -244,6 +252,7 @@ Object.assign(window.ECOLE, {
     "Pour combien de temps le président de la République est-il élu ?|5 ans;7 ans;4 ans|Le quinquennat existe depuis 2002.",
     "Qu'est-ce que la laïcité ?|La séparation des religions et de l'État;L'interdiction des religions;Une religion d'État|Loi de 1905 : l'État est neutre, chacun croit ou ne croit pas.",
     "Combien d'États membres compte l'ONU ?|193;27;50|L'ONU a été créée en 1945.",
+    "En quelle année est signé le traité de Rome qui crée la Communauté économique européenne ?|1957;1945;1992|En 1957, six pays dont la France signent le traité de Rome.",
   ],
   en: [
     "Complète : If I were rich, I ___ travel the world.|would;will;am|Condition imaginaire : if + prétérit, would + verbe.",

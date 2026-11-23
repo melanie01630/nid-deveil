@@ -35,6 +35,7 @@ Object.assign(window.CULTURE, {
     "Quelle est la capitale de la France ?|Paris;Lyon;Nice|Paris, avec la tour Eiffel !",
     "Quel grand monument de Paris est en fer ?|La tour Eiffel;Le château de Versailles;Le mont Blanc|La tour Eiffel a été construite en 1889.",
     "Où va-t-on faire de la luge en hiver ?|À la montagne 🏔️;À la plage 🏖️;Dans le désert 🏜️|En hiver, il y a de la neige à la montagne.",
+    "Qu'est-ce qui entoure une île ?|De l'eau 🌊;Des montagnes 🏔️;Une forêt 🌲|Une île est une terre entourée d'eau de tous les côtés.",
   ],
   cine: [
     "Quel animal est Bambi ?|Un faon (petit cerf) 🦌;Un lapin;Un ours|Bambi est un jeune cerf dans le dessin animé de Disney.",
@@ -52,6 +53,8 @@ Object.assign(window.CULTURE, {
     "Quel instrument a des cordes et se joue en pinçant ?|La guitare 🎸;La trompette;Le tambour|On pince les cordes de la guitare.",
     "Quel instrument fait « boum boum » quand on tape dessus ?|Le tambour 🥁;La flûte;Le violon 🎻|On tape sur le tambour avec les mains ou des baguettes.",
     "Quelle chanson chante-t-on à quelqu'un pour sa fête ?|Joyeux anniversaire 🎂;Frère Jacques;Au clair de la lune|On la chante avant de souffler les bougies du gâteau.",
+    "Qu'est-ce qui fait « ding ding » quand on l'agite, à Noël ?|Une clochette 🔔;Une cuillère;Un ballon 🎈|La clochette fait un joli son qui tinte.",
+    "Comment s'appelle un groupe de personnes qui chantent ensemble ?|Une chorale 🎶;Une équipe de foot ⚽;Un troupeau 🐑|Dans une chorale, tout le monde chante ensemble.",
   ],
   sport: [
     "Avec quoi joue-t-on au football ?|Un ballon ⚽;Une raquette;Un vélo|On tape dans le ballon avec les pieds.",
@@ -60,6 +63,7 @@ Object.assign(window.CULTURE, {
     "Combien de roues a un vélo ?|2;3;4|Un vélo a deux roues.",
     "Dans quel sport glisse-t-on sur la glace avec des patins ?|Le patinage ⛸️;Le tennis 🎾;Le judo|Les patins ont une lame en dessous pour glisser sur la glace.",
     "Avec quoi frappe-t-on la balle au tennis ?|Une raquette 🎾;Une batte;Le pied|Au tennis, on renvoie la balle par-dessus le filet avec une raquette.",
+    "Avec quoi joue-t-on au tennis ?|Une raquette et une balle 🎾;Un ballon et un panier;Un bâton et un palet|Au tennis, on frappe la balle avec une raquette.",
   ],
   cuis: [
     "Avec quoi fait-on les frites ?|Des pommes de terre 🥔;Des pommes;Des carottes|Les frites sont faites avec des pommes de terre.",
@@ -68,6 +72,7 @@ Object.assign(window.CULTURE, {
     "Avec quoi fait-on le pain ?|De la farine;Du chocolat;Du fromage|Le boulanger fait le pain avec de la farine, de l'eau, du sel et de la levure.",
     "Quel légume est vert et ressemble à un petit arbre ?|Le brocoli 🥦;La carotte;La tomate|Le brocoli ressemble à un petit arbre.",
     "Avec quel fruit fait-on le jus d'orange ?|L'orange 🍊;La fraise 🍓;La banane 🍌|On presse l'orange pour faire sortir son jus.",
+    "Avec quel fruit fait-on la compote la plus connue ?|La pomme 🍎;La tomate 🍅;Le citron 🍋|La compote de pommes est la plus connue des compotes.",
   ],
   hist: [
     "Quels gros animaux vivaient il y a très, très longtemps ?|Les dinosaures 🦕;Les chats;Les poules|Les dinosaures ont disparu bien avant les humains.",
@@ -75,6 +80,11 @@ Object.assign(window.CULTURE, {
     "Qui porte une couronne ?|Le roi et la reine 👑;Le facteur;Le boulanger|La couronne est le symbole des rois et des reines.",
     "Avec quoi écrivait-on autrefois, en trempant une plume ?|De l'encre ✒️;Du lait 🥛;De la confiture|On trempait la plume dans un petit pot d'encre appelé encrier.",
     "Avant les voitures, quel animal tirait souvent les charrettes ?|Le cheval 🐴;Le chat 🐱;Le lapin 🐰|Les chevaux tiraient les charrettes et les calèches.",
+    "Avec quoi les hommes préhistoriques se réchauffaient-ils ?|Avec le feu 🔥;Avec un radiateur;Avec une couverture chauffante|Les hommes préhistoriques ont appris à faire du feu pour se chauffer et cuire.",
+  ],
+  art: [
+    "Avec quoi le peintre étale-t-il la peinture sur son tableau ? 🎨|Avec un pinceau 🖌️;Avec une fourchette 🍴;Avec une cuillère 🥄|Le peintre trempe son pinceau dans la peinture.",
+    "Quelle couleur obtient-on en mélangeant du rouge et du jaune ?|L'orange 🟠;Le bleu 🔵;Le vert 🟢|Rouge et jaune mélangés donnent de l'orange.",
   ],
 },
 '7-9': {
@@ -87,6 +97,7 @@ Object.assign(window.CULTURE, {
     "Que fête-t-on le 14 juillet en France ?|La fête nationale;Noël;Le Nouvel An|On se souvient de la prise de la Bastille en 1789.",
     "Quel peuple a construit le Colisée ?|Les Romains;Les Grecs;Les Gaulois|Le Colisée est à Rome, en Italie.",
     "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?|1969;1789;2000|Neil Armstrong a posé le pied sur la Lune le 21 juillet 1969 (heure française).",
+    "Pour quel grand événement la tour Eiffel a-t-elle été construite à Paris, en 1889 ?|L'Exposition universelle;Les Jeux olympiques;La Coupe du monde|La tour Eiffel a été construite pour l'Exposition universelle de 1889.",
   ],
   perso: [
     "Qui a été le premier homme à marcher sur la Lune ?|Neil Armstrong;Thomas Pesquet;Christophe Colomb|C'était pendant la mission Apollo 11, en 1969.",
@@ -131,6 +142,7 @@ Object.assign(window.CULTURE, {
     "Quelle planète a de grands anneaux bien visibles ?|Saturne;Mercure;La Terre|Les anneaux de Saturne sont faits de glace et de roche.",
     "À combien de degrés l'eau gèle-t-elle ?|0 °C;100 °C;20 °C|L'eau gèle à 0 °C et bout à 100 °C.",
     "Que fabrique une plante grâce au soleil ?|Sa nourriture et de l'oxygène;Du chocolat;De l'électricité|C'est la photosynthèse.",
+    "Quel organe nous sert à respirer ?|Les poumons;L'estomac;Les reins|Les poumons font entrer l'air et donnent l'oxygène au sang.",
   ],
   cine: [
     "Dans « Le Roi Lion », comment s'appelle le lionceau ?|Simba;Nemo;Dumbo|Simba est le fils de Mufasa.",
@@ -150,6 +162,8 @@ Object.assign(window.CULTURE, {
     "Quel instrument est le plus grand de l'orchestre parmi ceux-ci ?|La contrebasse;Le violon;La flûte|La contrebasse est plus grande qu'un adulte !",
     "Quel instrument a des touches et un soufflet qu'on ouvre et qu'on ferme ?|L'accordéon;La trompette;La harpe|En ouvrant et en fermant le soufflet, l'air fait chanter l'accordéon.",
     "Comment appelle-t-on un groupe de deux musiciens ?|Un duo;Un trio;Un quatuor|Deux, c'est un duo. Trois, un trio. Quatre, un quatuor.",
+    "Quel instrument en cuivre a trois pistons ?|La trompette;La flûte;Le violon|On souffle dans la trompette et on appuie sur les pistons pour changer de note.",
+    "Comment appelle-t-on la personne qui dirige un orchestre avec une baguette ?|Le chef d'orchestre;Le capitaine;L'arbitre|Le chef d'orchestre donne le rythme et le départ aux musiciens.",
   ],
   sport: [
     "Combien de joueurs par équipe sur le terrain au football ?|11;5;7|Dix joueurs et un gardien.",
@@ -169,6 +183,8 @@ Object.assign(window.CULTURE, {
     "De quel pays viennent les sushis ?|Le Japon;L'Italie;Le Brésil|Les sushis sont faits de riz et souvent de poisson.",
     "Quel gâteau en forme de bûche mange-t-on souvent à Noël en France ?|La bûche de Noël;La galette des rois;Le fraisier|La galette des rois se mange plutôt en janvier.",
     "Avec quel fruit fabrique-t-on le cidre ?|La pomme;La banane;La cerise|Le cidre est fait avec du jus de pomme. On en fait beaucoup en Normandie et en Bretagne.",
+    "De quel pays viennent les tacos ?|Le Mexique;Le Japon;La Norvège|Les tacos sont des galettes de maïs garnies, une spécialité du Mexique.",
+    "Avec quel fruit séché fait-on les pruneaux ?|La prune;Le raisin;La figue|Le pruneau est une prune séchée. Ceux d'Agen sont très connus.",
   ],
   art: [
     "Qui a peint « La Nuit étoilée » ?|Vincent van Gogh;Léonard de Vinci;Picasso|Van Gogh l'a peinte en 1889.",
@@ -177,6 +193,8 @@ Object.assign(window.CULTURE, {
     "Dans « Le Petit Prince », que demande le petit prince au pilote ?|Dessine-moi un mouton;Donne-moi un gâteau;Emmène-moi à la plage|C'est la phrase la plus célèbre du livre.",
     "Quelle couleur obtient-on en mélangeant du bleu et du jaune ?|Le vert;Le violet;L'orange|Le bleu et le jaune sont deux couleurs primaires. Ensemble, elles font du vert.",
     "Comment s'appelle un tableau qui représente le visage d'une personne ?|Un portrait;Un paysage;Une nature morte|Un paysage montre la nature, une nature morte montre des objets ou des fruits.",
+    "Comment s'appelle une histoire courte, souvent avec des animaux, qui se termine par une morale ?|Une fable;Une recette;Une chanson|Les fables de Jean de La Fontaine sont les plus célèbres en France.",
+    "Comment s'appelle la personne qui écrit des livres ?|Un écrivain;Un imprimeur;Un bibliothécaire|L'écrivain invente l'histoire, l'imprimeur fabrique le livre, le bibliothécaire le prête.",
   ],
   lang: [
     "Quel est le contraire de « grand » ?|Petit;Gros;Haut|Grand et petit sont des contraires.",
@@ -185,6 +203,8 @@ Object.assign(window.CULTURE, {
     "Combien de lettres dans l'alphabet français ?|26;24;30|De A à Z, il y a 26 lettres.",
     "Que veut dire « avoir la tête dans les nuages » ?|Être distrait, rêvasser;Être très grand;Avoir froid aux oreilles|On pense à autre chose et on n'écoute plus ce qui se passe.",
     "Quel est le féminin de « roi » ?|Reine;Princesse;Duchesse|Le roi et la reine. Le féminin de prince est princesse.",
+    "Que veut dire « avoir une faim de loup » ?|Avoir très faim;Avoir peur du loup;Ne pas avoir faim du tout|On le dit quand on a tellement faim qu'on mangerait tout.",
+    "Quel est le pluriel de « un œil » ?|Des yeux;Des œils;Des œuils|C'est un pluriel irrégulier : un œil, des yeux.",
   ],
 },
 '10-12': {
@@ -250,6 +270,7 @@ Object.assign(window.CULTURE, {
     "Qu'est-ce qui provoque les marées ?|L'attraction de la Lune;Le vent;Les poissons|La Lune (et un peu le Soleil) attire les océans.",
     "Quel est l'organe le plus grand du corps humain ?|La peau;Le cœur;Le foie|La peau couvre environ 2 m² chez un adulte.",
     "Quelle est la vitesse du son dans l'air, environ ?|340 m/s;3 m/s;300 000 km/s|C'est pour cela qu'on voit l'éclair avant d'entendre le tonnerre.",
+    "Combien de cavités compte le cœur humain ?|4;2;6|Le cœur a deux oreillettes et deux ventricules.",
   ],
   cine: [
     "Quel jeune sorcier a une cicatrice en forme d'éclair ?|Harry Potter;Percy Jackson;Merlin|Il étudie à Poudlard.",
@@ -270,6 +291,8 @@ Object.assign(window.CULTURE, {
     "Quel chanteur est surnommé le « roi de la pop » ?|Michael Jackson;Elvis Presley;Stromae|Son album « Thriller » est l'un des plus vendus au monde.",
     "Quel compositeur a écrit l'opéra « La Flûte enchantée » ?|Mozart;Beethoven;Bach|Mozart l'a créé à Vienne en 1791, quelques semaines avant sa mort.",
     "Combien de lignes compte une portée de musique ?|5;4;7|Les notes s'écrivent sur les 5 lignes de la portée et entre elles.",
+    "Quel compositeur français a écrit le célèbre « Boléro » ?|Maurice Ravel;Claude Debussy;Frédéric Chopin|Maurice Ravel a composé le Boléro en 1928.",
+    "Combien de musiciens y a-t-il dans un quatuor ?|4;3;5|Un quatuor réunit quatre musiciens, un trio trois, un quintette cinq.",
   ],
   sport: [
     "Combien de temps dure un match de football sans prolongation ?|90 minutes;60 minutes;120 minutes|Deux mi-temps de 45 minutes.",
@@ -280,6 +303,7 @@ Object.assign(window.CULTURE, {
     "Quel nageur français a remporté 4 médailles d'or aux JO de Paris 2024 ?|Léon Marchand;Florent Manaudou;Teddy Riner|Il a été l'une des grandes stars de ces Jeux.",
     "Au bowling, comment s'appelle le lancer qui renverse toutes les quilles d'un coup ?|Un strike;Un smash;Un ace|Il y a 10 quilles à faire tomber.",
     "Comment s'appelle la course de voile autour du monde, en solitaire et sans escale, qui part des Sables-d'Olonne ?|Le Vendée Globe;Le Dakar;La Transat Jacques Vabre|Les marins naviguent seuls pendant environ deux à trois mois.",
+    "Combien de joueurs une équipe de handball a-t-elle sur le terrain, gardien compris ?|7;6;11|Au handball, il y a 6 joueurs de champ et 1 gardien.",
   ],
   cuis: [
     "De quel pays vient le couscous ?|Du Maghreb (Afrique du Nord);Du Japon;De Suède|Il est inscrit au patrimoine immatériel de l'Unesco depuis 2020.",
@@ -289,6 +313,8 @@ Object.assign(window.CULTURE, {
     "Quelle céréale est l'aliment de base de la moitié de l'humanité ?|Le riz;L'avoine;Le seigle|Le riz est surtout cultivé en Asie.",
     "Quel fromage met-on sur une pizza Margherita ?|La mozzarella;Le roquefort;Le comté|Tomate, mozzarella et basilic : les couleurs du drapeau italien.",
     "De quelle plante vient la vanille ?|D'une orchidée;D'un palmier;D'un cactus|Les gousses de vanille sont les fruits d'une orchidée grimpante.",
+    "Quel ingrédient fait gonfler la pâte à pain ?|La levure;Le sel;Le sucre glace|La levure produit du gaz qui fait lever la pâte.",
+    "Avec quoi fabrique-t-on le beurre ?|Avec la crème du lait;Avec de l'huile d'olive;Avec du sucre|On bat la crème du lait jusqu'à ce qu'elle devienne du beurre.",
   ],
   art: [
     "Qui a écrit « Les Misérables » ?|Victor Hugo;Émile Zola;Molière|Publié en 1862, avec Jean Valjean et Cosette.",
@@ -297,6 +323,8 @@ Object.assign(window.CULTURE, {
     "Quel peintre a peint les « Nymphéas » ?|Claude Monet;Van Gogh;Picasso|Il les peignait dans son jardin de Giverny.",
     "Qui a écrit « Le Bourgeois gentilhomme » ?|Molière;Racine;Corneille|Une comédie de 1670.",
     "Qui a écrit « Les Trois Mousquetaires » ?|Alexandre Dumas;Victor Hugo;Jules Verne|D'Artagnan rejoint Athos, Porthos et Aramis.",
+    "Quel écrivain a créé le détective Sherlock Holmes ?|Arthur Conan Doyle;Agatha Christie;Edgar Allan Poe|Arthur Conan Doyle, un écrivain écossais, publie la première enquête en 1887.",
+    "Qui a écrit les histoires du « Petit Nicolas », dessinées par Sempé ?|René Goscinny;Hergé;Albert Uderzo|René Goscinny, aussi scénariste d'Astérix, a écrit les aventures du Petit Nicolas.",
   ],
   lang: [
     "Que signifie « poser un lapin » ?|Ne pas venir à un rendez-vous;Offrir un lapin;Faire un câlin|Une expression familière bien connue.",
@@ -305,6 +333,8 @@ Object.assign(window.CULTURE, {
     "Quel mot est un palindrome (il se lit pareil dans les deux sens) ?|Kayak;Bateau;Canoë|K-A-Y-A-K, de gauche à droite ou de droite à gauche.",
     "Que signifie « tomber dans les pommes » ?|S'évanouir;Adorer les fruits;Glisser dans un verger|On perd connaissance quelques instants.",
     "Quel est le pluriel de « un cheval » ?|Des chevaux;Des chevals;Des chevaus|La plupart des noms en -al font leur pluriel en -aux.",
+    "Que veut dire « avoir un poil dans la main » ?|Être paresseux;Avoir besoin d'un rasoir;Être très fort|On le dit de quelqu'un qui n'aime pas faire d'efforts.",
+    "Quel est le contraire de « généreux » ?|Avare;Gentil;Riche|Une personne avare n'aime pas partager ni dépenser.",
   ],
 },
 });

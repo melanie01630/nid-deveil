@@ -43,6 +43,7 @@ ps: {
     "Avec quoi voit-on ?|Les yeux 👀;Les oreilles 👂;La bouche 👄|On voit avec les yeux.",
     "Que boit le bébé ?|Du lait 🍼;Du café ☕;De la soupe 🍲|Le bébé boit du lait.",
     "Quand fait-il nuit ?|Le soir, quand on va dormir 🌙;Le midi;Au goûter|La nuit arrive le soir.",
+    "Quand il neige, de quelle couleur est la neige ?|Blanche ❄️;Rouge 🔴;Verte 🟢|La neige est blanche comme du coton.",
   ],
 },
 ms: {
@@ -72,6 +73,7 @@ ms: {
     "Combien de doigts sur une main ?|5;4;10|On a 5 doigts sur une main.",
     "Qu'est-ce qui vient ensuite ? 🔴 🔵 🔴 🔵 🔴 …|🔵;🔴;🟢|Rouge, bleu, rouge, bleu… après rouge vient bleu.",
     "Quel nombre vient après 5 ?|6;4;7|On compte : 4, 5, 6. Après 5 vient 6.",
+    "Combien y a-t-il de 🎁 ?  🎁 🎁 🎁 🎁 🎁|5;4;6|On compte en montrant du doigt : un, deux, trois, quatre, cinq.",
   ],
   monde: [
     "Quelle saison arrive après l'hiver ?|Le printemps 🌷;L'été ☀️;L'automne 🍂|Hiver, printemps, été, automne.",
@@ -102,6 +104,7 @@ gs: {
     "Quel est le contraire de « ouvert » ?|Fermé;Grand;Plein|Une porte est ouverte ou fermée.",
     "Quel mot est un fruit ?|La cerise 🍒;La carotte 🥕;Le pain 🥖|La cerise est un fruit.",
     "Quel mot range-t-on avec « chaise, table, lit » ?|Armoire;Pomme;Chien|Ce sont tous des meubles.",
+    "Quel mot commence par le même son que « sapin » 🎄 ?|Soleil ☀️;Lapin 🐰;Maison 🏠|Sapin et soleil commencent tous les deux par le son [s].",
   ],
   ma: [
     "Combien font 2 + 1 ?  🍬🍬 + 🍬|3;2;4|Deux bonbons et encore un, ça fait 3.",
@@ -147,6 +150,7 @@ cp: {
     "Combien de mots dans « Je mange une pomme » ?|4;3;5|Je / mange / une / pomme : 4 mots.",
     "Quel mot rime avec « train » ?|Lapin;Bateau;Fleur|Train et lapin finissent par [in].",
     "Range dans l'ordre alphabétique : quel mot vient en premier ?|ane;chat;zèbre|A vient avant C et Z.",
+    "Quel mot contient le son [oi] ?|Étoile;Tasse;Moto|Dans « étoile », on entend [oi] comme dans « roi ».",
   ],
   ma: [
     "Combien de dizaines dans 30 ?|3;30;0|30, c'est 3 paquets de 10.",
@@ -157,6 +161,8 @@ cp: {
     "Quel est le double de 4 ?|8;6;4|Le double, c'est deux fois : 4 + 4 = 8.",
     "Combien font 7 + 3 ?|10;9;11|7 + 3 = 10 : c'est un complément à 10 à connaître par cœur.",
     "Quel nombre vient juste avant 20 ?|19;21;10|On compte : 18, 19, 20. Juste avant 20, il y a 19.",
+    "Combien font 10 + 5 ?|15;14;16|Une dizaine et cinq unités, ça fait 15.",
+    "Quel nombre vient juste après 29 ?|30;28;31|Après 29, on passe à la dizaine suivante : 30.",
   ],
   monde: [
     "Combien y a-t-il de saisons dans une année ?|4;2;12|Printemps, été, automne, hiver : 4 saisons.",
@@ -197,6 +203,7 @@ ce1: {
     "« m » devant m, b, p : quel mot est juste ?|une pompe;une ponpe;une pomp|Devant p, on écrit m : pompe, jambe, ombre.",
     "Quel est le contraire de « rapide » ?|lent;fort;léger|Le contraire de rapide, c'est lent.",
     "Quel mot est un synonyme de « content » ?|heureux;triste;fâché|Content et heureux veulent dire presque la même chose.",
+    "Quel est le pluriel de « un cadeau » ?|Des cadeaux;Des cadeaus;Des cadeau|Les noms en -eau prennent un x au pluriel.",
   ],
   ma: [
     "Combien de centimètres dans 1 mètre ?|100;10;1 000|1 m = 100 cm.",
@@ -207,6 +214,7 @@ ce1: {
     "Quel nombre a 4 dizaines et 7 unités ?|47;74;11|4 dizaines = 40, plus 7 unités = 47.",
     "Combien font 36 + 20 ?|56;38;54|On ajoute 2 dizaines : 3 dizaines + 2 dizaines = 5 dizaines, donc 56.",
     "Quel est le double de 15 ?|30;25;20|Le double, c'est deux fois le nombre : 15 + 15 = 30.",
+    "Combien font 45 - 10 ?|35;55;44|On enlève une dizaine : 45 - 10 = 35.",
   ],
   monde: [
     "À quel état est l'eau dans un glaçon ?|Solide;Liquide;Gazeux|La glace est de l'eau à l'état solide.",
@@ -229,6 +237,7 @@ ce1: {
     "Quel est le nombre « five » ?|5;4;15|Five = 5.",
     "Que veut dire « blue » ?|Bleu;Blanc;Brun|Blue = bleu.",
     "Comment dit-on « lundi » ?|Monday;Sunday;Friday|Monday = lundi.",
+    "Que veut dire « Merry Christmas » ?|Joyeux Noël;Bonne année;Joyeux anniversaire|On dit « Merry Christmas » pour souhaiter un joyeux Noël.",
   ],
 },
 ce2: {
@@ -247,6 +256,7 @@ ce2: {
     "Quel mot appartient à la famille de « terre » ?|terrain;tête;tard|Terrain, terrestre, enterrer… viennent de terre.",
     "Quel est le préfixe de « refaire » ?|re-;faire;-re|Re- veut dire « à nouveau ».",
     "Dans un dictionnaire, quel mot vient en premier ?|bateau;bonbon;boule|On compare la 2e lettre : a avant o.",
+    "Conjugue « avoir » à l'imparfait avec « nous ».|Nous avions;Nous avons;Nous aurons|À l'imparfait : j'avais, tu avais, il avait, nous avions.",
   ],
   ma: [
     "Combien de minutes dans 1 heure ?|60;100;30|1 heure = 60 minutes.",
@@ -257,6 +267,7 @@ ce2: {
     "Un angle droit ressemble au coin…|d'une feuille;d'une assiette;d'un ballon|Le coin d'une feuille forme un angle droit.",
     "Combien font 7 × 8 ?|56;54;48|Dans la table de 7 (ou de 8) : 7 × 8 = 56.",
     "Combien de jours y a-t-il au mois de décembre ?|31;30;28|Décembre a 31 jours. On peut le vérifier en comptant sur les bosses des poings.",
+    "Combien font 6 × 9 ?|54;56;45|6 × 9 = 54. Astuce : 6 × 10 = 60, moins 6, ça fait 54.",
   ],
   monde: [
     "Qu'est-ce qu'un herbivore ?|Un animal qui mange des plantes;Un animal qui mange de la viande;Une plante|Herbivore : qui mange de l'herbe et des plantes.",
@@ -269,6 +280,7 @@ ce2: {
     "Quelle est la plus haute montagne d'Europe de l'Ouest ?|Le mont Blanc;Le Puy de Dôme;Le mont Ventoux|Le mont Blanc dépasse 4 800 m.",
     "Qu'est-ce qu'une frise chronologique ?|Une ligne qui range les événements dans le temps;Une carte;Un dessin d'animal|Elle montre ce qui s'est passé avant et après.",
     "Les dinosaures ont-ils vécu en même temps que les humains ?|Non, bien avant;Oui;Seulement en France|Les dinosaures ont disparu il y a environ 66 millions d'années, bien avant les humains.",
+    "Dans quel état est l'eau quand elle gèle ?|Solide;Liquide;Gazeux|La glace, c'est de l'eau à l'état solide. L'eau gèle à 0 °C.",
   ],
   en: [
     "Que veut dire « I like pizza » ?|J'aime la pizza;Je mange une pizza;Je n'aime pas la pizza|I like = j'aime.",
@@ -297,6 +309,7 @@ cm1: {
     "Quelle phrase est interrogative ?|Viens-tu demain ?;Viens demain.;Tu viens demain.|Une phrase interrogative pose une question et finit par « ? ».",
     "Quel est l'infinitif de « nous buvions » ?|boire;buver;bouvoir|Buvions vient du verbe boire.",
     "Accorde : « Les filles sont ……… » (parti)|parties;parti;partis|Avec être, le participe passé s'accorde : féminin pluriel.",
+    "Conjugue « finir » au futur avec « tu ».|Tu finiras;Tu finissais;Tu finis|Au futur : je finirai, tu finiras, il finira.",
   ],
   ma: [
     "Combien vaut 1/2 de 30 ?|15;10;60|Prendre la moitié, c'est diviser par 2.",
@@ -307,6 +320,7 @@ cm1: {
     "Combien de côtés a un hexagone ?|6;5;8|Hexa veut dire six.",
     "Combien font 125 × 4 ?|500;400;525|4 fois 100 = 400 et 4 fois 25 = 100, donc 400 + 100 = 500.",
     "Quel est le reste de la division de 17 par 5 ?|2;3;1|17 = 5 × 3 + 2 : le quotient est 3 et le reste est 2.",
+    "Combien vaut 1/4 de 20 ?|5;4;10|On partage 20 en 4 parts égales : 20 ÷ 4 = 5.",
   ],
   monde: [
     "De quoi sont composés les aliments qui construisent les muscles ?|Des protéines;Des sucres rapides;De l'eau seulement|Viande, poisson, œufs, légumineuses apportent des protéines.",
@@ -327,6 +341,7 @@ cm1: {
     "Qu'est-ce qu'un château fort au Moyen Âge ?|Une forteresse pour se protéger;Un palais de vacances;Une église|Le seigneur et ses habitants s'y protégeaient des attaques.",
     "Combien la France compte-t-elle de régions en métropole ?|13;22;101|Depuis 2016, la France métropolitaine compte 13 régions.",
     "Qui dirige une commune ?|Le maire;Le président;Le préfet|Le maire est élu par le conseil municipal.",
+    "Au Moyen Âge, comment appelle-t-on les paysans qui ne sont pas libres et dépendent d'un seigneur ?|Les serfs;Les chevaliers;Les vassaux|Les serfs sont attachés à la terre du seigneur et ne peuvent pas la quitter.",
   ],
   en: [
     "Que veut dire « I can swim » ?|Je sais nager;Je veux nager;Je nage pas|Can = savoir / pouvoir.",
@@ -365,6 +380,7 @@ cm2: {
     "Quel est le diamètre d'un cercle de rayon 4 cm ?|8 cm;4 cm;2 cm|Diamètre = 2 × rayon.",
     "Combien font 3,5 + 2,75 ?|6,25;5,80;6,15|On aligne les virgules : 3,50 + 2,75 = 6,25.",
     "Combien de minutes y a-t-il dans 2 heures et demie ?|150 minutes;250 minutes;130 minutes|2 heures = 120 minutes, plus une demi-heure = 30 minutes, donc 150 minutes.",
+    "Combien font 0,5 × 12 ?|6;0,6;60|Multiplier par 0,5, c'est prendre la moitié : 12 ÷ 2 = 6.",
   ],
   monde: [
     "Quel organe filtre le sang ?|Les reins;Les poumons;L'estomac|Les reins filtrent le sang et fabriquent l'urine.",
@@ -387,6 +403,7 @@ cm2: {
     "Sur quel continent se trouve l'Égypte ?|L'Afrique;L'Asie;L'Europe|L'Égypte est au nord-est de l'Afrique.",
     "Quel est le plus grand océan ?|L'océan Pacifique;L'océan Atlantique;L'océan Indien|Le Pacifique couvre près d'un tiers de la Terre.",
     "Qui a inventé l'imprimerie en Europe vers 1450 ?|Gutenberg;Pasteur;Léonard de Vinci|Gutenberg a permis d'imprimer des livres plus vite.",
+    "Quel ministre a rendu l'école primaire gratuite, laïque et obligatoire en 1881 et 1882 ?|Jules Ferry;Victor Hugo;Napoléon Bonaparte|Les lois Jules Ferry ont rendu l'école primaire gratuite, obligatoire et laïque.",
   ],
   en: [
     "Quel est le prétérit de « go » ?|went;goed;gone|Go est irrégulier : go, went, gone.",
@@ -397,6 +414,7 @@ cm2: {
     "Comment dit-on « la gare » ?|The train station;The airport;The bus|Station = gare.",
     "Quel mot complète : There ___ two cats.|are;is;am|Avec un pluriel : there are.",
     "Que veut dire « Turn left » ?|Tourne à gauche;Tourne à droite;Va tout droit|Left = gauche, right = droite.",
+    "Comment dit-on « la neige » en anglais ?|Snow;Rain;Wind|Snow = la neige, rain = la pluie, wind = le vent.",
   ],
 },
 });

@@ -75,6 +75,8 @@ Object.assign(window.CULTURE, {
     "Quelle chanteuse française a chanté « La Vie en rose » ?|Édith Piaf;Dalida;Céline Dion|Une chanson de 1947.",
     "Quel duo français a sorti l'album « Random Access Memories » en 2013, avec le tube « Get Lucky » ?|Daft Punk;Justice;Air|L'album a gagné le Grammy Award de l'album de l'année.",
     "De quel instrument jouait Jimi Hendrix ?|La guitare électrique;La batterie;Le saxophone|Il est considéré comme l'un des plus grands guitaristes de l'histoire du rock.",
+    "Quel compositeur polonais est célèbre pour ses nocturnes et ses valses pour piano ?|Frédéric Chopin;Jean-Sébastien Bach;Richard Wagner|Chopin, né en Pologne, a passé une grande partie de sa vie à Paris.",
+    "De quel instrument jouait le jazzman Louis Armstrong ?|La trompette;Le piano;La contrebasse|Louis Armstrong était trompettiste et chanteur.",
   ],
   sport: [
     "Quel athlète jamaïcain détient le record du monde du 100 m ?|Usain Bolt;Carl Lewis;Christian Coleman|9,58 secondes en 2009.",
@@ -84,6 +86,8 @@ Object.assign(window.CULTURE, {
     "Quel judoka français a gagné plusieurs médailles d'or olympiques en poids lourds ?|Teddy Riner;David Douillet;Clarisse Agbégnénou|Il a notamment été sacré à Londres, Rio et Paris.",
     "Dans quel sport l'Europe et les États-Unis s'affrontent-ils lors de la Ryder Cup ?|Le golf;Le tennis;La voile|La Ryder Cup a lieu tous les deux ans.",
     "Combien de temps dure un match de basket NBA, sans prolongation ?|48 minutes;40 minutes;60 minutes|4 quarts-temps de 12 minutes. Dans les matchs internationaux, c'est 4 fois 10 minutes.",
+    "Dans quel pays les Jeux olympiques sont-ils nés dans l'Antiquité ?|La Grèce;L'Italie;L'Égypte|Les premiers Jeux se tenaient à Olympie, en Grèce, dès 776 avant J.-C.",
+    "En Grand Chelem, combien de sets un joueur doit-il gagner pour remporter un match masculin ?|3;2;4|Les matchs masculins de Grand Chelem se jouent au meilleur des cinq sets.",
   ],
   art: [
     "Qui a écrit « Roméo et Juliette » ?|William Shakespeare;Molière;Victor Hugo|Une tragédie de la fin du XVIe siècle.",
@@ -92,6 +96,8 @@ Object.assign(window.CULTURE, {
     "Qui a peint le plafond de la chapelle Sixtine ?|Michel-Ange;Raphaël;Botticelli|Entre 1508 et 1512.",
     "Quel poète a écrit « Les Fleurs du mal » ?|Charles Baudelaire;Arthur Rimbaud;Paul Verlaine|Le recueil est paru en 1857.",
     "Qui a écrit « L'Étranger » ?|Albert Camus;Jean-Paul Sartre;André Gide|Un roman de 1942, prix Nobel en 1957.",
+    "Qui a écrit « Les Hauts de Hurlevent » ?|Emily Brontë;Jane Austen;Charlotte Brontë|Emily Brontë a publié ce roman en 1847. Charlotte, sa sœur, a écrit « Jane Eyre ».",
+    "Qui a écrit la pièce « Cyrano de Bergerac » ?|Edmond Rostand;Molière;Victor Hugo|Edmond Rostand a écrit Cyrano de Bergerac en 1897.",
   ],
   nat: [
     "Quel est le mammifère marin le plus intelligent selon de nombreux chercheurs ?|Le dauphin;Le phoque;Le lamantin|Il utilise même des outils.",
@@ -110,10 +116,16 @@ Object.assign(window.CULTURE, {
     "Que signifie « mettre la charrue avant les bœufs » ?|Faire les choses dans le mauvais ordre;Travailler très dur;Aller trop lentement|La charrue doit être tirée par les bœufs, donc placée derrière eux.",
     "Que veut dire l'adjectif « éphémère » ?|Qui dure très peu de temps;Qui est très lourd;Qui dure pour toujours|Le mot vient du grec et veut dire « qui ne dure qu'un jour ».",
     "Quel mot recommandé en français remplace « e-mail » ?|Courriel;Texto;Messagerie|Le mot courriel a été inventé au Québec.",
+    "Que signifie « être aux anges » ?|Être très heureux;Être très fatigué;Être en retard|Être aux anges, c'est être ravi, comme au paradis.",
+    "Que veut dire l'adjectif « ubuesque » ?|Absurde et grotesque;Très riche;Très ancien|Le mot vient de la pièce « Ubu roi » d'Alfred Jarry.",
   ],
   cuis: [
     "De quel pays vient le guacamole ?|Le Mexique;L'Inde;La Grèce|C'est une purée d'avocat avec du citron vert, de l'oignon et de la coriandre.",
     "Quelle épice donne sa couleur jaune à la poudre de curry ?|Le curcuma;La cannelle;Le poivre|Le curcuma est une racine jaune-orangé très utilisée en Inde.",
+    "De quel pays vient le tiramisu ?|L'Italie;L'Espagne;La Grèce|Le tiramisu est un dessert italien au café et au mascarpone.",
+    "Quel fromage est indispensable dans une vraie tartiflette ?|Le reblochon;Le roquefort;La feta|La tartiflette est un plat savoyard au reblochon.",
+    "Quel est l'ingrédient principal du houmous ?|Les pois chiches;Les lentilles;Les haricots rouges|Le houmous est une purée de pois chiches au sésame et au citron.",
+    "Avec quelle pâte fait-on les éclairs et les choux à la crème ?|La pâte à choux;La pâte brisée;La pâte feuilletée|La pâte à choux gonfle à la cuisson et devient creuse.",
   ],
 },
 adultes: {
@@ -134,6 +146,7 @@ adultes: {
     "En quelle année Nelson Mandela devient-il président de l'Afrique du Sud ?|1994;1990;1985|Il est libéré en 1990 et élu en 1994.",
     "En quelle année les femmes ont-elles voté pour la première fois en France ?|1945;1918;1968|Le droit de vote leur est accordé en 1944, et elles votent pour la première fois au printemps 1945.",
     "Quel roi de France était surnommé le « Roi-Soleil » ?|Louis XIV;Louis XVI;François Ier|Il a régné 72 ans et fait construire le château de Versailles.",
+    "En quelle année la Ve République a-t-elle été fondée ?|1958;1946;1968|La Constitution de la Ve République est adoptée en 1958, à l'initiative du général de Gaulle.",
   ],
   perso: [
     "Qui a découvert la pénicilline en 1928 ?|Alexander Fleming;Louis Pasteur;Robert Koch|Le premier antibiotique.",
@@ -168,6 +181,7 @@ adultes: {
     "Quel canal relie la Méditerranée à la mer Rouge ?|Le canal de Suez;Le canal de Panama;Le canal du Midi|Inauguré en 1869.",
     "Quelle est la capitale de la Suisse (ville fédérale) ?|Berne;Genève;Zurich|La Suisse n'a pas officiellement de capitale, Berne est la ville fédérale.",
     "Quel pays a pour capitale Addis-Abeba ?|L'Éthiopie;Le Kenya;La Somalie|Le siège de l'Union africaine s'y trouve.",
+    "Quel est le plus long fleuve d'Europe ?|La Volga;Le Danube;Le Rhin|La Volga traverse la Russie sur environ 3 500 km.",
   ],
   sci: [
     "Quel est l'élément chimique le plus abondant dans l'univers ?|L'hydrogène;L'oxygène;Le carbone|Les étoiles sont surtout faites d'hydrogène.",
@@ -184,6 +198,7 @@ adultes: {
     "Comment s'appelle le télescope spatial lancé fin 2021, successeur de Hubble ?|James Webb;Kepler;Galileo|Il observe surtout dans l'infrarouge.",
     "Combien de litres de sang le corps d'un adulte contient-il environ ?|Environ 5 litres;Environ 1 litre;Environ 15 litres|Le cœur fait circuler tout ce sang dans le corps en environ une minute.",
     "Combien de chromosomes contient une cellule humaine habituelle ?|46;23;64|Ils vont par paires : 23 paires de chromosomes.",
+    "Quelle est la planète la plus chaude du système solaire ?|Vénus;Mercure;Mars|Son épaisse atmosphère retient la chaleur : plus de 450 °C, plus que Mercure.",
   ],
   cine: [
     "Quel film a remporté 11 Oscars, comme « Titanic » et « Ben-Hur » ?|Le Seigneur des anneaux : Le Retour du roi;Avatar;Forrest Gump|Trois films détiennent ce record.",
@@ -198,6 +213,8 @@ adultes: {
     "Quel duo comique a joué dans « La Grande Vadrouille » ?|Bourvil et Louis de Funès;Laurel et Hardy;Les Inconnus|Sorti en 1966, un immense succès.",
     "Quelle série Netflix espagnole raconte le braquage de la Fabrique nationale de la monnaie ?|La casa de papel;Élite;Narcos|Les braqueurs portent des masques de Dalí.",
     "Quel réalisateur a signé « Inception » et « Oppenheimer » ?|Christopher Nolan;Denis Villeneuve;Quentin Tarantino|« Oppenheimer » a remporté l'Oscar du meilleur film en 2024.",
+    "Quel film de Dany Boon a dépassé 20 millions d'entrées en France en 2008 ?|Bienvenue chez les Ch'tis;Intouchables;Les Visiteurs|Il reste l'un des plus grands succès du cinéma français.",
+    "Quel réalisateur canadien a adapté « Dune » au cinéma à partir de 2021 ?|Denis Villeneuve;David Lynch;James Cameron|David Lynch avait réalisé une première adaptation en 1984.",
   ],
   mus: [
     "Quelle chanteuse québécoise a chanté « My Heart Will Go On » ?|Céline Dion;Lara Fabian;Mylène Farmer|La chanson du film « Titanic ».",
@@ -212,6 +229,8 @@ adultes: {
     "Quelle chanteuse est surnommée la « reine de la pop » ?|Madonna;Lady Gaga;Britney Spears|Une carrière commencée au début des années 1980.",
     "Quel chanteur a écrit et chanté « La Bohème » ?|Charles Aznavour;Jacques Brel;Georges Brassens|La chanson raconte la jeunesse d'un peintre à Montmartre.",
     "Quel compositeur a écrit le ballet « Casse-Noisette », souvent joué à Noël ?|Tchaïkovski;Ravel;Chopin|Le ballet a été créé à Saint-Pétersbourg en 1892.",
+    "Quel groupe britannique a chanté « Wonderwall » en 1995 ?|Oasis;Blur;Radiohead|Le titre figure sur l'album « (What's the Story) Morning Glory? »",
+    "Quel chanteur a interprété « Les Lacs du Connemara » ?|Michel Sardou;Johnny Hallyday;Julien Clerc|La chanson est sortie en 1981.",
   ],
   star: [
     "Quel footballeur argentin a remporté la Coupe du monde 2022 en tant que capitaine ?|Lionel Messi;Diego Maradona;Ángel Di María|L'Argentine a battu la France en finale aux tirs au but.",
@@ -224,6 +243,8 @@ adultes: {
     "Quel acteur a joué Jack dans « Titanic » ?|Leonardo DiCaprio;Brad Pitt;Matt Damon|Il a remporté l'Oscar en 2016 pour « The Revenant ».",
     "Quelle chanteuse a interprété « L'Hymne à l'amour » depuis la tour Eiffel à la fin de la cérémonie d'ouverture des JO de Paris 2024 ?|Céline Dion;Shania Twain;Alanis Morissette|Une chanson d'Édith Piaf, pour son grand retour sur scène.",
     "Quel acteur américain est célèbre pour la saga « Mission impossible » ?|Tom Cruise;Keanu Reeves;Will Smith|Il réalise lui-même la plupart de ses cascades.",
+    "Quel acteur a incarné James Bond dans « Casino Royale » en 2006 ?|Daniel Craig;Pierce Brosnan;Sean Connery|Daniel Craig a joué James Bond dans cinq films, de 2006 à 2021.",
+    "Quelle chanteuse française a connu un énorme succès en 2013 avec « Dernière danse » ?|Indila;Zaz;Louane|Le titre figure sur son album « Mini World ».",
   ],
   sport: [
     "Quel pays a remporté le plus de Coupes du monde de football masculine ?|Le Brésil;L'Allemagne;L'Italie|Cinq titres.",
@@ -237,6 +258,8 @@ adultes: {
     "Dans quelle ville se joue le tournoi de tennis de Wimbledon ?|Londres;Manchester;Dublin|C'est le plus ancien tournoi du Grand Chelem, joué sur gazon.",
     "Combien de trous compte un parcours de golf classique ?|18;9;12|Certains petits parcours n'en ont que 9.",
     "Quelle est la longueur d'un bassin olympique de natation ?|50 mètres;25 mètres;100 mètres|Le petit bassin, souvent utilisé à la piscine municipale, fait 25 mètres.",
+    "En quelle année la France a-t-elle remporté sa première Coupe du monde de football masculine ?|1998;1984;2006|Elle l'a gagnée à domicile, en battant le Brésil 3 à 0 en finale.",
+    "Dans quel sport le Français Victor Wembanyama est-il devenu une star ?|Le basket;Le football;Le volley|Il a été choisi en premier lors de la draft de la NBA 2023, par les San Antonio Spurs.",
   ],
   art: [
     "Qui a écrit « À la recherche du temps perdu » ?|Marcel Proust;Gustave Flaubert;Émile Zola|La célèbre madeleine se trouve dans le premier tome.",
@@ -249,6 +272,8 @@ adultes: {
     "Qui a écrit « Le Comte de Monte-Cristo » ?|Alexandre Dumas;Victor Hugo;Jules Verne|Edmond Dantès se venge après son évasion.",
     "Quelle poétesse et romancière est l'autrice de « Sido » et « Gigi » ?|Colette;George Sand;Marguerite Duras|Elle a été la première femme à présider l'académie Goncourt.",
     "Qui a écrit « L'Amant », prix Goncourt 1984 ?|Marguerite Duras;Annie Ernaux;Françoise Sagan|Annie Ernaux a reçu le prix Nobel en 2022.",
+    "Qui a écrit le roman « Bel-Ami » ?|Guy de Maupassant;Émile Zola;Honoré de Balzac|Maupassant publie Bel-Ami en 1885.",
+    "Quel peintre a peint « Guernica » en 1937 ?|Pablo Picasso;Joan Miró;Salvador Dalí|Picasso peint Guernica après le bombardement de cette ville basque pendant la guerre d'Espagne.",
   ],
   nat: [
     "Quel est l'oiseau le plus rapide en piqué ?|Le faucon pèlerin;L'aigle royal;Le martinet|Il peut dépasser 300 km/h.",
@@ -261,6 +286,8 @@ adultes: {
     "Quel oiseau est capable de voler en marche arrière ?|Le colibri;Le pigeon;L'aigle|Ses ailes battent si vite qu'il peut aussi faire du surplace.",
     "De quel type d'arbre est le plus haut arbre connu au monde, qui dépasse 115 mètres ?|Un séquoia;Un baobab;Un chêne|Il s'appelle Hyperion et pousse en Californie.",
     "Combien de temps dure environ la gestation d'une vache ?|9 mois;3 mois;18 mois|Environ 280 jours, presque comme chez l'humain.",
+    "Quel oiseau marin au bec coloré niche sur l'archipel des Sept-Îles, en Bretagne ?|Le macareux moine;Le goéland argenté;Le grand cormoran|Les Sept-Îles abritent la principale colonie de macareux de France.",
+    "Quel arbre figure sur le drapeau du Liban ?|Le cèdre;L'olivier;Le palmier|Le cèdre du Liban est le symbole du pays.",
   ],
   cuis: [
     "De quelle ville vient la bouillabaisse ?|Marseille;Nice;Bordeaux|Une soupe de poissons de roche.",
@@ -273,6 +300,8 @@ adultes: {
     "De quelle région française vient la choucroute ?|L'Alsace;La Bretagne;La Provence|Du chou fermenté servi avec des saucisses et de la charcuterie.",
     "Quel fruit sec est indispensable au nougat de Montélimar ?|L'amande;La noix de coco;La cacahuète|Le nougat est fait de miel, de blanc d'œuf et d'amandes, souvent avec des pistaches.",
     "Combien de desserts sont traditionnellement servis à Noël en Provence ?|13;7;24|On dit qu'ils représentent le Christ et les douze apôtres.",
+    "Avec quel lait fabrique-t-on le roquefort ?|Le lait de brebis;Le lait de vache;Le lait de chèvre|Le roquefort est un fromage à pâte persillée au lait cru de brebis.",
+    "Quel champignon très recherché est surnommé le « diamant noir » ?|La truffe noire;Le cèpe;La morille|La truffe noire du Périgord est l'une des plus réputées.",
   ],
   lang: [
     "Que signifie « tirer les marrons du feu » ?|Profiter du travail d'un autre (ou prendre des risques pour un autre);Faire griller des châtaignes;Éteindre un incendie|L'expression vient d'une fable de La Fontaine.",
@@ -283,6 +312,9 @@ adultes: {
     "Que signifie « avoir maille à partir avec quelqu'un » ?|Avoir un différend avec lui;Tricoter avec lui;Partir en voyage avec lui|La maille était une toute petite pièce de monnaie, impossible à partager.",
     "Comment appelle-t-on une personne qui ne consomme aucun produit d'origine animale ?|Végan;Végétarien;Flexitarien|Le végétarien ne mange ni viande ni poisson, mais peut manger des œufs et du fromage.",
     "Que désigne le mot « sinécure » ?|Un poste bien payé qui demande peu de travail;Une maladie grave;Un remède de grand-mère|Du latin sine cura, qui veut dire « sans souci ».",
+    "Que signifie « faire long feu » ?|Échouer, rater son effet;Durer très longtemps;Réussir brillamment|À l'origine, une charge qui brûlait trop lentement ne partait pas : le coup était raté.",
+    "Que signifie « se mettre sur son trente-et-un » ?|S'habiller de façon très élégante;Arriver le 31 du mois;Se mettre en colère|On met ses plus beaux habits pour une grande occasion.",
+    "Que désigne le mot « gageure » ?|Une action très difficile à réussir;Un pari gagné d'avance;Une petite somme d'argent|Le mot se prononce « gajure ».",
   ],
 },
 });

@@ -2,7 +2,7 @@
    Chaque bouton ouvre la recherche dans l'appli (TikTok, Instagram) ou YouTube.
    c = catégorie, t = titre, d = description, q = recherche TikTok/YouTube, h = hashtag (sans #), y = recherche YouTube (facultatif)
    Pour ajouter une idée : copie une ligne et change les mots. */
-window.VIDEOS_DATE = '16 novembre 2026';
+window.VIDEOS_DATE = '23 novembre 2026';
 window.VIDEOS_CATS = { buzz: 'Ça cartonne', quotidien: 'Vie de quartier', humour: 'Fous rires', astuces: 'Astuces', recettes: 'Recettes', activites: 'Activités enfants', fetes: 'Fêtes et Noël' };
 window.VIDEOS = [
   /* Ça cartonne en ce moment */
@@ -15,6 +15,8 @@ window.VIDEOS = [
   { c: 'buzz', t: 'Défis du moment à faire en famille', d: 'Les défis et trends qui tournent en ce moment, à regarder avec les enfants et à refaire à la maison.', q: 'défi famille enfants trend', h: 'defifamille' },
   { c: 'buzz', t: 'Les vidéos de mams qui font le plus rire', d: 'Les extraits de vie de famille les plus partagés du moment.', q: 'maman drôle enfants compilation', h: 'mamandrole' },
   { c: 'buzz', t: 'Une journée dans la vie d’une maman', d: 'Le format « une journée avec moi » : matin, école, goûter, soirée.', q: 'une journée dans la vie de maman', h: 'journeedemaman' },
+  { c: 'buzz', t: 'Les pyjamas de Noël assortis', d: 'Toute la famille en pyjama pareil, même le chien : la photo que tout le monde partage en décembre. Des idées pour en trouver à petit prix ou les personnaliser soi-même.', q: 'pyjama noël assorti famille', h: 'pyjamadenoel' },
+  { c: 'buzz', t: 'Le calendrier de l’Avent inversé', d: 'Au lieu de recevoir, on donne : chaque jour de décembre, les enfants mettent un objet dans un carton (conserve, jouet en bon état, produit d’hygiène) pour une association. Une belle façon de parler de partage.', q: 'calendrier de l avent inversé enfants', h: 'calendrierinverse' },
   /* Vie de quartier */
   { c: 'quotidien', t: 'Une maman de quartier et ses enfants', d: 'Des mams comme toi qui filment leur quotidien : le matin pressé, le trajet de l’école, le goûter.', q: 'maman de quartier avec ses enfants', h: 'mamandequartier' },
   { c: 'quotidien', t: 'Routine du matin avec les enfants', d: 'Habillage, petit-déjeuner, cartable : comment elles s’organisent pour partir à l’heure.', q: 'routine du matin maman enfants école', h: 'routinematin' },
@@ -30,6 +32,7 @@ window.VIDEOS = [
   { c: 'humour', t: 'Ce que dit une maman dans la journée', d: '« Mets tes chaussures ! » : les phrases qu’on répète tous les jours.', q: 'phrases que dit une maman', h: 'momlife' },
   { c: 'humour', t: 'Maman vs enfants : les bêtises', d: 'Quand les enfants font des bêtises et que la maman n’en revient pas.', q: 'enfants bêtises maman réaction', h: 'betisesdenfants' },
   { c: 'humour', t: 'Les papas et les enfants', d: 'Les papas qui gardent seuls, avec le sourire (ou pas).', q: 'papa garde les enfants drôle', h: 'papaetenfants' },
+  { c: 'humour', t: 'Les parodies de films de Noël', d: 'Les créateurs rejouent les clichés des comédies romantiques de Noël : la ville sous la neige, le chocolat chaud, le coup de foudre en 90 minutes. Ça fait beaucoup rire en ce moment.', q: 'parodie film de noël comédie romantique', h: 'parodienoel' },
   /* Astuces */
   { c: 'astuces', t: 'Astuces de mamans pour gagner du temps', d: 'Des trucs simples pour la maison et les enfants.', q: 'astuces maman gagner du temps', h: 'astucemaman' },
   { c: 'astuces', t: 'Ménage rapide avec des enfants', d: 'Un ménage efficace en 15 minutes, sans se fâcher.', q: 'ménage rapide avec enfants astuce', h: 'menagerapide' },
@@ -55,6 +58,8 @@ window.VIDEOS = [
   { c: 'fetes', t: 'Décorations de Noël faites maison', d: 'Guirlandes, boules, couronnes : à faire avec les enfants.', q: 'décoration noël maison enfants diy', h: 'noeldiy' },
   { c: 'fetes', t: 'Décorations en oranges séchées', d: 'Des rondelles d’orange séchées au four pour faire des guirlandes et des suspensions qui sentent bon Noël.', q: 'oranges séchées décoration noël guirlande', h: 'orangesechee' },
   { c: 'fetes', t: 'Recettes de Noël faciles', d: 'Bûches, biscuits, plats de fête sans se ruiner.', q: 'recette noël facile famille', h: 'recettenoel' },
+  { c: 'fetes', t: 'Biscuits de Noël à décorer', d: 'Sablés en forme d’étoile ou de sapin, glaçage et vermicelles : les enfants adorent décorer, et les vidéos montrent des techniques simples pour un joli résultat.', q: 'biscuits de noël décorer glaçage enfants', h: 'biscuitsdenoel' },
+  { c: 'fetes', t: 'La Saint-Nicolas le 6 décembre', d: 'Dans l’Est et le Nord, on fête saint Nicolas : chaussures devant la porte, pain d’épices et mannele (petits bonshommes briochés). Des idées pour fêter ça à la maison.', q: 'saint nicolas 6 décembre enfants tradition', h: 'saintnicolas' },
   { c: 'fetes', t: 'Idées de thème d’anniversaire', d: 'Décoration, gâteau et jeux pour un anniversaire réussi.', q: 'anniversaire enfant idées thème déco', h: 'anniversaireenfant' },
   { c: 'fetes', t: 'Soirée pyjama réussie', d: 'Programme, jeux, repas et coucher d’une soirée pyjama.', q: 'soirée pyjama enfants idées', h: 'soireepyjama' }
 ];

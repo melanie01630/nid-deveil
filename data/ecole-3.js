@@ -63,6 +63,7 @@ window.ECOLE_CYCLES = {
       "Où jette-t-on un papier ?|Dans la poubelle 🗑️;Par terre;Dans la cour|On garde l'école et la planète propres.",
       "Que signifie le feu rouge pour un piéton ?|Il faut attendre;On traverse;On court|Au feu rouge piéton, on attend.",
       "Fille ou garçon, peut-on jouer au football ?|Oui, tout le monde peut;Non, seulement les garçons;Non, seulement les filles|Filles et garçons ont les mêmes droits.",
+      "Que fait-on avant de traverser la rue ?|On s'arrête et on regarde à gauche et à droite;On court très vite;On regarde son téléphone|On s'arrête au bord du trottoir et on vérifie qu'aucune voiture n'arrive.",
     ],
   },
   emc2: {
@@ -123,6 +124,7 @@ window.ECOLE_CYCLES = {
       "En course d'orientation, quel objet utilise-t-on ?|Une carte et une boussole;Un ballon;Une raquette|On cherche des balises avec la carte.",
       "Au basket, combien de points vaut un panier marqué derrière la ligne à 3 points ?|3;2;1|Derrière la ligne, le panier vaut 3 points. Un lancer franc vaut 1 point.",
       "Au rugby, combien de points vaut un essai ?|5;3;7|Un essai vaut 5 points, et la transformation réussie en ajoute 2.",
+      "Au badminton, comment s'appelle l'objet que l'on frappe avec la raquette ?|Le volant;La balle;Le palet|Au badminton, on joue avec un volant en plumes ou en plastique.",
     ],
   },
   tech: {
@@ -140,6 +142,7 @@ window.ECOLE_CYCLES = {
       "Pourquoi faut-il un mot de passe solide ?|Pour protéger ses comptes;Pour aller plus vite;Pour être joli|Mélanger lettres, chiffres et symboles.",
       "Qu'est-ce qu'une énergie fossile ?|Pétrole, gaz, charbon;Solaire;Éolien|Elles viennent de restes très anciens d'êtres vivants.",
       "Que fait un panneau solaire photovoltaïque ?|Il transforme la lumière en électricité;Il chauffe l'eau seulement;Il produit du vent|Les cellules photovoltaïques produisent du courant.",
+      "Quel élément d'un ordinateur garde les fichiers même quand il est éteint ?|Le disque dur ou le SSD;La mémoire vive;Le processeur|La mémoire vive s'efface à l'extinction, alors que le disque garde les fichiers.",
     ],
   },
   es: {
@@ -158,6 +161,7 @@ window.ECOLE_CYCLES = {
       "Quelle est la capitale de l'Espagne ?|Madrid;Barcelone;Séville|Madrid est la capitale.",
       "Que veut dire « ¿Qué hora es? » ?|Quelle heure est-il ?;Qu'est-ce que c'est ?;Quel temps fait-il ?|Hora = heure.",
       "Comment dit-on « Joyeux Noël » en espagnol ?|¡Feliz Navidad!;¡Buenas noches!;¡Feliz cumpleaños!|Navidad veut dire Noël. Feliz cumpleaños veut dire joyeux anniversaire.",
+      "Comment dit-on « la neige » en espagnol ?|La nieve;La lluvia;El sol|La nieve = la neige, la lluvia = la pluie, el sol = le soleil.",
     ],
   },
   de: {
