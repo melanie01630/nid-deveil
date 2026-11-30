@@ -3,8 +3,9 @@
    On ne garantit pas la plateforme : cherche le titre dans ton abonnement ou à la médiathèque.
    Vérifie toujours l'interdiction d'âge avant de regarder. */
 window.ADULTES = [
-  /* ===================== NOUVEAUTÉS ET AU CINÉMA (relevées le 23/11/2026) =====================
+  /* ===================== NOUVEAUTÉS ET AU CINÉMA (relevées le 30/11/2026) =====================
      ou : où le voir (Au cinéma, Netflix...) ; d : date de sortie AAAA-MM-JJ. À mettre à jour chaque semaine. */
+  { type: 'film', g: 'Suspense', titre: "Route algéricaine", an: '2026', d: '2026-12-16', ou: 'Au cinéma', note: "Deux chauffeurs routiers sont attaqués en plein Sahara. Film de Rabah Ameur-Zaïmeche avec Slimane Dazi. Quelques scènes tendues." },
   { type: 'film', g: 'Grand spectacle', titre: "Dune : Troisième partie", an: '2026', d: '2026-12-16', ou: 'Au cinéma', note: "La fin de la saga de Denis Villeneuve : Paul Atréides est devenu empereur, mais les complots s'accumulent. Avec Timothée Chalamet, Zendaya et Robert Pattinson. À voir sur très grand écran." },
   { type: 'film', g: 'Grand spectacle', titre: "Avengers : Doomsday", an: '2026', d: '2026-12-16', ou: 'Au cinéma', note: "Le grand retour des héros Marvel face au Docteur Fatalis, joué par Robert Downey Jr. Gros spectacle, beaucoup de combats." },
   { type: 'film', g: 'Suspense', titre: "Rédemptions", an: '2026', d: '2026-12-16', ou: 'Au cinéma', note: "Un tueur à gages à la retraite entre Montréal et Paris. Film de Luc Picard avec Gérard Lanvin et Damien Bonnard. Scènes violentes." },
@@ -31,6 +32,10 @@ window.ADULTES = [
   { type: 'film', g: 'Rire et se détendre', titre: "Un bon patron", an: '2026', d: '2026-11-04', ou: 'Au cinéma', note: "Comédie de Philippe de Chauveron avec Didier Bourdon et Catherine Frot." },
   { type: 'film', g: 'Suspense', titre: "Moulin", an: '2026', d: '2026-10-28', ou: 'Au cinéma', note: "Juin 1943 : Jean Moulin (Gilles Lellouche), chef de la Résistance, est arrêté et interrogé par Klaus Barbie. Scènes de violence." },
   { type: 'film', g: 'Émotion', titre: "Les Misérables", an: '2026', note: "La grande fresque de Victor Hugo par Fred Cavayé, avec Vincent Lindon en Jean Valjean et Tahar Rahim en Javert. Près de 3 heures." },
+  { type: 'film', g: 'Suspense', titre: "Les Nouvelles Mésaventures de Cliff Booth", an: '2026', d: '2026-12-23', ou: 'Netflix', note: "Brad Pitt retrouve Cliff Booth, le cascadeur de Once Upon a Time in Hollywood, dans le Hollywood de 1977. Réalisé par David Fincher sur un scénario de Quentin Tarantino. Attention, sûrement des scènes violentes." },
+  { type: 'film', g: 'Émotion', titre: "In Waves", an: '2026', d: '2026-12-11', ou: 'Netflix', note: "Un film d'animation adapté d'un roman graphique : un jeune skateur qui dessine et un surfeur qui tombe gravement malade. Très émouvant." },
+  { type: 'film', g: 'Suspense', titre: "Soudain seuls", an: '2023', d: '2026-12-09', ou: 'Netflix', note: "Un couple en crise fait naufrage sur une île glacée au bout du monde et doit survivre. Avec Gilles Lellouche et Mélanie Thierry. Tendu et parfois dur." },
+  { type: 'film', g: 'Romance', titre: "Materialists", an: '2025', d: '2026-12-02', ou: 'Netflix', note: "Une conseillère matrimoniale de New York doit choisir entre un homme parfait sur le papier et son ex fauché. Comédie romantique de Celine Song avec Dakota Johnson, Chris Evans et Pedro Pascal." },
   { type: 'film', g: 'Émotion', titre: "Le Sucre de la vie", an: '2026', d: '2026-12-16', ou: 'Netflix', note: "Inspiré d'une histoire vraie : une femme ouvre sa pâtisserie à Chicago contre vents et marées. Avec Taraji P. Henson. Un film qui fait du bien." },
   { type: 'film', g: 'Émotion', titre: "Le Testament d'Ann Lee", an: '2025', d: '2026-12-11', ou: 'Disney+', note: "Amanda Seyfried joue Ann Lee, une femme qui a fondé un mouvement religieux au 18e siècle. Un film de Mona Fastvold, très applaudi à Venise." },
   { type: 'film', g: 'Rire et se détendre', titre: "Bad Day", an: '2026', d: '2026-12-11', ou: 'Netflix', note: "Une comédie d'action où une journée ordinaire vire au chaos, avec Danielle Brooks, Ed O'Neill et Mark Duplass." },
@@ -42,6 +47,7 @@ window.ADULTES = [
   { type: 'film', g: 'Émotion', titre: "Madden", an: '2026', d: '2026-11-18', ou: 'Prime Video', note: "Un film biographique porté par Nicolas Cage." },
   { type: 'film', g: 'Romance', titre: "Possible Love", an: '2026', d: '2026-11-06', ou: 'Netflix', note: "Le nouveau Lee Chang-dong (Burning), Lion d'argent à Venise : les destins croisés de deux couples. Long (2 h 44) et tout en finesse." },
   { type: 'film', g: 'Émotion', titre: "Le Théorème de Marguerite", an: '2023', d: '2026-11-01', ou: 'Netflix', note: "Une brillante étudiante en maths voit sa vie bousculée après une erreur, et doit tout réinventer. Touchant et original." },
+  { type: 'serie', g: 'Rire et se détendre', titre: "Bad Monkey, saison 2", an: '2024', d: '2026-12-02', ou: 'Apple TV', note: "Vince Vaughn revient en ancien flic devenu inspecteur sanitaire en Floride, mêlé à des enquêtes farfelues. Un épisode chaque mercredi. Quelques scènes violentes." },
   { type: 'serie', g: 'Romance', titre: "Emily in Paris, saison 6", an: '2020', d: '2026-12-24', ou: 'Netflix', note: "La dernière saison des aventures d'Emily (Lily Collins), entre Paris, la Grèce et Monaco. Léger et plein de jolis décors." },
   { type: 'serie', g: 'Émotion', titre: "Sur une terre étrangère", an: '2026', d: '2026-12-17', ou: 'Netflix', note: "Une mère de famille d'origine indienne revient vivre aux États-Unis et ses rêves oubliés refont surface. D'après les nouvelles de Jhumpa Lahiri, avec Freida Pinto." },
   { type: 'serie', g: 'Romance', titre: "Maxton Hall, saison 3", an: '2024', d: '2026-12-09', ou: 'Prime Video', note: "La dernière saison de la romance allemande : Ruby voit son rêve d'Oxford menacé. Deux épisodes chaque semaine." },

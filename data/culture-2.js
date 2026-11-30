@@ -66,6 +66,7 @@ Object.assign(window.CULTURE, {
     "Quel acteur joue Jack Sparrow dans « Pirates des Caraïbes » ?|Johnny Depp;Orlando Bloom;Brad Pitt|Le premier film date de 2003.",
     "Quel film français de 2011 raconte l'amitié entre un aristocrate tétraplégique et son aide à domicile ?|Intouchables;Bienvenue chez les Ch'tis;Le Fabuleux Destin d'Amélie Poulain|Avec Omar Sy et François Cluzet.",
     "Quelle saga met en scène Katniss Everdeen ?|Hunger Games;Divergente;Twilight|D'après les romans de Suzanne Collins.",
+    "Quel réalisateur a créé la saga « Star Wars » ?|George Lucas;Steven Spielberg;James Cameron|Le premier film, « La Guerre des étoiles », est sorti en 1977."
   ],
   mus: [
     "Quel chanteur belge a chanté « Alors on danse » ?|Stromae;Angèle;Jacques Brel|Le titre est sorti en 2009.",
@@ -108,6 +109,8 @@ Object.assign(window.CULTURE, {
     "Quel est le plus grand oiseau du monde ?|L'autruche;Le condor;L'albatros|Elle ne vole pas, mais elle peut courir à environ 70 km/h.",
     "Quel conifère perd ses aiguilles en automne, contrairement au sapin ?|Le mélèze;L'épicéa;Le pin|Le mélèze devient jaune doré en automne avant de perdre ses aiguilles.",
     "Parmi ces animaux marins, lequel est un mammifère ?|Le dauphin;Le requin;Le thon|Le dauphin respire de l'air et allaite ses petits.",
+    "Quel animal des montagnes change de pelage et devient blanc en hiver ?|L'hermine;Le blaireau;Le sanglier|En hiver, le pelage de l'hermine devient blanc, sauf le bout de la queue qui reste noir.",
+    "Combien d'années un arbre peut-il mettre pour devenir un sapin de Noël de 2 mètres ?|Environ 7 à 10 ans;Environ 1 an;Environ 50 ans|Un sapin de Noël met environ 7 à 10 ans à pousser avant d'être coupé."
   ],
   lang: [
     "Que signifie l'expression « avoir le compas dans l'œil » ?|Évaluer précisément à vue d'œil;Avoir mal aux yeux;Être distrait|Elle vient des métiers manuels.",
@@ -118,6 +121,7 @@ Object.assign(window.CULTURE, {
     "Quel mot recommandé en français remplace « e-mail » ?|Courriel;Texto;Messagerie|Le mot courriel a été inventé au Québec.",
     "Que signifie « être aux anges » ?|Être très heureux;Être très fatigué;Être en retard|Être aux anges, c'est être ravi, comme au paradis.",
     "Que veut dire l'adjectif « ubuesque » ?|Absurde et grotesque;Très riche;Très ancien|Le mot vient de la pièce « Ubu roi » d'Alfred Jarry.",
+    "Que veut dire « mettre la main à la pâte » ?|Participer au travail;Faire un gâteau;Se salir les mains|L'expression veut dire aider, participer soi-même à une tâche."
   ],
   cuis: [
     "De quel pays vient le guacamole ?|Le Mexique;L'Inde;La Grèce|C'est une purée d'avocat avec du citron vert, de l'oignon et de la coriandre.",
@@ -126,7 +130,16 @@ Object.assign(window.CULTURE, {
     "Quel fromage est indispensable dans une vraie tartiflette ?|Le reblochon;Le roquefort;La feta|La tartiflette est un plat savoyard au reblochon.",
     "Quel est l'ingrédient principal du houmous ?|Les pois chiches;Les lentilles;Les haricots rouges|Le houmous est une purée de pois chiches au sésame et au citron.",
     "Avec quelle pâte fait-on les éclairs et les choux à la crème ?|La pâte à choux;La pâte brisée;La pâte feuilletée|La pâte à choux gonfle à la cuisson et devient creuse.",
+    "Quel est l'ingrédient principal du guacamole ?|L'avocat;La tomate;Le concombre|On écrase l'avocat avec du citron vert, de l'oignon et de la coriandre.",
+    "De quel pays vient le panettone, la brioche de Noël aux fruits confits ?|L'Italie;L'Allemagne;L'Espagne|Le panettone est une spécialité de Milan.",
+    "Quelle céréale utilise-t-on pour faire un risotto ?|Le riz;Le blé;L'orge|Le risotto est un plat italien de riz cuit lentement dans du bouillon."
   ],
+  star: [
+    "Quel acteur joue Paul Atréides dans les films « Dune » ?|Timothée Chalamet;Tom Holland;Robert Pattinson|Timothée Chalamet joue Paul Atréides depuis le premier film, sorti en 2021.",
+    "Quel chanteur belge a sorti l'album « Racine carrée » en 2013 ?|Stromae;Angèle;Orelsan|Cet album contient notamment les titres « Papaoutai » et « Formidable ».",
+    "Quel humoriste et acteur a réalisé le film « Un p'tit truc en plus », plus gros succès du cinéma français en 2024 ?|Artus;Kev Adams;Dany Boon|Le film a attiré plus de 10 millions de spectateurs en France.",
+    "Quel acteur joue Spider-Man dans les films Marvel depuis 2016 ?|Tom Holland;Andrew Garfield;Tobey Maguire|Tom Holland apparaît pour la première fois en Spider-Man dans « Captain America : Civil War »."
+  ]
 },
 adultes: {
   hist: [
@@ -215,6 +228,8 @@ adultes: {
     "Quel réalisateur a signé « Inception » et « Oppenheimer » ?|Christopher Nolan;Denis Villeneuve;Quentin Tarantino|« Oppenheimer » a remporté l'Oscar du meilleur film en 2024.",
     "Quel film de Dany Boon a dépassé 20 millions d'entrées en France en 2008 ?|Bienvenue chez les Ch'tis;Intouchables;Les Visiteurs|Il reste l'un des plus grands succès du cinéma français.",
     "Quel réalisateur canadien a adapté « Dune » au cinéma à partir de 2021 ?|Denis Villeneuve;David Lynch;James Cameron|David Lynch avait réalisé une première adaptation en 1984.",
+    "Quel film culte de 1982 se déroule dans les locaux de SOS Détresse Amitié un soir de Noël ?|Le Père Noël est une ordure;Les Bronzés font du ski;Les Visiteurs|Le film de Jean-Marie Poiré, avec la troupe du Splendid, ressort au cinéma en version restaurée en décembre 2026.",
+    "Dans quel film le petit Kevin se retrouve-t-il seul chez lui pendant les vacances de Noël ?|Maman, j'ai raté l'avion;Elfe;Le Grinch|Le film est sorti en 1990, avec Macaulay Culkin."
   ],
   mus: [
     "Quelle chanteuse québécoise a chanté « My Heart Will Go On » ?|Céline Dion;Lara Fabian;Mylène Farmer|La chanson du film « Titanic ».",
@@ -231,6 +246,7 @@ adultes: {
     "Quel compositeur a écrit le ballet « Casse-Noisette », souvent joué à Noël ?|Tchaïkovski;Ravel;Chopin|Le ballet a été créé à Saint-Pétersbourg en 1892.",
     "Quel groupe britannique a chanté « Wonderwall » en 1995 ?|Oasis;Blur;Radiohead|Le titre figure sur l'album « (What's the Story) Morning Glory? »",
     "Quel chanteur a interprété « Les Lacs du Connemara » ?|Michel Sardou;Johnny Hallyday;Julien Clerc|La chanson est sortie en 1981.",
+    "Qui chante le tube de Noël « All I Want for Christmas Is You » ?|Mariah Carey;Céline Dion;Whitney Houston|La chanson est sortie en 1994 et revient en tête des classements presque chaque mois de décembre."
   ],
   star: [
     "Quel footballeur argentin a remporté la Coupe du monde 2022 en tant que capitaine ?|Lionel Messi;Diego Maradona;Ángel Di María|L'Argentine a battu la France en finale aux tirs au but.",
@@ -245,6 +261,9 @@ adultes: {
     "Quel acteur américain est célèbre pour la saga « Mission impossible » ?|Tom Cruise;Keanu Reeves;Will Smith|Il réalise lui-même la plupart de ses cascades.",
     "Quel acteur a incarné James Bond dans « Casino Royale » en 2006 ?|Daniel Craig;Pierce Brosnan;Sean Connery|Daniel Craig a joué James Bond dans cinq films, de 2006 à 2021.",
     "Quelle chanteuse française a connu un énorme succès en 2013 avec « Dernière danse » ?|Indila;Zaz;Louane|Le titre figure sur son album « Mini World ».",
+    "Quel acteur et réalisateur a signé « Un p'tit truc en plus » en 2024 ?|Artus;Dany Boon;Kad Merad|Le film a dépassé les 10 millions d'entrées en France.",
+    "Quel chanteur a représenté la France à l'Eurovision 2024 avec la chanson « Mon amour » ?|Slimane;Amir;Vianney|Slimane a terminé 4e du concours à Malmö.",
+    "Quelle actrice joue Mercredi Addams dans la série « Mercredi » ?|Jenna Ortega;Zendaya;Millie Bobby Brown|La série est diffusée sur Netflix depuis 2022."
   ],
   sport: [
     "Quel pays a remporté le plus de Coupes du monde de football masculine ?|Le Brésil;L'Allemagne;L'Italie|Cinq titres.",
@@ -260,6 +279,8 @@ adultes: {
     "Quelle est la longueur d'un bassin olympique de natation ?|50 mètres;25 mètres;100 mètres|Le petit bassin, souvent utilisé à la piscine municipale, fait 25 mètres.",
     "En quelle année la France a-t-elle remporté sa première Coupe du monde de football masculine ?|1998;1984;2006|Elle l'a gagnée à domicile, en battant le Brésil 3 à 0 en finale.",
     "Dans quel sport le Français Victor Wembanyama est-il devenu une star ?|Le basket;Le football;Le volley|Il a été choisi en premier lors de la draft de la NBA 2023, par les San Antonio Spurs.",
+    "Quel footballeur a reçu le Ballon d'or en 2025 ?|Ousmane Dembélé;Kylian Mbappé;Lamine Yamal|Le joueur français du PSG l'a reçu le 22 septembre 2025, à Paris.",
+    "Dans quelle ville française se sont déroulés les Jeux olympiques d'hiver de 1992 ?|Albertville;Grenoble;Chamonix|Grenoble avait accueilli ceux de 1968, et Chamonix les tout premiers, en 1924."
   ],
   art: [
     "Qui a écrit « À la recherche du temps perdu » ?|Marcel Proust;Gustave Flaubert;Émile Zola|La célèbre madeleine se trouve dans le premier tome.",
@@ -274,6 +295,9 @@ adultes: {
     "Qui a écrit « L'Amant », prix Goncourt 1984 ?|Marguerite Duras;Annie Ernaux;Françoise Sagan|Annie Ernaux a reçu le prix Nobel en 2022.",
     "Qui a écrit le roman « Bel-Ami » ?|Guy de Maupassant;Émile Zola;Honoré de Balzac|Maupassant publie Bel-Ami en 1885.",
     "Quel peintre a peint « Guernica » en 1937 ?|Pablo Picasso;Joan Miró;Salvador Dalí|Picasso peint Guernica après le bombardement de cette ville basque pendant la guerre d'Espagne.",
+    "Quel écrivain belge a créé le commissaire Maigret ?|Georges Simenon;Maurice Leblanc;Hergé|Georges Simenon a écrit 75 romans avec le commissaire Maigret.",
+    "Qui a peint « La Liberté guidant le peuple » ?|Eugène Delacroix;Jacques-Louis David;Gustave Courbet|Ce tableau de 1830 est exposé au musée du Louvre.",
+    "Quelle romancière a écrit « Changer l'eau des fleurs » ?|Valérie Perrin;Guillaume Musso;Joël Dicker|Le roman est sorti en 2018. Jean-Pierre Jeunet l'a adapté au cinéma en 2026."
   ],
   nat: [
     "Quel est l'oiseau le plus rapide en piqué ?|Le faucon pèlerin;L'aigle royal;Le martinet|Il peut dépasser 300 km/h.",
@@ -288,6 +312,8 @@ adultes: {
     "Combien de temps dure environ la gestation d'une vache ?|9 mois;3 mois;18 mois|Environ 280 jours, presque comme chez l'humain.",
     "Quel oiseau marin au bec coloré niche sur l'archipel des Sept-Îles, en Bretagne ?|Le macareux moine;Le goéland argenté;Le grand cormoran|Les Sept-Îles abritent la principale colonie de macareux de France.",
     "Quel arbre figure sur le drapeau du Liban ?|Le cèdre;L'olivier;Le palmier|Le cèdre du Liban est le symbole du pays.",
+    "Combien de temps une tortue géante des Galápagos peut-elle vivre ?|Plus de 100 ans;Environ 20 ans;Environ 50 ans|Ces tortues font partie des animaux qui vivent le plus longtemps sur Terre.",
+    "Comment distinguer un sapin d'un pin ?|Le sapin a des aiguilles une par une, le pin les a en petits groupes;Le sapin n'a pas d'aiguilles;Le pin perd toutes ses aiguilles en hiver|Les aiguilles du pin poussent par groupes de deux, trois ou cinq."
   ],
   cuis: [
     "De quelle ville vient la bouillabaisse ?|Marseille;Nice;Bordeaux|Une soupe de poissons de roche.",
@@ -302,6 +328,9 @@ adultes: {
     "Combien de desserts sont traditionnellement servis à Noël en Provence ?|13;7;24|On dit qu'ils représentent le Christ et les douze apôtres.",
     "Avec quel lait fabrique-t-on le roquefort ?|Le lait de brebis;Le lait de vache;Le lait de chèvre|Le roquefort est un fromage à pâte persillée au lait cru de brebis.",
     "Quel champignon très recherché est surnommé le « diamant noir » ?|La truffe noire;Le cèpe;La morille|La truffe noire du Périgord est l'une des plus réputées.",
+    "Quels ingrédients sont à la base de la sauce béchamel ?|Beurre, farine et lait;Œufs et huile;Tomates et oignons|On fait d'abord un roux avec le beurre et la farine, puis on ajoute le lait.",
+    "De quel pays vient le stollen, gâteau de Noël aux fruits secs ?|L'Allemagne;La Suède;La Belgique|Le stollen le plus célèbre est celui de Dresde.",
+    "Quelle viande est traditionnellement utilisée dans le bœuf bourguignon ?|Le bœuf;Le porc;L'agneau|Le bœuf mijote longuement dans du vin rouge de Bourgogne."
   ],
   lang: [
     "Que signifie « tirer les marrons du feu » ?|Profiter du travail d'un autre (ou prendre des risques pour un autre);Faire griller des châtaignes;Éteindre un incendie|L'expression vient d'une fable de La Fontaine.",
@@ -315,6 +344,9 @@ adultes: {
     "Que signifie « faire long feu » ?|Échouer, rater son effet;Durer très longtemps;Réussir brillamment|À l'origine, une charge qui brûlait trop lentement ne partait pas : le coup était raté.",
     "Que signifie « se mettre sur son trente-et-un » ?|S'habiller de façon très élégante;Arriver le 31 du mois;Se mettre en colère|On met ses plus beaux habits pour une grande occasion.",
     "Que désigne le mot « gageure » ?|Une action très difficile à réussir;Un pari gagné d'avance;Une petite somme d'argent|Le mot se prononce « gajure ».",
+    "Comment appelle-t-on une personne qui ne mange ni viande ni poisson, mais mange des œufs et des produits laitiers ?|Végétarienne;Végétalienne;Flexitarienne|Une personne végétalienne ne mange aucun produit d'origine animale.",
+    "Combien de voyelles compte l'alphabet français ?|6;5;7|A, E, I, O, U et Y.",
+    "Que signifie l'expression « avoir du pain sur la planche » ?|Avoir beaucoup de travail;Être très riche;Préparer le repas|L'expression veut dire avoir beaucoup de choses à faire."
   ],
 },
 });

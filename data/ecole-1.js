@@ -29,6 +29,7 @@ ps: {
     "Combien as-tu de nez ?|1;2;3|On a un seul nez.",
     "Combien as-tu de mains ?|2;1;5|On a deux mains : la droite et la gauche.",
     "Combien y a-t-il de 🎄 ?  🎄 🎄 🎄|3;2;4|On compte en montrant chaque sapin du doigt : 1, 2, 3.",
+    "Combien y a-t-il de bougies ? 🕯️🕯️|2;3;1|On compte : une, deux. Il y a 2 bougies."
   ],
   monde: [
     "De quelle couleur est la banane ?|Jaune 💛;Bleue 💙;Rouge ❤️|Une banane bien mûre est jaune.",
@@ -88,6 +89,7 @@ ms: {
     "Que faut-il faire avant de manger ?|Se laver les mains 🧼;Se coucher;Mettre son manteau|On se lave les mains pour enlever les microbes.",
     "Qui soigne les malades ?|Le médecin 🩺;Le pompier 🚒;Le facteur 📮|Le médecin soigne les malades.",
     "Qui éteint le feu ?|Le pompier 🚒;Le boulanger 🥖;Le jardinier 🌱|Les pompiers éteignent les incendies.",
+    "Quand il neige ❄️, il fait…|Froid 🥶;Chaud 🥵;Très chaud ☀️|La neige tombe quand il fait très froid."
   ],
 },
 gs: {
@@ -118,6 +120,7 @@ gs: {
     "Quel jour vient après lundi ?|Mardi;Mercredi;Dimanche|Lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
     "Combien y a-t-il de jours dans une semaine ?|7;5;10|Une semaine a 7 jours.",
     "Combien font 4 + 2 ?  🍪🍪🍪🍪 + 🍪🍪|6;5;7|4 biscuits et encore 2 biscuits, ça fait 6 biscuits.",
+    "🎁🎁🎁 et encore 🎁 : combien de cadeaux en tout ?|4;3;5|3 cadeaux plus 1 cadeau, ça fait 4 cadeaux."
   ],
   monde: [
     "De quoi une plante a-t-elle besoin pour pousser ?|D'eau et de lumière;De chocolat;De bruit|Une plante a besoin d'eau, de lumière et de terre.",
@@ -163,6 +166,7 @@ cp: {
     "Quel nombre vient juste avant 20 ?|19;21;10|On compte : 18, 19, 20. Juste avant 20, il y a 19.",
     "Combien font 10 + 5 ?|15;14;16|Une dizaine et cinq unités, ça fait 15.",
     "Quel nombre vient juste après 29 ?|30;28;31|Après 29, on passe à la dizaine suivante : 30.",
+    "Combien font 10 + 7 ?|17;16;18|1 dizaine et 7 unités, cela fait 17."
   ],
   monde: [
     "Combien y a-t-il de saisons dans une année ?|4;2;12|Printemps, été, automne, hiver : 4 saisons.",
@@ -175,6 +179,7 @@ cp: {
     "Que mange la vache ?|De l'herbe 🌿;Des souris;Du poisson|La vache est herbivore : elle mange de l'herbe.",
     "Que mange le lion ?|De la viande 🥩;De l'herbe;Des fruits|Le lion est carnivore.",
     "Quel objet fonctionne avec l'électricité ?|Une lampe 💡;Un vélo;Un crayon|La lampe a besoin d'électricité pour s'allumer.",
+    "Quelle saison commence à la fin du mois de décembre ?|L'hiver;L'été;Le printemps|L'hiver commence vers le 21 décembre, la nuit la plus longue de l'année."
   ],
   en: [
     "Comment dit-on « bonjour » en anglais ?|Hello;Goodbye;Thank you|Hello = bonjour.",
@@ -185,6 +190,7 @@ cp: {
     "Comment dit-on « un, deux, trois » ?|One, two, three;Ten, nine, eight;Red, blue, green|One = 1, two = 2, three = 3.",
     "Que veut dire « yellow » ?|Jaune;Vert;Noir|Yellow = jaune.",
     "Que veut dire « goodbye » ?|Au revoir;Bonjour;S'il te plaît|Goodbye = au revoir.",
+    "Comment dit-on « sapin de Noël » en anglais ?|Christmas tree;Christmas card;Christmas hat|« Tree » veut dire arbre : un Christmas tree, c'est un sapin de Noël."
   ],
 },
 ce1: {
@@ -215,6 +221,8 @@ ce1: {
     "Combien font 36 + 20 ?|56;38;54|On ajoute 2 dizaines : 3 dizaines + 2 dizaines = 5 dizaines, donc 56.",
     "Quel est le double de 15 ?|30;25;20|Le double, c'est deux fois le nombre : 15 + 15 = 30.",
     "Combien font 45 - 10 ?|35;55;44|On enlève une dizaine : 45 - 10 = 35.",
+    "Combien font 7 × 2 ?|14;12;16|7 fois 2, c'est 7 + 7 = 14.",
+    "Combien font 45 + 20 ?|65;55;75|On ajoute 2 dizaines à 45 : cela fait 65."
   ],
   monde: [
     "À quel état est l'eau dans un glaçon ?|Solide;Liquide;Gazeux|La glace est de l'eau à l'état solide.",
@@ -268,6 +276,8 @@ ce2: {
     "Combien font 7 × 8 ?|56;54;48|Dans la table de 7 (ou de 8) : 7 × 8 = 56.",
     "Combien de jours y a-t-il au mois de décembre ?|31;30;28|Décembre a 31 jours. On peut le vérifier en comptant sur les bosses des poings.",
     "Combien font 6 × 9 ?|54;56;45|6 × 9 = 54. Astuce : 6 × 10 = 60, moins 6, ça fait 54.",
+    "Combien font 8 × 5 ?|40;45;35|Dans la table de 5 : 8 × 5 = 40.",
+    "Quel est le double de 25 ?|50;45;52|Le double, c'est deux fois le nombre : 25 + 25 = 50."
   ],
   monde: [
     "Qu'est-ce qu'un herbivore ?|Un animal qui mange des plantes;Un animal qui mange de la viande;Une plante|Herbivore : qui mange de l'herbe et des plantes.",
@@ -291,6 +301,7 @@ ce2: {
     "Quel est le pluriel de « a cat » ?|cats;cates;cat|En anglais, on ajoute souvent un s.",
     "Que veut dire « brother » ?|Frère;Sœur;Cousin|Brother = frère, sister = sœur.",
     "Quel nombre est « twelve » ?|12;20;2|Twelve = 12.",
+    "Comment dit-on « un cadeau » en anglais ?|A present;A pencil;A parent|On dit « a present » ou « a gift »."
   ],
 },
 cm1: {
@@ -321,6 +332,8 @@ cm1: {
     "Combien font 125 × 4 ?|500;400;525|4 fois 100 = 400 et 4 fois 25 = 100, donc 400 + 100 = 500.",
     "Quel est le reste de la division de 17 par 5 ?|2;3;1|17 = 5 × 3 + 2 : le quotient est 3 et le reste est 2.",
     "Combien vaut 1/4 de 20 ?|5;4;10|On partage 20 en 4 parts égales : 20 ÷ 4 = 5.",
+    "Combien de millimètres y a-t-il dans 1 centimètre ?|10;100;1 000|1 cm = 10 mm. Regarde ta règle : il y a 10 petits traits entre deux chiffres.",
+    "Combien font 0,5 + 0,5 ?|1;0,10;10|Un demi plus un demi, cela fait un entier : 1."
   ],
   monde: [
     "De quoi sont composés les aliments qui construisent les muscles ?|Des protéines;Des sucres rapides;De l'eau seulement|Viande, poisson, œufs, légumineuses apportent des protéines.",
@@ -331,6 +344,7 @@ cm1: {
     "Pourquoi trie-t-on les déchets ?|Pour les recycler;Pour les cacher;Pour les brûler tous|Le tri permet de recycler le verre, le papier, le plastique…",
     "À quelle température l'eau pure se transforme-t-elle en glace ?|0 °C;10 °C;-20 °C|Au niveau de la mer, l'eau pure gèle à 0 °C : c'est la solidification.",
     "Comment s'appelle le passage de l'eau liquide à la vapeur ?|La vaporisation;La solidification;La fusion|Quand l'eau chauffe et bout, elle se vaporise et devient un gaz.",
+    "Quel animal dort presque tout l'hiver (il hiberne) en France ?|Le hérisson;Le renard;Le pigeon|Le hérisson hiberne de l'automne au printemps. Le renard et le pigeon restent actifs en hiver."
   ],
   hg: [
     "Comment s'appelaient les habitants de la Gaule ?|Les Gaulois;Les Romains;Les Vikings|Avant les Romains, la Gaule était habitée par les Gaulois.",
@@ -342,6 +356,7 @@ cm1: {
     "Combien la France compte-t-elle de régions en métropole ?|13;22;101|Depuis 2016, la France métropolitaine compte 13 régions.",
     "Qui dirige une commune ?|Le maire;Le président;Le préfet|Le maire est élu par le conseil municipal.",
     "Au Moyen Âge, comment appelle-t-on les paysans qui ne sont pas libres et dépendent d'un seigneur ?|Les serfs;Les chevaliers;Les vassaux|Les serfs sont attachés à la terre du seigneur et ne peuvent pas la quitter.",
+    "En quelle année Charlemagne est-il couronné empereur ?|800;1515;1789|Charlemagne est couronné empereur à Rome le jour de Noël de l'an 800."
   ],
   en: [
     "Que veut dire « I can swim » ?|Je sais nager;Je veux nager;Je nage pas|Can = savoir / pouvoir.",
@@ -381,6 +396,8 @@ cm2: {
     "Combien font 3,5 + 2,75 ?|6,25;5,80;6,15|On aligne les virgules : 3,50 + 2,75 = 6,25.",
     "Combien de minutes y a-t-il dans 2 heures et demie ?|150 minutes;250 minutes;130 minutes|2 heures = 120 minutes, plus une demi-heure = 30 minutes, donc 150 minutes.",
     "Combien font 0,5 × 12 ?|6;0,6;60|Multiplier par 0,5, c'est prendre la moitié : 12 ÷ 2 = 6.",
+    "Quelle est l'aire d'un rectangle de 4 cm sur 3 cm ?|12 cm²;7 cm²;14 cm²|Aire du rectangle = longueur × largeur = 4 × 3 = 12 cm².",
+    "Combien font 10 % de 50 ?|5;10;0,5|10 % d'un nombre, c'est ce nombre divisé par 10 : 50 ÷ 10 = 5."
   ],
   monde: [
     "Quel organe filtre le sang ?|Les reins;Les poumons;L'estomac|Les reins filtrent le sang et fabriquent l'urine.",
@@ -391,6 +408,7 @@ cm2: {
     "Qu'est-ce qu'une chaîne alimentaire ?|Qui mange qui dans la nature;Un magasin;Une recette|Exemple : herbe → lapin → renard.",
     "Comment s'appelle le mouvement de la Terre qui tourne sur elle-même en 24 heures ?|La rotation;La révolution;L'éclipse|La rotation de la Terre crée l'alternance du jour et de la nuit.",
     "Combien de temps met la Terre pour faire le tour du Soleil ?|Environ 365 jours (un an);24 heures;Un mois|C'est la révolution de la Terre : elle dure environ 365 jours et un quart.",
+    "Pourquoi les journées sont-elles plus courtes en hiver en France ?|À cause de l'inclinaison de la Terre;Parce que la Terre est plus loin du Soleil;Parce que le Soleil brille moins fort|L'axe de la Terre est penché : en hiver, notre moitié de la Terre reçoit moins longtemps la lumière du Soleil."
   ],
   hg: [
     "En quelle année a commencé la Révolution française ?|1789;1492;1914|La prise de la Bastille a eu lieu le 14 juillet 1789.",

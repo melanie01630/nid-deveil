@@ -31,6 +31,7 @@ window.ECOLE_CYCLES = {
       "Comment s'appelle un groupe de musiciens qui jouent ensemble de la musique classique ?|Un orchestre;Une chorale;Une fanfare de rue|La chorale, elle, chante.",
       "Une sculpture, c'est une œuvre…|en volume;plate;sonore|On peut tourner autour d'une sculpture.",
       "Que fait le chef d'orchestre ?|Il dirige les musiciens;Il joue du piano;Il vend les places|Avec sa baguette, il donne le rythme.",
+      "Qui a composé la musique du ballet « Casse-Noisette », souvent joué à Noël ?|Tchaïkovski;Mozart;Beethoven|Piotr Ilitch Tchaïkovski l'a composé en Russie, en 1892."
     ],
   },
   arts3: {
@@ -48,6 +49,7 @@ window.ECOLE_CYCLES = {
       "Qu'est-ce qu'une installation en art contemporain ?|Une œuvre qui occupe un espace;Un dessin au crayon;Une photo d'identité|Le spectateur entre souvent dans l'œuvre.",
       "Qu'est-ce que le street art ?|L'art réalisé dans la rue;L'art des musées;La sculpture antique|Fresques, graffitis, collages sur les murs.",
       "Qu'est-ce que la perspective en dessin ?|Donner l'illusion de la profondeur;Dessiner seulement des ronds;Colorier|Les lignes se rejoignent vers un point de fuite.",
+      "Quel compositeur français a écrit l'opéra « Carmen » ?|Georges Bizet;Giuseppe Verdi;Frédéric Chopin|Georges Bizet a créé Carmen à Paris en 1875."
     ],
   },
   emc: {
@@ -79,6 +81,7 @@ window.ECOLE_CYCLES = {
       "Qu'est-ce qu'une fausse information (fake news) ?|Une information fausse présentée comme vraie;Un article de dictionnaire;Une publicité|Il faut vérifier la source avant de partager.",
       "Qu'est-ce qu'un délégué de classe ?|Un élève élu pour représenter la classe;Le directeur;Un parent|Les élèves votent pour leurs délégués.",
       "Qu'est-ce que la solidarité ?|S'entraider;Se moquer;Gagner seul|Être solidaire, c'est aider les autres.",
+      "Que veut dire « être bénévole » ?|Aider les autres sans être payé;Travailler pour gagner beaucoup d'argent;Refuser d'aider|Les bénévoles donnent de leur temps, par exemple dans les associations qui aident les plus pauvres en hiver."
     ],
   },
   emc3: {
@@ -94,6 +97,7 @@ window.ECOLE_CYCLES = {
       "Que signifie « identité numérique » ?|L'ensemble des traces laissées en ligne;Une carte d'identité;Un mot de passe|Photos, commentaires, profils construisent notre image en ligne.",
       "Qu'est-ce que l'égalité femmes-hommes ?|Les mêmes droits et chances pour tous;Moins de droits pour les femmes;Un sport mixte seulement|Elle est inscrite dans la Constitution.",
       "Combien de députés à l'Assemblée nationale ?|577;100;348|Le Sénat compte 348 sénateurs.",
+      "Quel jour a lieu la Journée internationale des droits de l'enfant ?|Le 20 novembre;Le 8 mars;Le 14 juillet|La Convention des droits de l'enfant a été adoptée par l'ONU le 20 novembre 1989."
     ],
   },
   eps: {
@@ -109,6 +113,7 @@ window.ECOLE_CYCLES = {
       "Combien d'heures de sommeil pour un enfant de 8 ans environ ?|10 à 11 heures;5 heures;15 heures|Le sommeil aide à grandir et à apprendre.",
       "Que faut-il faire après un effort ?|Boire de l'eau et s'étirer doucement;Manger des bonbons;Repartir en courant très vite|Boire et s'étirer aide le corps à récupérer.",
       "Dans quel sport fait-on des roulades et des équilibres ?|La gymnastique;Le football;Le basket|En gymnastique, on travaille les roulades, les équilibres et les sauts.",
+      "Pour faire du sport dehors quand il fait froid, que faut-il porter ?|Plusieurs couches de vêtements;Un short et un tee-shirt;Un maillot de bain|Plusieurs couches gardent la chaleur, et on peut en enlever une quand on a chaud."
     ],
   },
   eps2: {
@@ -125,6 +130,7 @@ window.ECOLE_CYCLES = {
       "Au basket, combien de points vaut un panier marqué derrière la ligne à 3 points ?|3;2;1|Derrière la ligne, le panier vaut 3 points. Un lancer franc vaut 1 point.",
       "Au rugby, combien de points vaut un essai ?|5;3;7|Un essai vaut 5 points, et la transformation réussie en ajoute 2.",
       "Au badminton, comment s'appelle l'objet que l'on frappe avec la raquette ?|Le volant;La balle;Le palet|Au badminton, on joue avec un volant en plumes ou en plastique.",
+      "Au volley-ball, combien de joueurs par équipe sont sur le terrain ?|6;5;11|Une équipe de volley-ball joue avec 6 joueurs sur le terrain."
     ],
   },
   tech: {
@@ -143,6 +149,7 @@ window.ECOLE_CYCLES = {
       "Qu'est-ce qu'une énergie fossile ?|Pétrole, gaz, charbon;Solaire;Éolien|Elles viennent de restes très anciens d'êtres vivants.",
       "Que fait un panneau solaire photovoltaïque ?|Il transforme la lumière en électricité;Il chauffe l'eau seulement;Il produit du vent|Les cellules photovoltaïques produisent du courant.",
       "Quel élément d'un ordinateur garde les fichiers même quand il est éteint ?|Le disque dur ou le SSD;La mémoire vive;Le processeur|La mémoire vive s'efface à l'extinction, alors que le disque garde les fichiers.",
+      "Dans une guirlande lumineuse moderne, quel composant produit la lumière ?|Une LED;Un moteur;Un aimant|Une LED (diode électroluminescente) produit de la lumière en consommant très peu d'électricité."
     ],
   },
   es: {
@@ -162,6 +169,7 @@ window.ECOLE_CYCLES = {
       "Que veut dire « ¿Qué hora es? » ?|Quelle heure est-il ?;Qu'est-ce que c'est ?;Quel temps fait-il ?|Hora = heure.",
       "Comment dit-on « Joyeux Noël » en espagnol ?|¡Feliz Navidad!;¡Buenas noches!;¡Feliz cumpleaños!|Navidad veut dire Noël. Feliz cumpleaños veut dire joyeux anniversaire.",
       "Comment dit-on « la neige » en espagnol ?|La nieve;La lluvia;El sol|La nieve = la neige, la lluvia = la pluie, el sol = le soleil.",
+      "Comment dit-on « les Rois mages » en espagnol ?|Los Reyes Magos;Los Reyes Altos;Las Reinas Magas|En Espagne, beaucoup d'enfants reçoivent leurs cadeaux le 6 janvier, le jour des Rois mages."
     ],
   },
   de: {
@@ -178,6 +186,7 @@ window.ECOLE_CYCLES = {
       "Où se place le verbe conjugué dans une phrase déclarative allemande ?|En 2e position;À la fin;En premier toujours|Heute gehe ich ins Kino.",
       "Quelle est la capitale de l'Allemagne ?|Berlin;Munich;Hambourg|Berlin est la capitale.",
       "Comment dit-on « Joyeux Noël » en allemand ?|Frohe Weihnachten;Gute Nacht;Alles Gute zum Geburtstag|Weihnachten veut dire Noël. Gute Nacht veut dire bonne nuit.",
+      "Comment dit-on « le sapin » en allemand ?|der Tannenbaum;der Schneemann;das Geschenk|« Der Tannenbaum » est le sapin. Le sapin de Noël se dit aussi « der Weihnachtsbaum »."
     ],
   },
 };

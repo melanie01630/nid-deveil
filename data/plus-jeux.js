@@ -117,7 +117,15 @@ window.BLAGUES = [
   { a: 'f', q: "Pourquoi les calendriers sont-ils toujours stressés ?", r: "Parce que leurs jours sont comptés." },
   { a: 'f', q: "Pourquoi le Père Noël est-il si doué en informatique ?", r: "Parce qu'il sait toujours qui a été sage, grâce aux cookies." },
   { a: 'f', q: "L'ordinateur m'a dit que mon mot de passe « 123456 » était trop faible.", r: "Alors j'ai mis « 1234567 ». On ne m'arrête plus." },
-  { a: 'f', q: "Ma voiture fait un drôle de bruit quand je freine.", r: "Le garagiste m'a rassuré : « C'est normal, c'est le bruit de la facture qui arrive. »" }
+  { a: 'f', q: "Ma voiture fait un drôle de bruit quand je freine.", r: "Le garagiste m'a rassuré : « C'est normal, c'est le bruit de la facture qui arrive. »" },
+  { a: 'p', q: "Que dit le chocolat chaud à la guimauve ?", r: "Allez, saute, l'eau est bonne !" },
+  { a: 'm', q: "Quel est le fruit préféré des profs d'histoire ?", r: "Les dattes !" },
+  { a: 'g', q: "Pourquoi les bonshommes de neige détestent les examens ?", r: "Parce qu'ils ont peur de fondre sous la pression !" },
+  { a: 'f', q: "Ma liste de bonnes résolutions pour l'an prochain est déjà prête.", r: "C'est la même que l'an dernier. Au moins, elle est bien rodée." },
+  { a: 'f', q: "Pourquoi les sapins de Noël sont-ils nuls en couture ?", r: "Parce qu'ils perdent toujours leurs aiguilles." },
+  { a: 'f', q: "Au repas de Noël, mon oncle m'a demandé ce que je faisais dans la vie.", r: "J'ai répondu : « Je réponds à cette question une fois par an. »" },
+  { a: 'f', q: "Qu'est-ce qu'un steak qui n'en est pas un ?", r: "Une pastèque." },
+  { a: 'f', q: "J'ai mis « gestion d'équipe » dans mes compétences sur mon CV.", r: "En vrai, c'est moi qui choisis le resto le vendredi midi." }
 ];
 
 window.DEVINETTES = [
@@ -149,7 +157,10 @@ window.DEVINETTES = [
   { a: 'g', q: "Je commence par un E, je finis par un E, et je ne contiens souvent qu'une seule lettre. Qui suis-je ?", r: "Une enveloppe" },
   { a: 'p', q: "Je suis orange, je pousse dans la terre et les lapins me croquent. Qui suis-je ?", r: "La carotte" },
   { a: 'm', q: "Je suis ronde, je brille accrochée au sapin, mais si je tombe, je peux me casser. Qui suis-je ?", r: "Une boule de Noël" },
-  { a: 'g', q: "Plus tu en fais, plus tu en laisses derrière toi. Que sont-ils ?", r: "Des pas" }
+  { a: 'g', q: "Plus tu en fais, plus tu en laisses derrière toi. Que sont-ils ?", r: "Des pas" },
+  { a: 'p', q: "J'ai un habit rouge, une barbe blanche et je passe par la cheminée. Qui suis-je ?", r: "Le Père Noël" },
+  { a: 'm', q: "J'ai plein de petites portes et, chaque matin de décembre, on en ouvre une. Qui suis-je ?", r: "Le calendrier de l'Avent" },
+  { a: 'g', q: "Je suis faite d'eau, mais si on me met dans l'eau chaude, je disparais. Qui suis-je ?", r: "La glace" }
 ];
 
 window.ENIGMES = [
@@ -171,7 +182,9 @@ window.ENIGMES = [
   { a: 'g', q: "Un escargot monte un mur de 10 m : 3 m le jour, il redescend de 2 m la nuit. En combien de jours arrive-t-il en haut ?", r: "8 jours : le 8e jour il atteint 10 m en journée et n'a plus à redescendre." },
   { a: 'g', q: "Dans un tiroir tout noir, il y a 10 chaussettes rouges et 10 chaussettes bleues. Combien dois-tu en prendre au minimum pour être sûr d'avoir deux chaussettes de la même couleur ?", r: "3 : avec 3 chaussettes et seulement 2 couleurs, deux sont forcément pareilles." },
   { a: 'm', q: "Pour faire un bonhomme de neige, il faut 3 boules de neige. Combien de boules faut-il pour faire 4 bonshommes ?", r: "12 boules : 3 + 3 + 3 + 3 = 12." },
-  { a: 'g', q: "Dans une famille, chaque enfant a au moins un frère et au moins une sœur. Combien d'enfants y a-t-il au minimum ?", r: "4 enfants : 2 garçons et 2 filles. Chaque garçon a un frère et des sœurs, chaque fille a une sœur et des frères." }
+  { a: 'g', q: "Dans une famille, chaque enfant a au moins un frère et au moins une sœur. Combien d'enfants y a-t-il au minimum ?", r: "4 enfants : 2 garçons et 2 filles. Chaque garçon a un frère et des sœurs, chaque fille a une sœur et des frères." },
+  { a: 'm', q: "Le Père Noël attelle 5 rennes à son traîneau et se tient debout à côté. Combien de pattes et de jambes touchent le sol ?", r: "22 : 5 rennes × 4 pattes = 20, plus les 2 jambes du Père Noël." },
+  { a: 'g', q: "Léna a autant de frères que de sœurs. Son frère Tom a deux fois plus de sœurs que de frères. Combien d'enfants y a-t-il dans la famille ?", r: "7 enfants : 4 filles et 3 garçons. Léna a 3 sœurs et 3 frères, Tom a 4 sœurs et 2 frères." }
 ];
 
 window.QUIZ = [
@@ -217,5 +230,8 @@ window.QUIZ = [
   { a: 'f', q: "Combien de dents de lait un enfant a-t-il en général à 3 ans ?", o: ["10", "20", "28"], r: 1 },
   { a: 'p', q: "Quels animaux tirent le traîneau du Père Noël ?", o: ["Les rennes", "Les vaches", "Les lapins"], r: 0 },
   { a: 'm', q: "Quel jour fête-t-on la Saint-Nicolas ?", o: ["Le 6 décembre", "Le 25 décembre", "Le 1er janvier"], r: 0 },
-  { a: 'g', q: "Combien de dimanches compte la période de l'Avent, avant Noël ?", o: ["2", "4", "6"], r: 1 }
+  { a: 'g', q: "Combien de dimanches compte la période de l'Avent, avant Noël ?", o: ["2", "4", "6"], r: 1 },
+  { a: 'p', q: "Avec quoi fait-on souvent le nez du bonhomme de neige ?", o: ["Une carotte", "Une banane", "Une fraise"], r: 0 },
+  { a: 'm', q: "Combien de branches a un flocon de neige ?", o: ["4", "6", "10"], r: 1 },
+  { a: 'g', q: "Dans quel pays se trouve Rovaniemi, la ville connue comme le « village du Père Noël » ?", o: ["La Norvège", "La Finlande", "Le Canada"], r: 1 }
 ];

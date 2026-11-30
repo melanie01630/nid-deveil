@@ -5,20 +5,19 @@
    k possibles : 'Activité', 'Recette', 'Blague', 'Devinette', 'Énigme', 'Astuce', 'Film' (FILMS), 'Nouveauté' (NOUV),
                  'Adulte' (ADULTES, visible seulement dans l'espace adultes), 'Vidéos', 'Bon plan', 'Info' (texte libre dans x) */
 window.SEMAINE = {
-  date: '23/11/2026',
+  date: '30/11/2026',
   items: [
-    { k: 'Activité', t: "La couronne de l'Avent en papier", x: "Une bougie en papier de plus chaque dimanche, dès le 29 novembre" },
-    { k: 'Recette', t: "Roses des sables", x: "Chocolat et corn flakes, sans four : les petits font tout" },
-    { k: 'Activité', t: "La balade des lumières de Noël", x: "Un bingo des décorations à la tombée de la nuit" },
-    { k: 'Nouveauté', t: "Harry Potter à l'école des sorciers", x: "La grande série arrive sur HBO Max le 25 décembre" },
-    { k: 'Recette', t: "Tartiflette", x: "Le plat chaud et fondant des soirs d'hiver" },
-    { k: 'Activité', t: "Les petits bonshommes de la Saint-Nicolas", x: "Des bonshommes en brioche à façonner pour le 6 décembre" },
-    { k: 'Nouveauté', t: "Wildwood : La Prophétie de la forêt", x: "Au cinéma le 9 décembre, par le studio de Coraline" },
-    { k: 'Activité', t: "Les étiquettes cadeaux tamponnées", x: "Des tampons en pomme de terre pour signer les cadeaux" },
-    { k: 'Nouveauté', t: "Ray Gunn", x: "Le film d'animation de Brad Bird, sur Netflix le 18 décembre" },
-    { k: 'Devinette', t: "Je suis ronde, je brille accrochée au sapin, mais si je tombe, je peux me casser. Qui suis-je ?", x: "La devinette de la semaine" },
-    { k: 'Info', t: "Nouveaux exercices, histoires et coloriages", x: "Cette semaine : 31 nouveaux exercices d'école, 60 nouvelles questions de culture G, 2 coloriages (« Le renne de Noël » et « La maison en pain d'épices »), 2 nouvelles histoires à lire (« Les bottes rouges de Yaya » et « Le calendrier des petits bonheurs »), un gratin dauphinois, de nouvelles blagues et devinettes, et 5 nouvelles blagues pour adultes." },
-    { k: 'Adulte', t: "Dune : Troisième partie", x: "Au cinéma le 16 décembre" },
-    { k: 'Adulte', t: "Changer l'eau des fleurs", x: "Le roman de Valérie Perrin par Jeunet, le 9 décembre" }
+    { k: 'Activité', t: "Le sapin de fruits", x: "Un sapin de Noël à croquer, en kiwis et clémentines" },
+    { k: 'Recette', t: "Bonshommes en pain d'épices", x: "Les biscuits de Noël à découper et à décorer en famille" },
+    { k: 'Activité', t: "Le paquet cadeau en tissu noué", x: "Un joli paquet sans scotch ni papier jeté" },
+    { k: 'Nouveauté', t: "Jumanji : Bienvenue dans notre monde", x: "Le jeu magique déborde dans le vrai monde, au cinéma le 23 décembre" },
+    { k: 'Activité', t: "La carte de Noël pop-up", x: "Un sapin qui surgit quand on ouvre la carte" },
+    { k: 'Recette', t: "Endives au jambon", x: "Le gratin d'hiver, avec l'astuce pour enlever l'amertume" },
+    { k: 'Activité', t: "Le photophore étoilé", x: "Un pot de confiture qui brille doucement le soir" },
+    { k: 'Nouveauté', t: "Fraggle Rock : Un cadeau pour les fêtes", x: "Un spectacle de Noël en chansons sur Apple TV, le 4 décembre" },
+    { k: 'Blague', t: "Que dit le chocolat chaud à la guimauve ?", x: "La blague de la semaine" },
+    { k: 'Info', t: "Nouveaux exercices, histoires et coloriages", x: "Cette semaine : 34 nouveaux exercices d'école, 58 nouvelles questions de culture G (nouveaux thèmes Mots pour les 4-6 ans et Célébrités pour les 13-17 ans), 2 coloriages (« Le sapin décoré » et « Le manchot sur la banquise »), 2 nouvelles histoires à lire (« La lettre envolée de Kofi » et « La coupure de courant »), de nouvelles blagues, devinettes et énigmes, et 5 nouvelles blagues pour adultes." },
+    { k: 'Adulte', t: "Les Nouvelles Mésaventures de Cliff Booth", x: "Brad Pitt, Fincher et Tarantino, sur Netflix le 23 décembre" },
+    { k: 'Adulte', t: "Materialists", x: "La comédie romantique avec Dakota Johnson, sur Netflix le 2 décembre" }
   ]
 };

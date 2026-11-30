@@ -2,13 +2,12 @@
    Chaque bouton ouvre la recherche dans l'appli (TikTok, Instagram) ou YouTube.
    c = catégorie, t = titre, d = description, q = recherche TikTok/YouTube, h = hashtag (sans #), y = recherche YouTube (facultatif)
    Pour ajouter une idée : copie une ligne et change les mots. */
-window.VIDEOS_DATE = '23 novembre 2026';
+window.VIDEOS_DATE = '30 novembre 2026';
 window.VIDEOS_CATS = { buzz: 'Ça cartonne', quotidien: 'Vie de quartier', humour: 'Fous rires', astuces: 'Astuces', recettes: 'Recettes', activites: 'Activités enfants', fetes: 'Fêtes et Noël' };
 window.VIDEOS = [
   /* Ça cartonne en ce moment */
   { c: 'buzz', t: 'Le calendrier de l’Avent fait maison', d: 'Les idées qui font le tour des réseaux avant décembre : cases à remplir, petits défis, DIY.', q: 'calendrier de l avent maison enfants', h: 'calendrierdelavent' },
   { c: 'buzz', t: 'Le lutin farceur : les idées de bêtises', d: 'Une bêtise différente chaque matin, des idées faciles avec ce qu’on a à la maison.', q: 'lutin farceur idées bêtises', h: 'lutinfarceur' },
-  { c: 'buzz', t: 'Black Friday : les bons plans des mamans', d: 'Les jouets, vêtements et cadeaux à bon prix. Compare toujours avant d’acheter.', q: 'black friday bons plans maman jouets', h: 'blackfriday' },
   { c: 'buzz', t: 'Le panier cadeau d’hiver', d: 'La tendance du moment : un panier rempli pièce par pièce avec un plaid, des chaussons, un chocolat chaud, une bougie. Une idée de cadeau douce pour une maîtresse, une mamie ou une copine.', q: 'panier cadeau hiver idée burr basket', h: 'burrbasket' },
   { c: 'buzz', t: 'Le compte à rebours avant Noël', d: 'Chaque semaine, les familles filment où elles en sont : sapin, décos, lettre au Père Noël, biscuits. À regarder pour piocher des idées de rituels.', q: 'compte à rebours noël famille idées', h: 'christmascountdown' },
   { c: 'buzz', t: 'Cadeaux de Noël malins et pas chers', d: 'Des idées par âge et par budget, vues par d’autres parents.', q: 'idées cadeaux noël enfants pas cher', h: 'ideecadeau' },
@@ -17,6 +16,7 @@ window.VIDEOS = [
   { c: 'buzz', t: 'Une journée dans la vie d’une maman', d: 'Le format « une journée avec moi » : matin, école, goûter, soirée.', q: 'une journée dans la vie de maman', h: 'journeedemaman' },
   { c: 'buzz', t: 'Les pyjamas de Noël assortis', d: 'Toute la famille en pyjama pareil, même le chien : la photo que tout le monde partage en décembre. Des idées pour en trouver à petit prix ou les personnaliser soi-même.', q: 'pyjama noël assorti famille', h: 'pyjamadenoel' },
   { c: 'buzz', t: 'Le calendrier de l’Avent inversé', d: 'Au lieu de recevoir, on donne : chaque jour de décembre, les enfants mettent un objet dans un carton (conserve, jouet en bon état, produit d’hygiène) pour une association. Une belle façon de parler de partage.', q: 'calendrier de l avent inversé enfants', h: 'calendrierinverse' },
+  { c: 'buzz', t: 'Le Noël rétro des années 90', d: 'La mode qui revient : guirlandes brillantes, grosses ampoules colorées, vieux films de Noël en famille et décos comme chez nos parents. Les vidéos montrent comment recréer cette ambiance douce et nostalgique avec ce qu’on a déjà.', q: 'noël rétro années 90 déco', h: 'noelretro' },
   /* Vie de quartier */
   { c: 'quotidien', t: 'Une maman de quartier et ses enfants', d: 'Des mams comme toi qui filment leur quotidien : le matin pressé, le trajet de l’école, le goûter.', q: 'maman de quartier avec ses enfants', h: 'mamandequartier' },
   { c: 'quotidien', t: 'Routine du matin avec les enfants', d: 'Habillage, petit-déjeuner, cartable : comment elles s’organisent pour partir à l’heure.', q: 'routine du matin maman enfants école', h: 'routinematin' },
@@ -60,6 +60,8 @@ window.VIDEOS = [
   { c: 'fetes', t: 'Recettes de Noël faciles', d: 'Bûches, biscuits, plats de fête sans se ruiner.', q: 'recette noël facile famille', h: 'recettenoel' },
   { c: 'fetes', t: 'Biscuits de Noël à décorer', d: 'Sablés en forme d’étoile ou de sapin, glaçage et vermicelles : les enfants adorent décorer, et les vidéos montrent des techniques simples pour un joli résultat.', q: 'biscuits de noël décorer glaçage enfants', h: 'biscuitsdenoel' },
   { c: 'fetes', t: 'La Saint-Nicolas le 6 décembre', d: 'Dans l’Est et le Nord, on fête saint Nicolas : chaussures devant la porte, pain d’épices et mannele (petits bonshommes briochés). Des idées pour fêter ça à la maison.', q: 'saint nicolas 6 décembre enfants tradition', h: 'saintnicolas' },
+  { c: 'fetes', t: 'Cadeaux faits maison par les enfants', d: 'Bougie décorée, pot de biscuits, cadre photo, marque-page : des cadeaux simples que les enfants fabriquent eux-mêmes pour les grands-parents, la maîtresse ou la nounou.', q: 'cadeau fait maison enfant noël', h: 'cadeaufaitmaison' },
+  { c: 'fetes', t: 'Emballer ses cadeaux sans papier jetable', d: 'Un foulard noué (le furoshiki japonais), du papier kraft tamponné par les enfants ou un vieux journal : des paquets jolis et moins de déchets.', q: 'furoshiki emballage cadeau tissu', h: 'furoshiki' },
   { c: 'fetes', t: 'Idées de thème d’anniversaire', d: 'Décoration, gâteau et jeux pour un anniversaire réussi.', q: 'anniversaire enfant idées thème déco', h: 'anniversaireenfant' },
   { c: 'fetes', t: 'Soirée pyjama réussie', d: 'Programme, jeux, repas et coucher d’une soirée pyjama.', q: 'soirée pyjama enfants idées', h: 'soireepyjama' }
 ];

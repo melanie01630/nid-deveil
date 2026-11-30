@@ -1,15 +1,17 @@
-/* Nouveautés films et séries (France), relevées le 23/11/2026.
+/* Nouveautés films et séries (France), relevées le 30/11/2026.
    ou : Cinéma | Netflix | Prime Video | Disney+ | Apple TV | HBO Max
    pub : famille | ado (vérifie l'âge) | adulte (visible seulement après le code adulte)
    Les dates changent parfois : vérifie toujours sur la plateforme ou au cinéma.
    Pour mettre à jour : ajoute une ligne, change la date de relevé dans NOUV_DATE. */
-window.NOUV_DATE = '23/11/2026';
+window.NOUV_DATE = '30/11/2026';
 window.NOUV_SOURCES = [
   ['Pathé : les films de décembre', 'https://www.pathe.fr/actualites/les-films-de-decembre-2026-a-voir-au-cinema'],
   ['Sortiraparis : films familiaux au cinéma', 'https://www.sortiraparis.com/loisirs/cinema/guides/285926-cinema-decouvrez-les-films-familiaux-a-voir-pres-de-chez-vous-en-ce-moment'],
   ['Sortiraparis : films attendus cet hiver', 'https://www.sortiraparis.com/loisirs/cinema/guides/339060-les-films-les-plus-attendus-au-cinema-cet-hiver-2026-2027'],
   ['Série News : Netflix en décembre', 'https://www.serie-news.com/netflix/nouveautes/72390-netflix-en-decembre-2026-le-calendrier-des-nouveautes-films-et-series-de-ray-gunn-a-emily-in-paris-16-11-2026/'],
   ['Gameblog : Netflix en décembre', 'https://www.gameblog.fr/geek/ed/news/netflix-sorties-confirmees-decembre-2026-ray-gunn-726618'],
+  ['Série News : Apple TV en décembre', 'https://www.serie-news.com/apple-tv/nouveautes-apple-tv/72379-apple-tv-plus-nouveautes-decembre-2026-16-11-2026/'],
+  ['Netflix News : Netflix en décembre', 'https://www.netflix-news.com/articles/programmes/series/1628203-nouveautes-netflix-en-decembre-2026-les-films-et-series-a-ne-pas-manquer-05-11-2026/'],
   ['Série News : Prime Video en décembre', 'https://www.serie-news.com/amazon-prime-video/nouveautes-prime-video/70533-prime-video-en-decembre-2026-lhomme-a-la-hotte-et-maxton-hall-saison-3-ouvrent-les-nouveautes-15-11-2026/'],
   ['Série News : Disney+ en décembre', 'https://www.serie-news.com/disney/nouveautes-disney/70529-disney-en-decembre-2026-jumpers-et-journal-dun-degonfle-ouvrent-la-liste-des-nouveautes-francaises-15-11-2026/'],
   ['Gameblog : Disney+ en décembre', 'https://www.gameblog.fr/geek/ed/news/disney-plus-sorties-confirmees-decembre-2026-726626'],
@@ -39,8 +41,11 @@ window.NOUV = [
   { t: "Carmen, l'oiseau rebelle", d: '2026-12-16', ou: 'Cinéma', k: 'Film d\'animation', pub: 'famille', x: "Un film de Sébastien Laudenbach avec les voix de Camélia Jordana et Milo Machado-Graner." },
   { t: "Avengers : Doomsday", d: '2026-12-16', ou: 'Cinéma', k: 'Super-héros', pub: 'ado', x: "Les héros Marvel s'unissent face au Docteur Fatalis, joué par Robert Downey Jr. Plutôt dès 12 ans." },
   { t: "Dune : Troisième partie", d: '2026-12-16', ou: 'Cinéma', k: 'Science-fiction', pub: 'ado', x: "Paul Atréides est devenu empereur, mais les complots se multiplient. Avec Timothée Chalamet et Zendaya." },
-  { t: "Angry Birds 3", d: '2026-12-23', ou: 'Cinéma', k: 'Film d\'animation', pub: 'famille', x: "Le nouveau film d'animation des oiseaux en colère, pour les vacances de Noël." },
-  { t: "Jumanji 3", d: '2026-12-23', ou: 'Cinéma', k: 'Aventure', pub: 'famille', x: "Dwayne Johnson, Kevin Hart et Jack Black retrouvent le jeu magique." },
+  { t: "Angry Birds 3 : La grande envolée", d: '2026-12-23', ou: 'Cinéma', k: 'Film d\'animation', pub: 'famille', x: "Les oiseaux en colère reviennent pour une nouvelle aventure pleine d'humour, parfaite pour les vacances de Noël." },
+  { t: "Jumanji : Bienvenue dans notre monde", d: '2026-12-23', ou: 'Cinéma', k: 'Aventure', pub: 'famille', x: "Cette fois, le jeu magique déborde dans le monde réel ! Avec Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan. Plutôt dès 8 ans." },
+  { t: "I Play Rocky", d: '2026-12-23', ou: 'Cinéma', k: 'Film biographique', pub: 'ado', x: "Comment le jeune Sylvester Stallone s'est battu pour jouer lui-même le boxeur Rocky qu'il avait inventé. Film de Peter Farrelly." },
+  { t: "The Baltimorons : Noël à Baltimore", d: '2026-12-23', ou: 'Cinéma', k: 'Comédie', pub: 'adulte', x: "Une rencontre inattendue un soir de Noël, dans une comédie tendre de Jay Duplass." },
+  { t: "Avis de tempête", d: '2026-12-30', ou: 'Cinéma', k: 'Comédie', pub: 'famille', x: "Christian Clavier joue le ministre André Malraux, qui doit gérer la disparition de la Joconde. Tiré de la BD Le Ministre et la Joconde." },
   /* ---------- NETFLIX ---------- */
   { t: "Tous en scène 1 et 2", d: '2026-11-01', ou: 'Netflix', k: 'Films d\'animation', pub: 'famille', x: "Des animaux chanteurs et un concours de talents, pour toute la famille." },
   { t: "Scooby-Doo", d: '2026-11-09', ou: 'Netflix', k: 'Film', pub: 'famille', x: "Le célèbre chien et sa bande arrivent sur la plateforme." },
@@ -62,6 +67,10 @@ window.NOUV = [
   { t: "Le Sucre de la vie", d: '2026-12-16', ou: 'Netflix', k: 'Film', pub: 'ado', x: "L'histoire vraie d'une femme qui ouvre sa pâtisserie à Chicago, avec Taraji P. Henson." },
   { t: "Ray Gunn", d: '2026-12-18', ou: 'Netflix', k: 'Film d\'animation', pub: 'ado', x: "Brad Bird, le papa des Indestructibles, imagine un détective du futur qui enquête sur des extraterrestres. Plutôt dès 10 ans." },
   { t: "Emily in Paris, saison 6", d: '2026-12-24', ou: 'Netflix', k: 'Série comédie romantique', pub: 'ado', x: "La dernière saison : Emily voyage entre Paris, la Grèce et Monaco." },
+  { t: "Materialists", d: '2026-12-02', ou: 'Netflix', k: 'Comédie romantique', pub: 'adulte', x: "Une conseillère matrimoniale à New York hésite entre un homme très riche et son ancien amour. Avec Dakota Johnson, Chris Evans et Pedro Pascal." },
+  { t: "Soudain seuls", d: '2026-12-09', ou: 'Netflix', k: 'Film de survie', pub: 'adulte', x: "Un couple se retrouve coincé sur une île déserte près de l'Antarctique. Avec Gilles Lellouche et Mélanie Thierry." },
+  { t: "In Waves", d: '2026-12-11', ou: 'Netflix', k: 'Film d\'animation', pub: 'adulte', x: "L'histoire d'amitié et d'amour entre un jeune skateur dessinateur et un surfeur qui tombe malade. Émouvant." },
+  { t: "Les Nouvelles Mésaventures de Cliff Booth", d: '2026-12-23', ou: 'Netflix', k: 'Film policier', pub: 'adulte', x: "Brad Pitt retrouve son rôle de cascadeur dans le Hollywood de 1977. Film de David Fincher, écrit par Quentin Tarantino." },
   /* ---------- PRIME VIDEO ---------- */
   { t: "The Greatest", d: '2026-11-04', ou: 'Prime Video', k: 'Série', pub: 'ado', x: "Une nouvelle série qui démarre le 4 novembre." },
   { t: "Campus Drivers", d: '2026-11-06', ou: 'Prime Video', k: 'Série française', pub: 'ado', x: "Une série française lancée le 6 novembre." },
@@ -81,6 +90,8 @@ window.NOUV = [
   { t: "Le Testament d'Ann Lee", d: '2026-12-11', ou: 'Disney+', k: 'Drame historique', pub: 'adulte', x: "Amanda Seyfried joue une femme qui a fondé un mouvement religieux au 18e siècle. Film de Mona Fastvold." },
   /* ---------- APPLE TV / HBO MAX ---------- */
   { t: "Stick, saison 2", d: '2026-11-04', ou: 'Apple TV', k: 'Série', pub: 'ado', x: "Le retour de la série avec Owen Wilson." },
+  { t: "Bad Monkey, saison 2", d: '2026-12-02', ou: 'Apple TV', k: 'Série policière comique', pub: 'adulte', x: "Vince Vaughn revient en enquêteur décalé en Floride, un épisode chaque mercredi." },
+  { t: "Fraggle Rock : Un cadeau pour les fêtes", d: '2026-12-04', ou: 'Apple TV', k: 'Film musical de Noël', pub: 'famille', x: "Les petites créatures musiciennes fêtent Noël en chansons, pour toute la famille." },
   { t: "12 12 12", d: '2026-11-13', ou: 'Apple TV', k: 'Nouvelle série', pub: 'adulte', x: "Une série diffusée jusqu'au 25 décembre, avec un épisode chaque vendredi." },
   { t: "The Gilded Age, saison 4", d: '2026-11-02', ou: 'HBO Max', k: 'Série en costumes', pub: 'ado', x: "Un épisode par semaine." },
   { t: "Alice", d: '2026-12-04', ou: 'HBO Max', k: 'Série historique', pub: 'ado', x: "Bérénice Bejo joue Alice Guy, l'une des toutes premières réalisatrices de l'histoire du cinéma, en six épisodes." },

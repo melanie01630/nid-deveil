@@ -30,6 +30,7 @@ Object.assign(window.ECOLE, {
     "Quel est le quotient de 84 par 7 ?|12;14;11|7 × 12 = 84, donc 84 ÷ 7 = 12.",
     "Combien vaut 0,1 × 45 ?|4,5;0,45;45,1|Multiplier par 0,1, c'est diviser par 10 : 45 ÷ 10 = 4,5.",
     "Quel est le périmètre d'un rectangle de 8 cm sur 3 cm ?|22 cm;24 cm;11 cm|Périmètre = 2 × (8 + 3) = 22 cm.",
+    "Combien font 3/4 de 20 ?|15;12;5|On divise 20 par 4 (cela fait 5), puis on multiplie par 3 : 15."
   ],
   sci: [
     "Quelle est l'unité de base du vivant ?|La cellule;L'atome;L'organe|Tous les êtres vivants sont faits de cellules.",
@@ -67,6 +68,7 @@ Object.assign(window.ECOLE, {
     "Que veut dire « What time is it? » ?|Quelle heure est-il ?;Quel temps fait-il ?;Quel âge as-tu ?|Time = l'heure.",
     "Comment dit-on « mon anniversaire est en mai » ?|My birthday is in May;My birthday is on May;My birthday in May is|On dit « in » + mois.",
     "Que veut dire « I've got a headache » ?|J'ai mal à la tête;J'ai faim;J'ai un chapeau|Head + ache (douleur).",
+    "Comment dit-on « décembre » en anglais ?|December;Decembre;Desember|En anglais, les mois prennent une majuscule : December."
   ],
 },
 '5e': {
@@ -96,6 +98,7 @@ Object.assign(window.ECOLE, {
     "Combien vaut 5 - 9 ?|-4;4;-14|On part de 5 et on recule de 9 : on arrive à -4.",
     "Quelle est la moyenne de 8, 12 et 16 ?|12;36;10|On additionne puis on divise par le nombre de valeurs : 36 ÷ 3 = 12.",
     "Quelle est l'aire d'un disque de rayon 3 cm (π ≈ 3,14) ?|28,26 cm²;18,84 cm²;9,42 cm²|Aire = π × r × r = 3,14 × 3 × 3 = 28,26 cm².",
+    "Combien font (−3) + 5 ?|2;−8;8|On part de −3 et on avance de 5 : on arrive à 2."
   ],
   sci: [
     "Quel organe permet les échanges de gaz chez l'humain ?|Les poumons;L'estomac;Le foie|Dans les alvéoles des poumons, le sang prend le dioxygène.",
@@ -161,6 +164,8 @@ Object.assign(window.ECOLE, {
     "Un article à 40 € est soldé à -25 %. Son nouveau prix ?|30 €;15 €;35 €|25 % de 40 = 10 ; 40 - 10 = 30 €.",
     "Combien vaut 2⁻¹ ?|1/2;-2;2|Une puissance négative est un inverse : 2⁻¹ = 1/2 = 0,5.",
     "Un triangle est rectangle. Les côtés de l'angle droit mesurent 3 cm et 4 cm. Combien mesure l'hypoténuse ?|5 cm;7 cm;6 cm|Théorème de Pythagore : 3² + 4² = 9 + 16 = 25, et √25 = 5.",
+    "Combien vaut 2 puissance 3 ?|8;6;9|2 puissance 3, c'est 2 × 2 × 2 = 8.",
+    "Combien vaut 10 puissance 0 ?|1;0;10|Tout nombre non nul à la puissance 0 vaut 1."
   ],
   sci: [
     "Quel est le symbole chimique de l'oxygène ?|O;Ox;Og|O pour oxygène, H pour hydrogène, C pour carbone.",
@@ -228,6 +233,7 @@ Object.assign(window.ECOLE, {
     "Quelles sont les solutions de l'équation x² = 25 ?|x = 5 ou x = -5;x = 5 seulement;x = 12,5|5 × 5 = 25 et (-5) × (-5) = 25 : il y a deux solutions.",
     "Quel est le plus grand diviseur commun de 12 et 18 ?|6;3;36|Les diviseurs communs de 12 et 18 sont 1, 2, 3 et 6. Le plus grand est 6.",
     "Quelle est l'écriture scientifique de 45 000 ?|4,5 × 10⁴;45 × 10³;4,5 × 10³|En écriture scientifique, le premier nombre est entre 1 et 10 : 4,5 × 10 000.",
+    "Quelle est la racine carrée de 81 ?|9;8;40,5|9 × 9 = 81, donc la racine carrée de 81 est 9."
   ],
   sci: [
     "Qu'est-ce que l'ADN ?|La molécule qui porte l'information génétique;Une protéine du muscle;Un sucre|L'ADN se trouve dans le noyau des cellules.",
@@ -253,6 +259,7 @@ Object.assign(window.ECOLE, {
     "Qu'est-ce que la laïcité ?|La séparation des religions et de l'État;L'interdiction des religions;Une religion d'État|Loi de 1905 : l'État est neutre, chacun croit ou ne croit pas.",
     "Combien d'États membres compte l'ONU ?|193;27;50|L'ONU a été créée en 1945.",
     "En quelle année est signé le traité de Rome qui crée la Communauté économique européenne ?|1957;1945;1992|En 1957, six pays dont la France signent le traité de Rome.",
+    "En quelle année la Ve République a-t-elle été fondée ?|1958;1946;1968|La Constitution de la Ve République date du 4 octobre 1958, à l'initiative du général de Gaulle."
   ],
   en: [
     "Complète : If I were rich, I ___ travel the world.|would;will;am|Condition imaginaire : if + prétérit, would + verbe.",

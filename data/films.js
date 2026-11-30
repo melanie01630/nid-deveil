@@ -4,7 +4,7 @@
    Pour mettre à jour : modifie cette liste, puis la date VERIFIE_LE.
    plateformes (on) : netflix, disney, prime, canal, apple, max, francetv, paramount
    age : âge minimum conseillé (indicatif). L'âge officiel reste celui indiqué par la plateforme. */
-window.VERIFIE_LE = '23/11/2026';
+window.VERIFIE_LE = '30/11/2026';
 
 window.PLATEFORMES = [
   { id: 'netflix',  nom: 'Netflix',     couleur: '#E50914' },
@@ -57,6 +57,8 @@ window.FILMS = [
   { titre: "Kung Fu Panda : Les Pattes du destin", an: '2018', type: 'serie', age: 5, on: ['prime'], genre: "Série animée", note: "Po et ses alliés vivent d'incroyables aventures." },
   { titre: "Les Anneaux de Pouvoir, saison 3", an: '2022', type: 'serie', age: 12, on: ['prime'], genre: "Fantasy", note: "Dès le 11 novembre 2026." },
   { titre: "L'Homme à la Hotte", an: '2026', type: 'film', age: 10, on: ['prime'], genre: "Comédie de Noël, aventure", note: "Arnold Schwarzenegger joue un Père Noël qui se fait voler sa hotte et monte une équipe pour la récupérer. Dès le 2 décembre 2026, à vérifier pour les plus jeunes." },
+  /* ----- Apple TV+ ----- */
+  { titre: "Fraggle Rock : Un cadeau pour les fêtes", an: '2026', type: 'film', age: 3, on: ['apple'], genre: "Musique, Noël", note: "Un spectacle de Noël en chansons avec les Fraggle. Dès le 4 décembre 2026." },
   /* ----- Max ----- */
   { titre: "Harry Potter à l'école des sorciers, la série", an: '2026', type: 'serie', age: 9, on: ['max'], genre: "Fantastique", note: "La nouvelle série adapte le premier livre en huit épisodes, avec Dominic McLaughlin en Harry. Dès le 25 décembre 2026 sur HBO Max." },
   /* ----- Au cinéma ----- */
@@ -66,7 +68,9 @@ window.FILMS = [
   { titre: "Astérix : Le Royaume de Nubie", type: 'cinema', age: 6, on: [], genre: "Animation, aventure", note: "Un sort fait retomber les Gaulois en enfance : Astérix et Obélix partent en Nubie pour trouver un remède. En salles le 2 décembre 2026." },
   { titre: "Wildwood : La Prophétie de la forêt", type: 'cinema', age: 8, on: [], genre: "Animation en stop motion", note: "Une jeune fille part chercher son petit frère dans une forêt interdite. Par le studio LAIKA. Quelques moments intenses. En salles le 9 décembre 2026." },
   { titre: "Léo, le chant des océans", type: 'cinema', age: 4, on: [], genre: "Animation", note: "Une jeune baleine cherche sa voix pour protéger les océans. En salles le 16 décembre 2026." },
-  { titre: "Carmen l'oiseau rebelle", type: 'cinema', age: 5, on: [], genre: "Animation", note: "En salles le 16 décembre 2026." }
+  { titre: "Carmen l'oiseau rebelle", type: 'cinema', age: 5, on: [], genre: "Animation", note: "En salles le 16 décembre 2026." },
+  { titre: "Angry Birds 3 : La grande envolée", type: 'cinema', age: 5, on: [], genre: "Animation, comédie", note: "Les oiseaux en colère reviennent pour les vacances. En salles le 23 décembre 2026." },
+  { titre: "Jumanji : Bienvenue dans notre monde", type: 'cinema', age: 8, on: [], genre: "Aventure, comédie", note: "Le jeu magique déborde dans le monde réel. Quelques scènes d'action. En salles le 23 décembre 2026." }
 ];
 
 /* Idées de classiques à chercher sur ta plateforme (sans garantie de disponibilité), des plus récents aux plus anciens */
