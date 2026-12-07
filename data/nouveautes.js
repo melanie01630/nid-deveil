@@ -1,10 +1,13 @@
-/* Nouveautés films et séries (France), relevées le 30/11/2026.
+/* Nouveautés films et séries (France), relevées le 07/12/2026.
    ou : Cinéma | Netflix | Prime Video | Disney+ | Apple TV | HBO Max
    pub : famille | ado (vérifie l'âge) | adulte (visible seulement après le code adulte)
    Les dates changent parfois : vérifie toujours sur la plateforme ou au cinéma.
    Pour mettre à jour : ajoute une ligne, change la date de relevé dans NOUV_DATE. */
-window.NOUV_DATE = '30/11/2026';
+window.NOUV_DATE = '07/12/2026';
 window.NOUV_SOURCES = [
+  ['Sortiraparis : films de janvier 2027', 'https://www.sortiraparis.com/loisirs/cinema/guides/197468-quels-films-voir-au-cinema-en-janvier-2027'],
+  ['Selectra : calendrier streaming de décembre', 'https://selectra.info/telecom/actualites/marche/series-films-streaming-2026-decembre-calendrier'],
+  ["What's on Netflix : janvier 2027", 'https://www.whats-on-netflix.com/coming-soon/first-look-at-whats-coming-to-netflix-in-january-2027/'],
   ['Pathé : les films de décembre', 'https://www.pathe.fr/actualites/les-films-de-decembre-2026-a-voir-au-cinema'],
   ['Sortiraparis : films familiaux au cinéma', 'https://www.sortiraparis.com/loisirs/cinema/guides/285926-cinema-decouvrez-les-films-familiaux-a-voir-pres-de-chez-vous-en-ce-moment'],
   ['Sortiraparis : films attendus cet hiver', 'https://www.sortiraparis.com/loisirs/cinema/guides/339060-les-films-les-plus-attendus-au-cinema-cet-hiver-2026-2027'],
@@ -20,9 +23,6 @@ window.NOUV_SOURCES = [
 ];
 window.NOUV = [
   /* ---------- AU CINÉMA ---------- */
-  { t: "Si tu tends l'oreille", d: '2026-11-04', ou: 'Cinéma', k: 'Film', pub: 'famille', x: "Le film du Studio Ghibli ressort en salle en version 4K." },
-  { t: "Quixotes", d: '2026-11-04', ou: 'Cinéma', k: 'Film d\'animation', pub: 'famille', x: "Une aventure animée inspirée du livre culte de Cervantes, à voir en famille dès 8 ans environ." },
-  { t: "Un Bon Patron", d: '2026-11-04', ou: 'Cinéma', k: 'Comédie', pub: 'famille', x: "Une comédie française de Philippe de Chauveron avec Catherine Frot et Didier Bourdon." },
   { t: "Scrooge", d: '2026-11-11', ou: 'Cinéma', k: 'Aventure, fantastique', pub: 'ado', x: "Une version du conte de Noël réalisée par Ti West, avec Johnny Depp dans le rôle de Scrooge. Vérifie l'âge conseillé avant d'y aller avec des enfants." },
   { t: "Hunger Games : Lever de soleil sur la moisson", d: '2026-11-18', ou: 'Cinéma', k: 'Action, aventure', pub: 'ado', x: "Le préquel qui raconte la jeunesse de Haymitch Abernathy, avec Joseph Zada et Glenn Close. Plutôt pour les ados et les adultes." },
   { t: "À la poursuite de l'Affreunard", d: '2026-11-18', ou: 'Cinéma', k: 'Courts métrages', pub: 'famille', x: "Un programme de trois courts métrages d'animation, dès 3 ans." },
@@ -46,13 +46,15 @@ window.NOUV = [
   { t: "I Play Rocky", d: '2026-12-23', ou: 'Cinéma', k: 'Film biographique', pub: 'ado', x: "Comment le jeune Sylvester Stallone s'est battu pour jouer lui-même le boxeur Rocky qu'il avait inventé. Film de Peter Farrelly." },
   { t: "The Baltimorons : Noël à Baltimore", d: '2026-12-23', ou: 'Cinéma', k: 'Comédie', pub: 'adulte', x: "Une rencontre inattendue un soir de Noël, dans une comédie tendre de Jay Duplass." },
   { t: "Avis de tempête", d: '2026-12-30', ou: 'Cinéma', k: 'Comédie', pub: 'famille', x: "Christian Clavier joue le ministre André Malraux, qui doit gérer la disparition de la Joconde. Tiré de la BD Le Ministre et la Joconde." },
+  { t: "L'Homme qui s'envola", d: '2026-12-30', ou: 'Cinéma', k: 'Thriller', pub: 'adulte', x: "Un homme décide de disparaître et de refaire sa vie, d'après le roman d'Antoine Bello. Avec Charlotte Gainsbourg, Yvan Attal et Pierre Deladonchamps." },
+  { t: "You Can See Everything", d: '2026-12-30', ou: 'Cinéma', k: 'Documentaire', pub: 'adulte', x: "Une équipe de tournage suit Elizabeth Holmes, l'ancienne patronne de Theranos, pendant les 34 jours avant son entrée en prison." },
+  { t: "Le Fils idéal", d: '2027-01-06', ou: 'Cinéma', k: 'Drame', pub: 'ado', x: "Un couple en deuil accueille un robot qui ressemble trait pour trait à son enfant disparu. Le nouveau film de Hirokazu Kore-eda." },
+  { t: "Tabloïd", d: '2027-01-06', ou: 'Cinéma', k: 'Drame', pub: 'adulte', x: "Comment Rupert Murdoch a racheté le journal The Sun. Film de Danny Boyle avec Guy Pearce, Jack O'Connell et Claire Foy." },
+  { t: "Le Joueur", d: '2027-01-06', ou: 'Cinéma', k: 'Thriller', pub: 'adulte', x: "Un metteur en scène de théâtre met sa pièce en danger en jouant au poker en cachette. Avec Pio Marmaï et William Lebghil." },
   /* ---------- NETFLIX ---------- */
-  { t: "Tous en scène 1 et 2", d: '2026-11-01', ou: 'Netflix', k: 'Films d\'animation', pub: 'famille', x: "Des animaux chanteurs et un concours de talents, pour toute la famille." },
   { t: "Scooby-Doo", d: '2026-11-09', ou: 'Netflix', k: 'Film', pub: 'famille', x: "Le célèbre chien et sa bande arrivent sur la plateforme." },
   { t: "Un bon avocat", d: '2026-11-09', ou: 'Netflix', k: 'Film français', pub: 'ado', x: "Un film français arrivé le 9 novembre." },
   { t: "Elfe", d: '2026-11-12', ou: 'Netflix', k: 'Film de Noël', pub: 'famille', x: "Le classique de Noël est aussi sur Netflix dès le 12 novembre." },
-  { t: "Black Doves, saison 2", d: '2026-11-05', ou: 'Netflix', k: 'Série britannique', pub: 'adulte', x: "Le retour de la série avec Keira Knightley." },
-  { t: "Chronique arctique, saison 2", d: '2026-11-05', ou: 'Netflix', k: 'Série', pub: 'ado', x: "La deuxième saison arrive le 5 novembre." },
   { t: "L'Impératrice, saison 3", d: '2026-11-12', ou: 'Netflix', k: 'Série allemande', pub: 'ado', x: "La troisième et dernière saison." },
   { t: "The Altruists", d: '2026-11-19', ou: 'Netflix', k: 'Mini-série', pub: 'adulte', x: "Un drame sur la chute de la plateforme d'échange de cryptomonnaies FTX." },
   { t: "The Mosquito Bowl", d: '2026-11-25', ou: 'Netflix', k: 'Film de guerre', pub: 'adulte', x: "Un film sur la Seconde Guerre mondiale vu sous un angle inattendu." },
@@ -71,16 +73,17 @@ window.NOUV = [
   { t: "Soudain seuls", d: '2026-12-09', ou: 'Netflix', k: 'Film de survie', pub: 'adulte', x: "Un couple se retrouve coincé sur une île déserte près de l'Antarctique. Avec Gilles Lellouche et Mélanie Thierry." },
   { t: "In Waves", d: '2026-12-11', ou: 'Netflix', k: 'Film d\'animation', pub: 'adulte', x: "L'histoire d'amitié et d'amour entre un jeune skateur dessinateur et un surfeur qui tombe malade. Émouvant." },
   { t: "Les Nouvelles Mésaventures de Cliff Booth", d: '2026-12-23', ou: 'Netflix', k: 'Film policier', pub: 'adulte', x: "Brad Pitt retrouve son rôle de cascadeur dans le Hollywood de 1977. Film de David Fincher, écrit par Quentin Tarantino." },
+  { t: "La Cage, saison 2", d: '2026-12-16', ou: 'Netflix', k: 'Série française', pub: 'adulte', x: "Curtis, jeune combattant de MMA, continue son ascension. Série de Franck Gastambide, avec des combats parfois violents." },
+  { t: "Les Caméras cachées de François Damiens", d: '2026-12-18', ou: 'Netflix', k: 'Série humour', pub: 'ado', x: "François Damiens piège des inconnus avec ses caméras cachées, pour bien rire avant les fêtes." },
+  { t: "Schooled!", d: '2027-01-01', ou: 'Netflix', k: 'Jeu télé, série', pub: 'famille', x: "Le youtubeur scientifique Mark Rober lance de jeunes inventeurs dans des défis de science et d'ingénierie. Parfait pour les enfants curieux." },
+  { t: "The Twin", d: '2027-01-01', ou: 'Netflix', k: 'Mini-série policière', pub: 'adulte', x: "Jamie Dornan joue deux frères jumeaux dans un polar sombre en six épisodes, avec Mackenzie Davis." },
   /* ---------- PRIME VIDEO ---------- */
-  { t: "The Greatest", d: '2026-11-04', ou: 'Prime Video', k: 'Série', pub: 'ado', x: "Une nouvelle série qui démarre le 4 novembre." },
-  { t: "Campus Drivers", d: '2026-11-06', ou: 'Prime Video', k: 'Série française', pub: 'ado', x: "Une série française lancée le 6 novembre." },
   { t: "Les Anneaux de pouvoir, saison 3", d: '2026-11-11', ou: 'Prime Video', k: 'Série fantastique', pub: 'ado', x: "La suite de la grande série de fantasy." },
   { t: "Madden", d: '2026-11-18', ou: 'Prime Video', k: 'Film biopic', pub: 'adulte', x: "Un biopic porté par Nicolas Cage." },
   { t: "Blade Runner 2099", d: '2026-11-25', ou: 'Prime Video', k: 'Série de science-fiction', pub: 'adulte', x: "La nouvelle série de l'univers Blade Runner." },
   { t: "L'Homme à la Hotte", d: '2026-12-02', ou: 'Prime Video', k: 'Comédie de Noël', pub: 'famille', x: "Arnold Schwarzenegger en Père Noël qui doit récupérer sa hotte volée par une elfe rancunière. Vérifie l'âge conseillé." },
   { t: "Maxton Hall, saison 3", d: '2026-12-09', ou: 'Prime Video', k: 'Série romantique', pub: 'ado', x: "La dernière saison de la romance allemande, deux épisodes chaque mercredi." },
   /* ---------- DISNEY+ ---------- */
-  { t: "Elfe, Le Grinch, Frère Noël", d: '2026-11-01', ou: 'Disney+', k: 'Films de Noël', pub: 'famille', x: "Trois films de Noël pour se mettre dans l'ambiance." },
   { t: "Rivals, saison 2 (fin)", d: '2026-11-11', ou: 'Disney+', k: 'Série', pub: 'adulte', x: "La fin de la saison 2." },
   { t: "Scrubs, saison 2", d: '2026-11-18', ou: 'Disney+', k: 'Série comique', pub: 'ado', x: "J.D. et Turk sont de nouveau réunis à l'hôpital Sacred Heart." },
   { t: "Percy Jackson et les Olympiens, saison 3", d: '2026-11-20', ou: 'Disney+', k: 'Série fantastique', pub: 'ado', x: "La suite des aventures du demi-dieu, plutôt pour les ados." },
@@ -89,11 +92,9 @@ window.NOUV = [
   { t: "Only Murders in the Building, saison 6", d: '2026-12-08', ou: 'Disney+', k: 'Série policière comique', pub: 'adulte', x: "Charles, Oliver et Mabel mènent l'enquête à Londres." },
   { t: "Le Testament d'Ann Lee", d: '2026-12-11', ou: 'Disney+', k: 'Drame historique', pub: 'adulte', x: "Amanda Seyfried joue une femme qui a fondé un mouvement religieux au 18e siècle. Film de Mona Fastvold." },
   /* ---------- APPLE TV / HBO MAX ---------- */
-  { t: "Stick, saison 2", d: '2026-11-04', ou: 'Apple TV', k: 'Série', pub: 'ado', x: "Le retour de la série avec Owen Wilson." },
   { t: "Bad Monkey, saison 2", d: '2026-12-02', ou: 'Apple TV', k: 'Série policière comique', pub: 'adulte', x: "Vince Vaughn revient en enquêteur décalé en Floride, un épisode chaque mercredi." },
   { t: "Fraggle Rock : Un cadeau pour les fêtes", d: '2026-12-04', ou: 'Apple TV', k: 'Film musical de Noël', pub: 'famille', x: "Les petites créatures musiciennes fêtent Noël en chansons, pour toute la famille." },
   { t: "12 12 12", d: '2026-11-13', ou: 'Apple TV', k: 'Nouvelle série', pub: 'adulte', x: "Une série diffusée jusqu'au 25 décembre, avec un épisode chaque vendredi." },
-  { t: "The Gilded Age, saison 4", d: '2026-11-02', ou: 'HBO Max', k: 'Série en costumes', pub: 'ado', x: "Un épisode par semaine." },
   { t: "Alice", d: '2026-12-04', ou: 'HBO Max', k: 'Série historique', pub: 'ado', x: "Bérénice Bejo joue Alice Guy, l'une des toutes premières réalisatrices de l'histoire du cinéma, en six épisodes." },
   { t: "Harry Potter à l'école des sorciers", d: '2026-12-25', ou: 'HBO Max', k: 'Série fantastique', pub: 'famille', x: "La grande série tirée du premier livre arrive pour Noël, avec un nouveau trio d'enfants acteurs. Plutôt dès 8 ou 9 ans." }
 ];

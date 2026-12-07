@@ -125,7 +125,15 @@ window.BLAGUES = [
   { a: 'f', q: "Pourquoi les sapins de Noël sont-ils nuls en couture ?", r: "Parce qu'ils perdent toujours leurs aiguilles." },
   { a: 'f', q: "Au repas de Noël, mon oncle m'a demandé ce que je faisais dans la vie.", r: "J'ai répondu : « Je réponds à cette question une fois par an. »" },
   { a: 'f', q: "Qu'est-ce qu'un steak qui n'en est pas un ?", r: "Une pastèque." },
-  { a: 'f', q: "J'ai mis « gestion d'équipe » dans mes compétences sur mon CV.", r: "En vrai, c'est moi qui choisis le resto le vendredi midi." }
+  { a: 'f', q: "J'ai mis « gestion d'équipe » dans mes compétences sur mon CV.", r: "En vrai, c'est moi qui choisis le resto le vendredi midi." },
+  { a: 'p', q: "Qu'est-ce qui est vert, qui brille et qui fait « atchoum » ?", r: "Un sapin de Noël enrhumé !" },
+  { a: 'm', q: "Quel est le sport préféré des flocons de neige ?", r: "La chute libre !" },
+  { a: 'g', q: "Pourquoi les flocons de neige ne restent jamais fâchés longtemps ?", r: "Parce qu'ils savent laisser fondre !" },
+  { a: 'f', q: "Au travail, on m'a conseillé de sortir de ma zone de confort.", r: "J'y suis allé, mais j'ai emporté mon plaid." },
+  { a: 'f', q: "Les bonnes résolutions, c'est comme le vélo d'appartement.", r: "On s'y met avec motivation en janvier, et en février ça sert de portemanteau." },
+  { a: 'f', q: "Chaque soir, j'ai le même rendez-vous avec mon frigo.", r: "J'ouvre, je regarde, je soupire, je referme. Et je reviens cinq minutes plus tard, au cas où." },
+  { a: 'f', q: "J'ai demandé à mon assistant vocal de me motiver pour le sport.", r: "Il m'a mis une playlist pour dormir." },
+  { a: 'f', q: "Pourquoi les sapins détestent les soldes de janvier ?", r: "Parce qu'à ce moment-là, plus personne ne veut d'eux, même à moitié prix." }
 ];
 
 window.DEVINETTES = [
@@ -160,7 +168,10 @@ window.DEVINETTES = [
   { a: 'g', q: "Plus tu en fais, plus tu en laisses derrière toi. Que sont-ils ?", r: "Des pas" },
   { a: 'p', q: "J'ai un habit rouge, une barbe blanche et je passe par la cheminée. Qui suis-je ?", r: "Le Père Noël" },
   { a: 'm', q: "J'ai plein de petites portes et, chaque matin de décembre, on en ouvre une. Qui suis-je ?", r: "Le calendrier de l'Avent" },
-  { a: 'g', q: "Je suis faite d'eau, mais si on me met dans l'eau chaude, je disparais. Qui suis-je ?", r: "La glace" }
+  { a: 'g', q: "Je suis faite d'eau, mais si on me met dans l'eau chaude, je disparais. Qui suis-je ?", r: "La glace" },
+  { a: 'p', q: "J'ai des bois sur la tête mais je ne suis pas un arbre, et je tire le traîneau du Père Noël. Qui suis-je ?", r: "Un renne" },
+  { a: 'm', q: "Je suis rouge, on m'accroche à la cheminée, je suis vide le 24 au soir et pleine le 25 au matin. Qui suis-je ?", r: "La chaussette de Noël" },
+  { a: 'g', q: "Plus je brûle, plus je deviens petite, et je pleure de la cire. Qui suis-je ?", r: "Une bougie" }
 ];
 
 window.ENIGMES = [
@@ -184,7 +195,9 @@ window.ENIGMES = [
   { a: 'm', q: "Pour faire un bonhomme de neige, il faut 3 boules de neige. Combien de boules faut-il pour faire 4 bonshommes ?", r: "12 boules : 3 + 3 + 3 + 3 = 12." },
   { a: 'g', q: "Dans une famille, chaque enfant a au moins un frère et au moins une sœur. Combien d'enfants y a-t-il au minimum ?", r: "4 enfants : 2 garçons et 2 filles. Chaque garçon a un frère et des sœurs, chaque fille a une sœur et des frères." },
   { a: 'm', q: "Le Père Noël attelle 5 rennes à son traîneau et se tient debout à côté. Combien de pattes et de jambes touchent le sol ?", r: "22 : 5 rennes × 4 pattes = 20, plus les 2 jambes du Père Noël." },
-  { a: 'g', q: "Léna a autant de frères que de sœurs. Son frère Tom a deux fois plus de sœurs que de frères. Combien d'enfants y a-t-il dans la famille ?", r: "7 enfants : 4 filles et 3 garçons. Léna a 3 sœurs et 3 frères, Tom a 4 sœurs et 2 frères." }
+  { a: 'g', q: "Léna a autant de frères que de sœurs. Son frère Tom a deux fois plus de sœurs que de frères. Combien d'enfants y a-t-il dans la famille ?", r: "7 enfants : 4 filles et 3 garçons. Léna a 3 sœurs et 3 frères, Tom a 4 sœurs et 2 frères." },
+  { a: 'm', q: "Lou accroche 3 guirlandes dans le sapin. Chaque guirlande a 12 ampoules, et une ampoule sur trois est rouge. Combien y a-t-il d'ampoules rouges en tout ?", r: "12 : chaque guirlande a 4 ampoules rouges (12 ÷ 3), et 3 × 4 = 12." },
+  { a: 'g', q: "Un père et son fils ont 36 ans à eux deux. Le père a 30 ans de plus que son fils. Quel âge a le fils ?", r: "3 ans, et le père 33 ans. Beaucoup répondent 6 ans, mais alors le père aurait 30 ans et n'aurait que 24 ans de plus." }
 ];
 
 window.QUIZ = [
@@ -233,5 +246,8 @@ window.QUIZ = [
   { a: 'g', q: "Combien de dimanches compte la période de l'Avent, avant Noël ?", o: ["2", "4", "6"], r: 1 },
   { a: 'p', q: "Avec quoi fait-on souvent le nez du bonhomme de neige ?", o: ["Une carotte", "Une banane", "Une fraise"], r: 0 },
   { a: 'm', q: "Combien de branches a un flocon de neige ?", o: ["4", "6", "10"], r: 1 },
-  { a: 'g', q: "Dans quel pays se trouve Rovaniemi, la ville connue comme le « village du Père Noël » ?", o: ["La Norvège", "La Finlande", "Le Canada"], r: 1 }
+  { a: 'g', q: "Dans quel pays se trouve Rovaniemi, la ville connue comme le « village du Père Noël » ?", o: ["La Norvège", "La Finlande", "Le Canada"], r: 1 },
+  { a: 'p', q: "Quelle saison commence en décembre ?", o: ["L'hiver", "L'été", "Le printemps"], r: 0 },
+  { a: 'm', q: "Vers quelle date a lieu le jour le plus court de l'année en France ?", o: ["Le 21 décembre", "Le 1er janvier", "Le 21 juin"], r: 0 },
+  { a: 'g', q: "En 2026, quel pays a accueilli les Jeux olympiques d'hiver ?", o: ["En Italie", "En Suisse", "En Autriche"], r: 0 }
 ];

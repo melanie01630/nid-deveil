@@ -24,6 +24,7 @@ window.ACT_DETAIL = window.ACT_DETAIL || {};
     "La sauce tomate de grand-mère": { p: "1 litre environ (2 pots)", q: ["1 kg de tomates bien mûres (ou 2 boîtes de tomates pelées de 400 g)", "1 oignon", "2 gousses d'ail", "3 cuillères à soupe d'huile d'olive", "1 cuillère à café de sucre", "Sel, poivre", "Quelques feuilles de basilic ou 1 cuillère à café d'herbes de Provence"] },
     "Les petits bonshommes de la Saint-Nicolas": { p: "8 bonshommes", q: ["500 g de farine", "25 cl de lait tiède", "20 g de levure de boulanger fraîche (ou 1 sachet de levure sèche de boulanger)", "60 g de sucre", "80 g de beurre mou", "1 œuf", "1 cuillère à café de sel", "1 jaune d'œuf pour dorer", "Une poignée de raisins secs ou de pépites de chocolat pour les yeux et les boutons"] },
     "Le sapin de fruits": { p: "4 enfants", q: ["3 kiwis", "1 petite grappe de raisin (environ 150 g)", "2 clémentines", "1 banane", "1 fraise ou 1 tranche de pomme pour l'étoile"] },
+    "Les bâtonnets de chocolat chaud": { p: "12 bâtonnets environ", q: ["200 g de chocolat noir ou au lait", "12 bâtonnets en bois ou petites cuillères", "1 poignée de mini-guimauves ou de vermicelles (facultatif)", "Pour déguster : 25 cl de lait par tasse"] }
   };
   Object.keys(ING).forEach(k => { window.ACT_DETAIL[k] = Object.assign({}, window.ACT_DETAIL[k] || {}, ING[k]); });
 })();

@@ -14,6 +14,7 @@ window.ECOLE_CYCLES = {
       "Un bruit très doux, c'est un son…|faible (piano);fort;rapide|Un son doux est un son faible.",
       "Quel instrument a des cordes ?|La guitare 🎸;Le tambour;Le triangle|On pince les cordes de la guitare.",
       "Que fait-on avec ses mains pour suivre le rythme ?|On frappe dans les mains 👏;On dort;On mange|Taper dans les mains aide à sentir le rythme.",
+      "Quel instrument fait « ding ding ding » à Noël ? 🎄|Les clochettes 🔔;Le tambour 🥁;La trompette 🎺|Les clochettes tintent quand on les secoue : on les entend souvent dans les chansons de Noël."
     ],
   },
   arts2: {
@@ -66,6 +67,7 @@ window.ECOLE_CYCLES = {
       "Que signifie le feu rouge pour un piéton ?|Il faut attendre;On traverse;On court|Au feu rouge piéton, on attend.",
       "Fille ou garçon, peut-on jouer au football ?|Oui, tout le monde peut;Non, seulement les garçons;Non, seulement les filles|Filles et garçons ont les mêmes droits.",
       "Que fait-on avant de traverser la rue ?|On s'arrête et on regarde à gauche et à droite;On court très vite;On regarde son téléphone|On s'arrête au bord du trottoir et on vérifie qu'aucune voiture n'arrive.",
+      "Un camarade est tombé dans la cour et s'est fait mal. Que fais-tu ?|Je préviens un adulte;Je me moque de lui;Je continue à jouer|On aide et on prévient vite un adulte : c'est être solidaire."
     ],
   },
   emc2: {
@@ -130,7 +132,8 @@ window.ECOLE_CYCLES = {
       "Au basket, combien de points vaut un panier marqué derrière la ligne à 3 points ?|3;2;1|Derrière la ligne, le panier vaut 3 points. Un lancer franc vaut 1 point.",
       "Au rugby, combien de points vaut un essai ?|5;3;7|Un essai vaut 5 points, et la transformation réussie en ajoute 2.",
       "Au badminton, comment s'appelle l'objet que l'on frappe avec la raquette ?|Le volant;La balle;Le palet|Au badminton, on joue avec un volant en plumes ou en plastique.",
-      "Au volley-ball, combien de joueurs par équipe sont sur le terrain ?|6;5;11|Une équipe de volley-ball joue avec 6 joueurs sur le terrain."
+      "Au volley-ball, combien de joueurs par équipe sont sur le terrain ?|6;5;11|Une équipe de volley-ball joue avec 6 joueurs sur le terrain.",
+      "En natation, quelle nage se fait allongé sur le dos ?|Le dos crawlé;La brasse;Le papillon|Le dos crawlé est la seule nage de compétition qui se fait sur le dos."
     ],
   },
   tech: {
@@ -169,7 +172,8 @@ window.ECOLE_CYCLES = {
       "Que veut dire « ¿Qué hora es? » ?|Quelle heure est-il ?;Qu'est-ce que c'est ?;Quel temps fait-il ?|Hora = heure.",
       "Comment dit-on « Joyeux Noël » en espagnol ?|¡Feliz Navidad!;¡Buenas noches!;¡Feliz cumpleaños!|Navidad veut dire Noël. Feliz cumpleaños veut dire joyeux anniversaire.",
       "Comment dit-on « la neige » en espagnol ?|La nieve;La lluvia;El sol|La nieve = la neige, la lluvia = la pluie, el sol = le soleil.",
-      "Comment dit-on « les Rois mages » en espagnol ?|Los Reyes Magos;Los Reyes Altos;Las Reinas Magas|En Espagne, beaucoup d'enfants reçoivent leurs cadeaux le 6 janvier, le jour des Rois mages."
+      "Comment dit-on « les Rois mages » en espagnol ?|Los Reyes Magos;Los Reyes Altos;Las Reinas Magas|En Espagne, beaucoup d'enfants reçoivent leurs cadeaux le 6 janvier, le jour des Rois mages.",
+      "Comment dit-on « le cadeau » en espagnol ?|el regalo;la regla;el queso|El regalo = le cadeau, la regla = la règle, el queso = le fromage."
     ],
   },
   de: {
@@ -186,7 +190,8 @@ window.ECOLE_CYCLES = {
       "Où se place le verbe conjugué dans une phrase déclarative allemande ?|En 2e position;À la fin;En premier toujours|Heute gehe ich ins Kino.",
       "Quelle est la capitale de l'Allemagne ?|Berlin;Munich;Hambourg|Berlin est la capitale.",
       "Comment dit-on « Joyeux Noël » en allemand ?|Frohe Weihnachten;Gute Nacht;Alles Gute zum Geburtstag|Weihnachten veut dire Noël. Gute Nacht veut dire bonne nuit.",
-      "Comment dit-on « le sapin » en allemand ?|der Tannenbaum;der Schneemann;das Geschenk|« Der Tannenbaum » est le sapin. Le sapin de Noël se dit aussi « der Weihnachtsbaum »."
+      "Comment dit-on « le sapin » en allemand ?|der Tannenbaum;der Schneemann;das Geschenk|« Der Tannenbaum » est le sapin. Le sapin de Noël se dit aussi « der Weihnachtsbaum ».",
+      "Comment dit-on « le bonhomme de neige » en allemand ?|der Schneemann;die Schneeflocke;der Winter|Schnee = la neige, Mann = l'homme : der Schneemann. Die Schneeflocke = le flocon."
     ],
   },
 };

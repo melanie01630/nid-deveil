@@ -30,7 +30,8 @@ Object.assign(window.ECOLE, {
     "Quel est le quotient de 84 par 7 ?|12;14;11|7 × 12 = 84, donc 84 ÷ 7 = 12.",
     "Combien vaut 0,1 × 45 ?|4,5;0,45;45,1|Multiplier par 0,1, c'est diviser par 10 : 45 ÷ 10 = 4,5.",
     "Quel est le périmètre d'un rectangle de 8 cm sur 3 cm ?|22 cm;24 cm;11 cm|Périmètre = 2 × (8 + 3) = 22 cm.",
-    "Combien font 3/4 de 20 ?|15;12;5|On divise 20 par 4 (cela fait 5), puis on multiplie par 3 : 15."
+    "Combien font 3/4 de 20 ?|15;12;5|On divise 20 par 4 (cela fait 5), puis on multiplie par 3 : 15.",
+    "Quel est le périmètre d'un rectangle de 6 cm sur 4 cm ?|20 cm;24 cm;10 cm|Périmètre du rectangle = (longueur + largeur) × 2 = (6 + 4) × 2 = 20 cm."
   ],
   sci: [
     "Quelle est l'unité de base du vivant ?|La cellule;L'atome;L'organe|Tous les êtres vivants sont faits de cellules.",
@@ -56,6 +57,7 @@ Object.assign(window.ECOLE, {
     "Quel est le pays le plus peuplé du monde en 2026 ?|L'Inde;La Chine;Les États-Unis|L'Inde a dépassé la Chine en 2023.",
     "Qu'est-ce qu'un littoral ?|La zone de contact entre la terre et la mer;Une montagne;Un désert|Les littoraux attirent beaucoup d'habitants et de touristes.",
     "Qu'est-ce qu'un espace de faible densité ?|Un lieu où vivent peu d'habitants;Une grande ville;Une usine|Exemple : le désert ou la haute montagne.",
+    "Quel dieu grec est le roi des dieux de l'Olympe ?|Zeus;Poséidon;Hermès|Dans la mythologie grecque, Zeus règne sur les dieux depuis le mont Olympe."
   ],
   en: [
     "Complète : I ___ watching TV now.|am;is;are|Présent en be + -ing : I am watching.",
@@ -87,6 +89,7 @@ Object.assign(window.ECOLE, {
     "Quelle est la nature de « dont » ?|Pronom relatif;Conjonction de coordination;Adverbe|Dont, qui, que, où sont des pronoms relatifs.",
     "Quelles sont les conjonctions de coordination ?|mais, ou, et, donc, or, ni, car;si, quand, que;avec, sans, pour|On les retient avec « Mais où est donc Ornicar ? »",
     "Quel est le registre d'un texte qui fait rire ?|Comique;Tragique;Lyrique|Le registre comique cherche à faire rire.",
+    "Conjugue « venir » au passé simple avec « ils ».|ils vinrent;ils venirent;ils venaient|Passé simple de venir : je vins, tu vins, il vint, nous vînmes, vous vîntes, ils vinrent."
   ],
   ma: [
     "Combien vaut (-3) + (-5) ?|-8;8;-2|Deux nombres négatifs : on additionne et on garde le signe -.",
@@ -111,6 +114,7 @@ Object.assign(window.ECOLE, {
     "Pourquoi faut-il se laver les mains ?|Pour éliminer les microbes;Pour avoir chaud;Pour grandir|Le lavage limite la transmission des maladies.",
     "Qu'est-ce qu'un aliment riche en fibres ?|Les légumes et céréales complètes;Le beurre;Le sucre|Les fibres aident la digestion.",
     "Combien de temps la Lune met-elle pour faire le tour de la Terre ?|Environ un mois;Un jour;Un an|Environ 27 à 29 jours.",
+    "Quel gaz les plantes vertes absorbent-elles pour fabriquer leur matière grâce à la lumière ?|Le dioxyde de carbone;L'hélium;L'azote|C'est la photosynthèse : la plante utilise le dioxyde de carbone de l'air, l'eau et la lumière."
   ],
   hg: [
     "Qu'est-ce que l'Hégire (622) ?|Le départ de Mahomet de La Mecque vers Médine;Une bataille;Un livre|C'est le début du calendrier musulman.",
@@ -165,7 +169,8 @@ Object.assign(window.ECOLE, {
     "Combien vaut 2⁻¹ ?|1/2;-2;2|Une puissance négative est un inverse : 2⁻¹ = 1/2 = 0,5.",
     "Un triangle est rectangle. Les côtés de l'angle droit mesurent 3 cm et 4 cm. Combien mesure l'hypoténuse ?|5 cm;7 cm;6 cm|Théorème de Pythagore : 3² + 4² = 9 + 16 = 25, et √25 = 5.",
     "Combien vaut 2 puissance 3 ?|8;6;9|2 puissance 3, c'est 2 × 2 × 2 = 8.",
-    "Combien vaut 10 puissance 0 ?|1;0;10|Tout nombre non nul à la puissance 0 vaut 1."
+    "Combien vaut 10 puissance 0 ?|1;0;10|Tout nombre non nul à la puissance 0 vaut 1.",
+    "Combien vaut 2³ ?|8;6;9|2³ = 2 × 2 × 2 = 8. Attention, ce n'est pas 2 × 3."
   ],
   sci: [
     "Quel est le symbole chimique de l'oxygène ?|O;Ox;Og|O pour oxygène, H pour hydrogène, C pour carbone.",
@@ -191,6 +196,7 @@ Object.assign(window.ECOLE, {
     "Qu'est-ce que la mondialisation ?|La mise en relation des pays du monde par les échanges;Une fête mondiale;Un sport|Marchandises, informations et personnes circulent partout.",
     "Qu'est-ce qu'une métropole ?|Une très grande ville qui concentre pouvoirs et activités;Un village;Une île|Paris, Londres, New York sont des métropoles.",
     "Quel moyen de transport assure l'essentiel du commerce mondial de marchandises ?|Le bateau (porte-conteneurs);L'avion;Le camion|Environ 80 % des marchandises voyagent par la mer.",
+    "Dans quel pays commence la révolution industrielle, au 18e siècle ?|Le Royaume-Uni;La Russie;L'Espagne|Elle démarre en Grande-Bretagne grâce au charbon, à la machine à vapeur et aux usines textiles."
   ],
   en: [
     "Complète : If it rains, we ___ stay at home.|will;would;are|Condition réelle : if + présent, will + verbe.",
@@ -246,6 +252,7 @@ Object.assign(window.ECOLE, {
     "Quel gaz est le principal responsable de l'effet de serre lié aux activités humaines ?|Le dioxyde de carbone (CO₂);Le dioxygène;L'azote|Il vient surtout de la combustion du pétrole, du gaz et du charbon.",
     "Quelle est l'unité de l'énergie dans le système international ?|Le joule;Le watt;Le volt|On utilise aussi le kilowattheure pour l'électricité.",
     "Que dit le principe de l'énergie ?|Elle ne se crée pas, elle se transforme;Elle disparaît;Elle est infinie|L'énergie se convertit d'une forme à une autre.",
+    "Quelle couche de l'atmosphère filtre une partie des rayons ultraviolets du Soleil ?|La couche d'ozone;La croûte terrestre;Le noyau|La couche d'ozone, située dans la stratosphère, absorbe une grande partie des UV dangereux."
   ],
   hg: [
     "Que s'est-il passé le 11 novembre 1918 ?|L'armistice de la Première Guerre mondiale;Le début de la Seconde Guerre mondiale;La chute du mur de Berlin|Les combats s'arrêtent sur le front.",
@@ -272,6 +279,7 @@ Object.assign(window.ECOLE, {
     "Complète : The more you practise, ___ you get.|the better;better;the best|Double comparatif : the more…, the better…",
     "Que veut dire « She might come » ?|Elle viendra peut-être;Elle doit venir;Elle est venue|Might = possibilité.",
     "Complète : I have been waiting ___ an hour.|for;since;during|For + durée.",
+    "Quel est le prétérit de « buy » ?|bought;buyed;brought|Buy est irrégulier : buy, bought, bought. Brought est le prétérit de bring."
   ],
 },
 });

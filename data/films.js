@@ -4,7 +4,7 @@
    Pour mettre à jour : modifie cette liste, puis la date VERIFIE_LE.
    plateformes (on) : netflix, disney, prime, canal, apple, max, francetv, paramount
    age : âge minimum conseillé (indicatif). L'âge officiel reste celui indiqué par la plateforme. */
-window.VERIFIE_LE = '30/11/2026';
+window.VERIFIE_LE = '07/12/2026';
 
 window.PLATEFORMES = [
   { id: 'netflix',  nom: 'Netflix',     couleur: '#E50914' },
@@ -35,6 +35,7 @@ window.FILMS = [
   { titre: "Ray Gunn", an: '2026', type: 'film', age: 10, on: ['netflix'], genre: "Animation, science-fiction", note: "Le nouveau film de Brad Bird (Les Indestructibles) : un détective enquête dans une ville du futur pleine d'extraterrestres. Ambiance de film policier, plutôt pour les plus grands. Dès le 18 décembre 2026." },
   { titre: "Gabby et la maison magique : Les petits défis de Noël", an: '2026', type: 'serie', age: 3, on: ['netflix'], genre: "Série jeunesse, Noël", note: "Gabby et ses chats préparent Noël avec de petits défis. Dès le 9 décembre 2026." },
   { titre: "L'École des licornes", type: 'serie', age: 7, on: ['netflix'], genre: "Aventure, fantastique", note: "Une école magique pour jeunes lecteurs de romans." },
+  { titre: "Schooled!", an: '2027', type: 'serie', age: 7, on: ['netflix'], genre: "Jeu, sciences", note: "Le youtubeur Mark Rober lance de jeunes inventeurs dans des défis de science et de construction. Dès le 1er janvier 2027." },
   /* ----- Disney+ ----- */
   { titre: "Le Grinch (2018)", an: '2018', type: 'film', age: 4, on: ['disney'], genre: "Animation, Noël", note: "Au catalogue dès le 1er novembre 2026." },
   { titre: "Le Grinch (2000, avec Jim Carrey)", an: '2000', type: 'film', age: 6, on: ['disney'], genre: "Comédie, Noël", note: "Version en prises de vues réelles, plus sombre que l'animation." },
@@ -70,7 +71,8 @@ window.FILMS = [
   { titre: "Léo, le chant des océans", type: 'cinema', age: 4, on: [], genre: "Animation", note: "Une jeune baleine cherche sa voix pour protéger les océans. En salles le 16 décembre 2026." },
   { titre: "Carmen l'oiseau rebelle", type: 'cinema', age: 5, on: [], genre: "Animation", note: "En salles le 16 décembre 2026." },
   { titre: "Angry Birds 3 : La grande envolée", type: 'cinema', age: 5, on: [], genre: "Animation, comédie", note: "Les oiseaux en colère reviennent pour les vacances. En salles le 23 décembre 2026." },
-  { titre: "Jumanji : Bienvenue dans notre monde", type: 'cinema', age: 8, on: [], genre: "Aventure, comédie", note: "Le jeu magique déborde dans le monde réel. Quelques scènes d'action. En salles le 23 décembre 2026." }
+  { titre: "Jumanji : Bienvenue dans notre monde", type: 'cinema', age: 8, on: [], genre: "Aventure, comédie", note: "Le jeu magique déborde dans le monde réel. Quelques scènes d'action. En salles le 23 décembre 2026." },
+  { titre: "Avis de tempête", type: 'cinema', age: 8, on: [], genre: "Comédie", note: "Christian Clavier joue André Malraux, ministre qui doit retrouver la Joconde disparue. D'après une BD. En salles le 30 décembre 2026." }
 ];
 
 /* Idées de classiques à chercher sur ta plateforme (sans garantie de disponibilité), des plus récents aux plus anciens */

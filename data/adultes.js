@@ -3,8 +3,13 @@
    On ne garantit pas la plateforme : cherche le titre dans ton abonnement ou à la médiathèque.
    Vérifie toujours l'interdiction d'âge avant de regarder. */
 window.ADULTES = [
-  /* ===================== NOUVEAUTÉS ET AU CINÉMA (relevées le 30/11/2026) =====================
+  /* ===================== NOUVEAUTÉS ET AU CINÉMA (relevées le 07/12/2026) =====================
      ou : où le voir (Au cinéma, Netflix...) ; d : date de sortie AAAA-MM-JJ. À mettre à jour chaque semaine. */
+  { type: 'film', g: 'Émotion', titre: "I Play Rocky", an: '2026', d: '2026-12-23', ou: 'Au cinéma', note: "L'histoire vraie du jeune Sylvester Stallone, qui a écrit Rocky et s'est battu pour jouer lui-même le boxeur. Film de Peter Farrelly avec Anthony Ippolito. Inspirant." },
+  { type: 'film', g: 'Romance', titre: "The Baltimorons : Noël à Baltimore", an: '2025', d: '2026-12-23', ou: 'Au cinéma', note: "Un soir de Noël, un homme qui sort d'une mauvaise passe fait une rencontre inattendue. Comédie tendre de Jay Duplass." },
+  { type: 'serie', g: 'Grand spectacle', titre: "La Cage, saison 2", an: '2024', d: '2026-12-16', ou: 'Netflix', note: "Curtis, jeune espoir du MMA, poursuit son ascension dans la série de Franck Gastambide. Combats parfois violents." },
+  { type: 'serie', g: 'Rire et se détendre', titre: "Les Caméras cachées de François Damiens", an: '2026', d: '2026-12-18', ou: 'Netflix', note: "François Damiens et ses personnages impossibles piègent des inconnus. Fous rires garantis." },
+  { type: 'serie', g: 'Suspense', titre: "The Twin", an: '2027', d: '2027-01-01', ou: 'Netflix', note: "Jamie Dornan joue des jumeaux dans un polar noir en six épisodes, d'après la série norvégienne Twin. Avec Mackenzie Davis. Ambiance sombre." },
   { type: 'film', g: 'Suspense', titre: "Route algéricaine", an: '2026', d: '2026-12-16', ou: 'Au cinéma', note: "Deux chauffeurs routiers sont attaqués en plein Sahara. Film de Rabah Ameur-Zaïmeche avec Slimane Dazi. Quelques scènes tendues." },
   { type: 'film', g: 'Grand spectacle', titre: "Dune : Troisième partie", an: '2026', d: '2026-12-16', ou: 'Au cinéma', note: "La fin de la saga de Denis Villeneuve : Paul Atréides est devenu empereur, mais les complots s'accumulent. Avec Timothée Chalamet, Zendaya et Robert Pattinson. À voir sur très grand écran." },
   { type: 'film', g: 'Grand spectacle', titre: "Avengers : Doomsday", an: '2026', d: '2026-12-16', ou: 'Au cinéma', note: "Le grand retour des héros Marvel face au Docteur Fatalis, joué par Robert Downey Jr. Gros spectacle, beaucoup de combats." },
@@ -30,7 +35,7 @@ window.ADULTES = [
   { type: 'film', g: 'Suspense', titre: "Wild Horse Nine", an: '2026', d: '2026-11-04', ou: 'Au cinéma', note: "Deux agents de la CIA sur l'île de Pâques, juste avant le coup d'État au Chili en 1973. Comédie noire de Martin McDonagh avec Sam Rockwell." },
   { type: 'film', g: 'Grand spectacle', titre: "Godzilla Minus Zero", an: '2026', d: '2026-11-04', ou: 'Au cinéma', note: "Le retour du monstre géant, par le réalisateur de Godzilla Minus One. Spectaculaire en IMAX." },
   { type: 'film', g: 'Rire et se détendre', titre: "Un bon patron", an: '2026', d: '2026-11-04', ou: 'Au cinéma', note: "Comédie de Philippe de Chauveron avec Didier Bourdon et Catherine Frot." },
-  { type: 'film', g: 'Suspense', titre: "Moulin", an: '2026', d: '2026-10-28', ou: 'Au cinéma', note: "Juin 1943 : Jean Moulin (Gilles Lellouche), chef de la Résistance, est arrêté et interrogé par Klaus Barbie. Scènes de violence." },
+  { type: 'film', g: 'Suspense', titre: "Moulin", an: '2026', note: "Juin 1943 : Jean Moulin (Gilles Lellouche), chef de la Résistance, est arrêté et interrogé par Klaus Barbie. Scènes de violence." },
   { type: 'film', g: 'Émotion', titre: "Les Misérables", an: '2026', note: "La grande fresque de Victor Hugo par Fred Cavayé, avec Vincent Lindon en Jean Valjean et Tahar Rahim en Javert. Près de 3 heures." },
   { type: 'film', g: 'Suspense', titre: "Les Nouvelles Mésaventures de Cliff Booth", an: '2026', d: '2026-12-23', ou: 'Netflix', note: "Brad Pitt retrouve Cliff Booth, le cascadeur de Once Upon a Time in Hollywood, dans le Hollywood de 1977. Réalisé par David Fincher sur un scénario de Quentin Tarantino. Attention, sûrement des scènes violentes." },
   { type: 'film', g: 'Émotion', titre: "In Waves", an: '2026', d: '2026-12-11', ou: 'Netflix', note: "Un film d'animation adapté d'un roman graphique : un jeune skateur qui dessine et un surfeur qui tombe gravement malade. Très émouvant." },

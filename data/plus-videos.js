@@ -2,11 +2,14 @@
    Chaque bouton ouvre la recherche dans l'appli (TikTok, Instagram) ou YouTube.
    c = catégorie, t = titre, d = description, q = recherche TikTok/YouTube, h = hashtag (sans #), y = recherche YouTube (facultatif)
    Pour ajouter une idée : copie une ligne et change les mots. */
-window.VIDEOS_DATE = '30 novembre 2026';
+window.VIDEOS_DATE = '7 décembre 2026';
 window.VIDEOS_CATS = { buzz: 'Ça cartonne', quotidien: 'Vie de quartier', humour: 'Fous rires', astuces: 'Astuces', recettes: 'Recettes', activites: 'Activités enfants', fetes: 'Fêtes et Noël' };
 window.VIDEOS = [
   /* Ça cartonne en ce moment */
-  { c: 'buzz', t: 'Le calendrier de l’Avent fait maison', d: 'Les idées qui font le tour des réseaux avant décembre : cases à remplir, petits défis, DIY.', q: 'calendrier de l avent maison enfants', h: 'calendrierdelavent' },
+  { c: 'buzz', t: 'Le Noël fantaisie fait main', d: 'La grande mode de ce Noël : une déco colorée, un peu farfelue et faite à la main. Guirlandes en papier, sapins en carton, boules peintes par les enfants : plus c’est joyeux, mieux c’est.', q: 'déco noël fait main colorée diy enfants', h: 'diychristmas' },
+  { c: 'buzz', t: 'Le Noël cocooning', d: 'Plaid, chocolat chaud, guirlandes lumineuses et film de Noël en pyjama : les familles montrent leurs soirées douces d’hiver. Des idées pour créer un coin cosy à la maison.', q: 'soirée cocooning noël famille film plaid', h: 'cozychristmas' },
+  { c: 'buzz', t: 'La danse Jingle Bell Rock à trois', d: 'Une petite chorégraphie de Noël à trois sur une version très rythmée de Jingle Bell Rock. Facile à apprendre avec les enfants pour une vidéo de famille.', q: 'jingle bell rock danse à trois tuto', h: 'jinglebellrock' },
+  { c: 'buzz', t: 'Les petits cadeaux pour la chaussette', d: 'Les idées de mini-cadeaux à glisser dans la chaussette de Noël : crayons, savon rigolo, petite lampe, chaussettes douces, jeu de cartes. Pas cher et plein de surprises.', q: 'idées petits cadeaux chaussette de noël enfants', h: 'stockingstufferideas' },
   { c: 'buzz', t: 'Le lutin farceur : les idées de bêtises', d: 'Une bêtise différente chaque matin, des idées faciles avec ce qu’on a à la maison.', q: 'lutin farceur idées bêtises', h: 'lutinfarceur' },
   { c: 'buzz', t: 'Le panier cadeau d’hiver', d: 'La tendance du moment : un panier rempli pièce par pièce avec un plaid, des chaussons, un chocolat chaud, une bougie. Une idée de cadeau douce pour une maîtresse, une mamie ou une copine.', q: 'panier cadeau hiver idée burr basket', h: 'burrbasket' },
   { c: 'buzz', t: 'Le compte à rebours avant Noël', d: 'Chaque semaine, les familles filment où elles en sont : sapin, décos, lettre au Père Noël, biscuits. À regarder pour piocher des idées de rituels.', q: 'compte à rebours noël famille idées', h: 'christmascountdown' },
@@ -33,6 +36,7 @@ window.VIDEOS = [
   { c: 'humour', t: 'Maman vs enfants : les bêtises', d: 'Quand les enfants font des bêtises et que la maman n’en revient pas.', q: 'enfants bêtises maman réaction', h: 'betisesdenfants' },
   { c: 'humour', t: 'Les papas et les enfants', d: 'Les papas qui gardent seuls, avec le sourire (ou pas).', q: 'papa garde les enfants drôle', h: 'papaetenfants' },
   { c: 'humour', t: 'Les parodies de films de Noël', d: 'Les créateurs rejouent les clichés des comédies romantiques de Noël : la ville sous la neige, le chocolat chaud, le coup de foudre en 90 minutes. Ça fait beaucoup rire en ce moment.', q: 'parodie film de noël comédie romantique', h: 'parodienoel' },
+  { c: 'humour', t: 'Attends, j’essuie l’objectif', d: 'Le format avant/après qui fait sourire : l’image est floue, on fait semblant d’essuyer la caméra, et hop, la chambre est rangée ou le sapin est décoré.', q: 'attends j essuie l objectif avant après', h: 'wipethelens' },
   /* Astuces */
   { c: 'astuces', t: 'Astuces de mamans pour gagner du temps', d: 'Des trucs simples pour la maison et les enfants.', q: 'astuces maman gagner du temps', h: 'astucemaman' },
   { c: 'astuces', t: 'Ménage rapide avec des enfants', d: 'Un ménage efficace en 15 minutes, sans se fâcher.', q: 'ménage rapide avec enfants astuce', h: 'menagerapide' },
@@ -46,6 +50,7 @@ window.VIDEOS = [
   { c: 'recettes', t: 'Gâteaux simples avec les enfants', d: 'Des gâteaux faciles à faire à plusieurs, avec peu d’ingrédients.', q: 'gâteau facile avec enfants recette', h: 'gateaufacile' },
   { c: 'recettes', t: 'Plats à mijoter pour toute la famille', d: 'Les plats du dimanche, peu chers, qui cuisent tout seuls.', q: 'plat mijoté famille recette pas cher', h: 'platmijote' },
   { c: 'recettes', t: 'Légumes que les enfants acceptent', d: 'Des façons de cuisiner les légumes pour les faire aimer.', q: 'faire manger légumes enfants recette', h: 'legumesenfants' },
+  { c: 'recettes', t: 'Desserts de fête sans cuisson', d: 'Bûches, truffes et verrines prêtes sans allumer le four : la tendance pour recevoir sans stress, et les enfants peuvent aider.', q: 'dessert de noël sans cuisson facile', h: 'nobakedessert' },
   { c: 'recettes', t: 'Pique-nique et lunchbox', d: 'Des idées pour les boîtes repas et les sorties.', q: 'lunch box enfants idées', h: 'lunchbox' },
   /* Activités */
   { c: 'activites', t: 'Activités manuelles avec presque rien', d: 'Papier, carton, peinture : des idées sans achat.', q: 'activité manuelle enfants avec du carton', h: 'activitemanuelle' },
@@ -59,7 +64,6 @@ window.VIDEOS = [
   { c: 'fetes', t: 'Décorations en oranges séchées', d: 'Des rondelles d’orange séchées au four pour faire des guirlandes et des suspensions qui sentent bon Noël.', q: 'oranges séchées décoration noël guirlande', h: 'orangesechee' },
   { c: 'fetes', t: 'Recettes de Noël faciles', d: 'Bûches, biscuits, plats de fête sans se ruiner.', q: 'recette noël facile famille', h: 'recettenoel' },
   { c: 'fetes', t: 'Biscuits de Noël à décorer', d: 'Sablés en forme d’étoile ou de sapin, glaçage et vermicelles : les enfants adorent décorer, et les vidéos montrent des techniques simples pour un joli résultat.', q: 'biscuits de noël décorer glaçage enfants', h: 'biscuitsdenoel' },
-  { c: 'fetes', t: 'La Saint-Nicolas le 6 décembre', d: 'Dans l’Est et le Nord, on fête saint Nicolas : chaussures devant la porte, pain d’épices et mannele (petits bonshommes briochés). Des idées pour fêter ça à la maison.', q: 'saint nicolas 6 décembre enfants tradition', h: 'saintnicolas' },
   { c: 'fetes', t: 'Cadeaux faits maison par les enfants', d: 'Bougie décorée, pot de biscuits, cadre photo, marque-page : des cadeaux simples que les enfants fabriquent eux-mêmes pour les grands-parents, la maîtresse ou la nounou.', q: 'cadeau fait maison enfant noël', h: 'cadeaufaitmaison' },
   { c: 'fetes', t: 'Emballer ses cadeaux sans papier jetable', d: 'Un foulard noué (le furoshiki japonais), du papier kraft tamponné par les enfants ou un vieux journal : des paquets jolis et moins de déchets.', q: 'furoshiki emballage cadeau tissu', h: 'furoshiki' },
   { c: 'fetes', t: 'Idées de thème d’anniversaire', d: 'Décoration, gâteau et jeux pour un anniversaire réussi.', q: 'anniversaire enfant idées thème déco', h: 'anniversaireenfant' },

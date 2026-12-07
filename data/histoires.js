@@ -250,5 +250,41 @@ window.HISTOIRES = [
     "Le lendemain, au collège, quelqu'un appela encore Yanis « le fantôme » dans le couloir. Maëlys se retourna. « Lui ? C'est le gars qui joue du piano dans le noir. Le meilleur de tout le collège. »",
     "Yanis rougit jusqu'aux oreilles. Mais il sourit. Et ce midi-là, pour la première fois, il s'assit à la table de Maëlys et de ses amis."
   ],
-  q: "Qu'est-ce qui a aidé Maëlys à dépasser sa peur ? Et toi, as-tu déjà réussi quelque chose dont tu avais très peur ?" }
+  q: "Qu'est-ce qui a aidé Maëlys à dépasser sa peur ? Et toi, as-tu déjà réussi quelque chose dont tu avais très peur ?" },
+{ t: "Le petit flocon de Nour", a: '2-4', e: '❄️', m: 2,
+  d: "Un tout petit flocon tombe du ciel et cherche un endroit bien doux où se poser.",
+  p: [
+    "Tout là-haut, dans un gros nuage gris, il y a un tout petit flocon.",
+    "Le petit flocon tombe. Il tombe doucement. Pfff… pfff… pfff…",
+    "Il passe à côté d'un oiseau. « Bonjour l'oiseau ! Je peux me poser sur toi ? » « Non, non, je m'envole ! » Frrrt !",
+    "Il passe à côté d'un chat. « Bonjour le chat ! Je peux me poser sur toi ? » « Non, non, ça chatouille ! » Miaou !",
+    "Il passe à côté d'un sapin. « Bonjour le sapin ! Je peux me poser sur toi ? » « Non, non, j'ai déjà plein de neige ! » Chhhh !",
+    "Le petit flocon tombe encore. Il est un peu fatigué. Où va-t-il se poser ?",
+    "En bas, il y a Nour, avec ses moufles bleues. Elle tend la main.",
+    "Hop ! Le petit flocon se pose sur la moufle de Nour.",
+    "« Oh ! Qu'il est joli ! » dit Nour. Il brille comme une petite étoile.",
+    "Le petit flocon est tout content. Il a trouvé la plus douce des maisons."
+  ],
+  q: "Sur qui le petit flocon voulait-il se poser avant d'arriver chez Nour ? Et toi, as-tu déjà attrapé un flocon de neige ?" },
+{ t: "La chorale de l'escalier B", a: '8-11', e: '🎶', m: 5,
+  d: "Malik devine que sa vieille voisine va passer Noël toute seule. Avec les enfants de l'immeuble, il prépare une surprise… dans l'escalier.",
+  p: [
+    "Le premier jour des vacances de Noël, en descendant les poubelles, Malik remarqua quelque chose de bizarre. Devant la porte de Mme Rosa, au deuxième étage, il n'y avait pas de décoration. Chaque année, pourtant, la vieille dame y accrochait un petit renne en laine. Cette année, rien.",
+    "« Elle ne sort presque plus, dit sa grande sœur Ama. Sa fille vit au Canada maintenant. Je crois qu'elle sera seule pour Noël. »",
+    "Malik y pensa toute la journée. Mme Rosa, c'était la dame qui gardait des bonbons à la menthe dans sa poche et qui connaissait le prénom de tous les enfants de l'immeuble. Avant, on l'entendait jouer de l'accordéon le dimanche. Ça faisait longtemps qu'on ne l'entendait plus.",
+    "Le soir, il réunit son équipe dans la cage d'escalier : Ama, les jumeaux Léo et Lucie du quatrième, et la petite Shan, six ans, qui suivait toujours tout le monde. « On va lui faire un concert, chuchota-t-il. Ici, dans l'escalier. Le 24, à quatre heures. »",
+    "« Mais on ne sait pas chanter », dit Léo. Pour toute réponse, Malik chanta une note. Elle rebondit sur les murs et monta jusqu'au cinquième, beaucoup plus belle que dans sa chambre. L'escalier B avait une voix magique.",
+    "Ils répétèrent en cachette chez les jumeaux. Ama choisit trois chansons de Noël. Lucie découpa des étoiles en carton pour la rampe. Shan s'entraîna à secouer un bocal plein de grelots, très sérieusement, en tirant la langue.",
+    "Le plus dur, ce fut Léo. Il connaissait toutes les paroles, mais dès qu'on le regardait, sa voix disparaissait. Malik lui tendit une lampe de poche. « Tu seras le chef des lumières. Si tu as envie de chanter, tu chantes. Sinon, tu éclaires. Les deux comptent. »",
+    "Le 24 décembre, à quatre heures pile, la petite troupe s'installa sur les marches. Léo alluma sa lampe. Malik frappa trois coups à la porte de Mme Rosa, puis recula.",
+    "Rien. Pas un bruit. Shan agita ses grelots, un peu trop fort. Toujours rien. « Elle n'a peut-être pas envie », murmura Ama. Malik sentit son ventre se serrer.",
+    "Alors il se mit à chanter. Tout seul d'abord, d'une voix qui tremblait. Ama le rejoignit, puis Lucie. Puis, à la surprise générale, une petite voix claire s'éleva derrière la lampe de poche : celle de Léo.",
+    "La chanson monta dans l'escalier. Au troisième, M. Benali sortit en pantoufles pour écouter. Au premier, la famille Petrovic apparut avec le bébé. Quelqu'un, tout en haut, se mit à taper dans ses mains.",
+    "C'est là que la porte du deuxième s'entrouvrit. Mme Rosa était là, les yeux brillants, une main sur le cœur. Quand la chanson se termina, elle leva un doigt. « Attendez-moi une minute. » Elle revint… avec son accordéon.",
+    "Elle s'assit sur la plus haute marche et joua un vieil air que seul M. Benali connaissait. Il chanta avec elle en riant. Puis elle accompagna les enfants, et l'escalier B résonna comme jamais.",
+    "Ce soir-là, personne ne remonta tout de suite. Les Petrovic apportèrent des clémentines, M. Benali du thé à la menthe, et Mme Rosa vida sur les marches toute sa réserve de bonbons.",
+    "« Je croyais que cette année, Noël passerait sans s'arrêter chez moi », dit-elle à Malik en lui serrant la main.",
+    "Le lendemain matin, un petit renne en laine était de nouveau accroché à sa porte. Et le dimanche suivant, dans tout l'immeuble, on entendit l'accordéon."
+  ],
+  q: "Pourquoi Malik a-t-il donné une lampe de poche à Léo ? Et toi, à qui aimerais-tu faire une surprise pendant les fêtes ?" }
 ];
