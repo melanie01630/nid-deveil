@@ -5,19 +5,19 @@
    k possibles : 'Activité', 'Recette', 'Blague', 'Devinette', 'Énigme', 'Astuce', 'Film' (FILMS), 'Nouveauté' (NOUV),
                  'Adulte' (ADULTES, visible seulement dans l'espace adultes), 'Vidéos', 'Bon plan', 'Info' (texte libre dans x) */
 window.SEMAINE = {
-  date: '07/12/2026',
+  date: '14/12/2026',
   items: [
-    { k: 'Activité', t: "Les bâtonnets de chocolat chaud", x: "On les plonge dans le lait chaud et on remue : un joli cadeau fait maison" },
-    { k: 'Recette', t: "Bûche de Noël aux biscuits sans cuisson", x: "La bûche de fête sans allumer le four, faite avec les enfants" },
-    { k: 'Activité', t: "Le panier douceur d'hiver", x: "La tendance cadeau du moment, préparée par les enfants pour mamie ou la maîtresse" },
-    { k: 'Activité', t: "Le sapin en carton à décorer", x: "Un sapin incassable que même les tout-petits peuvent décorer" },
-    { k: 'Recette', t: "Pommes de terre farcies jambon-fromage", x: "Le plat d'hiver gratiné que les enfants adorent remplir" },
-    { k: 'Activité', t: "La chorégraphie de Noël en famille", x: "Une petite danse de Noël à inventer et à filmer pour les grands-parents" },
-    { k: 'Nouveauté', t: "Schooled!", x: "Des défis de science pour jeunes inventeurs, sur Netflix le 1er janvier" },
-    { k: 'Nouveauté', t: "Avis de tempête", x: "Christian Clavier en ministre qui doit retrouver la Joconde, au cinéma le 30 décembre" },
-    { k: 'Blague', t: "Qu'est-ce qui est vert, qui brille et qui fait « atchoum » ?", x: "La blague de la semaine" },
-    { k: 'Info', t: "Nouveaux exercices, histoires et coloriages", x: "Cette semaine : 36 nouveaux exercices d'école, 58 nouvelles questions de culture G, 2 coloriages (« Les moufles d'hiver » et « Le chocolat chaud ») et un coloriage magique (« Le bonnet de laine »), 2 nouvelles histoires à lire (« Le petit flocon de Nour » et « La chorale de l'escalier B »), de nouvelles blagues, devinettes et énigmes, et 5 nouvelles blagues pour adultes." },
-    { k: 'Adulte', t: "I Play Rocky", x: "L'histoire vraie du jeune Stallone, au cinéma le 23 décembre" },
-    { k: 'Adulte', t: "Les Caméras cachées de François Damiens", x: "Fous rires garantis, sur Netflix le 18 décembre" }
+    { k: 'Recette', t: "Galette des rois à la frangipane", x: "La vraie galette maison, à préparer avec les enfants pour l'Épiphanie" },
+    { k: 'Activité', t: "Les ballons du compte à rebours", x: "Un ballon à éclater à chaque heure jusqu'à minuit, avec une mission cachée dedans" },
+    { k: 'Activité', t: "Le sapin feuilleté au chocolat", x: "La recette star des fêtes : des branches qu'on tortille, un vrai effet waouh" },
+    { k: 'Recette', t: "Roulés feuilletés jambon-fromage", x: "L'apéritif du réveillon que les enfants roulent eux-mêmes" },
+    { k: 'Activité', t: "La capsule temporelle de l'année", x: "Une boîte de souvenirs à ouvrir dans un an : fous rires garantis" },
+    { k: 'Activité', t: "La couronne des rois à décorer", x: "Une couronne pour chaque enfant, comme ça tout le monde est roi ou reine" },
+    { k: 'Nouveauté', t: "Arco", x: "Un très beau film d'animation français, sur Netflix le 22 janvier" },
+    { k: 'Nouveauté', t: "Gabby et la maison magique – Le film", x: "Le film de Gabby pour les petits, sur Netflix le 8 janvier" },
+    { k: 'Devinette', t: "Je suis cachée dans un gâteau en janvier, et celui qui me trouve devient roi ou reine. Qui suis-je ?", x: "La devinette de la semaine" },
+    { k: 'Info', t: "Nouveaux exercices, histoires et coloriages", x: "Cette semaine : 36 nouveaux exercices d'école, 60 nouvelles questions de culture G, 2 coloriages (« La galette des rois » et « Le feu d'artifice du Nouvel An »), 2 nouvelles histoires (« La fève qui jouait à cache-cache » et « Le Nouvel An du matin ») et 5 nouvelles blagues pour les adultes." },
+    { k: 'Adulte', t: "La Part du mal", x: "Cécile de France sur la piste d'un tueur, sur Netflix le 6 janvier" },
+    { k: 'Adulte', t: "L'Homme qui s'envola", x: "Un homme décide de tout quitter, au cinéma le 30 décembre" }
   ]
 };

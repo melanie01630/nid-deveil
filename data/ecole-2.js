@@ -19,6 +19,7 @@ Object.assign(window.ECOLE, {
     "Combien de syllabes dans un alexandrin ?|12;10;8|L'alexandrin est un vers de 12 syllabes.",
     "Quel est le passé composé de « ils descendent l'escalier » ?|ils ont descendu l'escalier;ils sont descendus l'escalier;ils ont descendus l'escalier|Avec un COD, descendre se conjugue avec avoir.",
     "Quelle est la nature du mot « rapidement » ?|Un adverbe;Un adjectif;Un verbe|Beaucoup de mots en -ment formés à partir d'un adjectif sont des adverbes.",
+    "Quel est le sujet dans « Au loin brillent les étoiles » ?|les étoiles;au loin;brillent|Le sujet est placé après le verbe. Qui est-ce qui brille ? Les étoiles.",
   ],
   ma: [
     "Quelle est la somme des angles d'un triangle ?|180°;360°;90°|Dans tout triangle, les trois angles font 180°.",
@@ -31,7 +32,8 @@ Object.assign(window.ECOLE, {
     "Combien vaut 0,1 × 45 ?|4,5;0,45;45,1|Multiplier par 0,1, c'est diviser par 10 : 45 ÷ 10 = 4,5.",
     "Quel est le périmètre d'un rectangle de 8 cm sur 3 cm ?|22 cm;24 cm;11 cm|Périmètre = 2 × (8 + 3) = 22 cm.",
     "Combien font 3/4 de 20 ?|15;12;5|On divise 20 par 4 (cela fait 5), puis on multiplie par 3 : 15.",
-    "Quel est le périmètre d'un rectangle de 6 cm sur 4 cm ?|20 cm;24 cm;10 cm|Périmètre du rectangle = (longueur + largeur) × 2 = (6 + 4) × 2 = 20 cm."
+    "Quel est le périmètre d'un rectangle de 6 cm sur 4 cm ?|20 cm;24 cm;10 cm|Périmètre du rectangle = (longueur + largeur) × 2 = (6 + 4) × 2 = 20 cm.",
+    "Combien font 3,2 × 10 ?|32;3,20;320|Multiplier par 10, c'est décaler chaque chiffre d'un rang vers la gauche : 3,2 devient 32.",
   ],
   sci: [
     "Quelle est l'unité de base du vivant ?|La cellule;L'atome;L'organe|Tous les êtres vivants sont faits de cellules.",
@@ -57,7 +59,8 @@ Object.assign(window.ECOLE, {
     "Quel est le pays le plus peuplé du monde en 2026 ?|L'Inde;La Chine;Les États-Unis|L'Inde a dépassé la Chine en 2023.",
     "Qu'est-ce qu'un littoral ?|La zone de contact entre la terre et la mer;Une montagne;Un désert|Les littoraux attirent beaucoup d'habitants et de touristes.",
     "Qu'est-ce qu'un espace de faible densité ?|Un lieu où vivent peu d'habitants;Une grande ville;Une usine|Exemple : le désert ou la haute montagne.",
-    "Quel dieu grec est le roi des dieux de l'Olympe ?|Zeus;Poséidon;Hermès|Dans la mythologie grecque, Zeus règne sur les dieux depuis le mont Olympe."
+    "Quel dieu grec est le roi des dieux de l'Olympe ?|Zeus;Poséidon;Hermès|Dans la mythologie grecque, Zeus règne sur les dieux depuis le mont Olympe.",
+    "Sur quelle colline d'Athènes se trouve le Parthénon ?|L'Acropole;Le Capitole;Le Palatin|Le Parthénon, temple dédié à la déesse Athéna, domine Athènes depuis la colline de l'Acropole.",
   ],
   en: [
     "Complète : I ___ watching TV now.|am;is;are|Présent en be + -ing : I am watching.",
@@ -89,7 +92,8 @@ Object.assign(window.ECOLE, {
     "Quelle est la nature de « dont » ?|Pronom relatif;Conjonction de coordination;Adverbe|Dont, qui, que, où sont des pronoms relatifs.",
     "Quelles sont les conjonctions de coordination ?|mais, ou, et, donc, or, ni, car;si, quand, que;avec, sans, pour|On les retient avec « Mais où est donc Ornicar ? »",
     "Quel est le registre d'un texte qui fait rire ?|Comique;Tragique;Lyrique|Le registre comique cherche à faire rire.",
-    "Conjugue « venir » au passé simple avec « ils ».|ils vinrent;ils venirent;ils venaient|Passé simple de venir : je vins, tu vins, il vint, nous vînmes, vous vîntes, ils vinrent."
+    "Conjugue « venir » au passé simple avec « ils ».|ils vinrent;ils venirent;ils venaient|Passé simple de venir : je vins, tu vins, il vint, nous vînmes, vous vîntes, ils vinrent.",
+    "Quel est le passé simple de « ils prennent » ?|ils prirent;ils prenèrent;ils prendirent|Au passé simple, prendre donne : ils prirent.",
   ],
   ma: [
     "Combien vaut (-3) + (-5) ?|-8;8;-2|Deux nombres négatifs : on additionne et on garde le signe -.",
@@ -101,7 +105,8 @@ Object.assign(window.ECOLE, {
     "Combien vaut 5 - 9 ?|-4;4;-14|On part de 5 et on recule de 9 : on arrive à -4.",
     "Quelle est la moyenne de 8, 12 et 16 ?|12;36;10|On additionne puis on divise par le nombre de valeurs : 36 ÷ 3 = 12.",
     "Quelle est l'aire d'un disque de rayon 3 cm (π ≈ 3,14) ?|28,26 cm²;18,84 cm²;9,42 cm²|Aire = π × r × r = 3,14 × 3 × 3 = 28,26 cm².",
-    "Combien font (−3) + 5 ?|2;−8;8|On part de −3 et on avance de 5 : on arrive à 2."
+    "Combien font (−3) + 5 ?|2;−8;8|On part de −3 et on avance de 5 : on arrive à 2.",
+    "Combien font -3 + 7 ?|4;-10;-4|On part de -3 et on avance de 7 : on arrive à 4.",
   ],
   sci: [
     "Quel organe permet les échanges de gaz chez l'humain ?|Les poumons;L'estomac;Le foie|Dans les alvéoles des poumons, le sang prend le dioxygène.",
@@ -114,7 +119,8 @@ Object.assign(window.ECOLE, {
     "Pourquoi faut-il se laver les mains ?|Pour éliminer les microbes;Pour avoir chaud;Pour grandir|Le lavage limite la transmission des maladies.",
     "Qu'est-ce qu'un aliment riche en fibres ?|Les légumes et céréales complètes;Le beurre;Le sucre|Les fibres aident la digestion.",
     "Combien de temps la Lune met-elle pour faire le tour de la Terre ?|Environ un mois;Un jour;Un an|Environ 27 à 29 jours.",
-    "Quel gaz les plantes vertes absorbent-elles pour fabriquer leur matière grâce à la lumière ?|Le dioxyde de carbone;L'hélium;L'azote|C'est la photosynthèse : la plante utilise le dioxyde de carbone de l'air, l'eau et la lumière."
+    "Quel gaz les plantes vertes absorbent-elles pour fabriquer leur matière grâce à la lumière ?|Le dioxyde de carbone;L'hélium;L'azote|C'est la photosynthèse : la plante utilise le dioxyde de carbone de l'air, l'eau et la lumière.",
+    "Quel organe pompe le sang dans tout le corps ?|Le cœur;Les poumons;Le foie|Le cœur est un muscle qui se contracte pour envoyer le sang dans les vaisseaux sanguins.",
   ],
   hg: [
     "Qu'est-ce que l'Hégire (622) ?|Le départ de Mahomet de La Mecque vers Médine;Une bataille;Un livre|C'est le début du calendrier musulman.",
@@ -170,7 +176,8 @@ Object.assign(window.ECOLE, {
     "Un triangle est rectangle. Les côtés de l'angle droit mesurent 3 cm et 4 cm. Combien mesure l'hypoténuse ?|5 cm;7 cm;6 cm|Théorème de Pythagore : 3² + 4² = 9 + 16 = 25, et √25 = 5.",
     "Combien vaut 2 puissance 3 ?|8;6;9|2 puissance 3, c'est 2 × 2 × 2 = 8.",
     "Combien vaut 10 puissance 0 ?|1;0;10|Tout nombre non nul à la puissance 0 vaut 1.",
-    "Combien vaut 2³ ?|8;6;9|2³ = 2 × 2 × 2 = 8. Attention, ce n'est pas 2 × 3."
+    "Combien vaut 2³ ?|8;6;9|2³ = 2 × 2 × 2 = 8. Attention, ce n'est pas 2 × 3.",
+    "Combien vaut 2 puissance 5 ?|32;10;25|2 puissance 5, c'est 2 × 2 × 2 × 2 × 2 = 32.",
   ],
   sci: [
     "Quel est le symbole chimique de l'oxygène ?|O;Ox;Og|O pour oxygène, H pour hydrogène, C pour carbone.",
@@ -252,7 +259,8 @@ Object.assign(window.ECOLE, {
     "Quel gaz est le principal responsable de l'effet de serre lié aux activités humaines ?|Le dioxyde de carbone (CO₂);Le dioxygène;L'azote|Il vient surtout de la combustion du pétrole, du gaz et du charbon.",
     "Quelle est l'unité de l'énergie dans le système international ?|Le joule;Le watt;Le volt|On utilise aussi le kilowattheure pour l'électricité.",
     "Que dit le principe de l'énergie ?|Elle ne se crée pas, elle se transforme;Elle disparaît;Elle est infinie|L'énergie se convertit d'une forme à une autre.",
-    "Quelle couche de l'atmosphère filtre une partie des rayons ultraviolets du Soleil ?|La couche d'ozone;La croûte terrestre;Le noyau|La couche d'ozone, située dans la stratosphère, absorbe une grande partie des UV dangereux."
+    "Quelle couche de l'atmosphère filtre une partie des rayons ultraviolets du Soleil ?|La couche d'ozone;La croûte terrestre;Le noyau|La couche d'ozone, située dans la stratosphère, absorbe une grande partie des UV dangereux.",
+    "Quelle force nous retient au sol ?|L'attraction de la Terre (le poids);La force magnétique;La force électrique|La Terre attire tous les objets vers son centre : c'est cette attraction qui nous donne un poids.",
   ],
   hg: [
     "Que s'est-il passé le 11 novembre 1918 ?|L'armistice de la Première Guerre mondiale;Le début de la Seconde Guerre mondiale;La chute du mur de Berlin|Les combats s'arrêtent sur le front.",
@@ -279,7 +287,8 @@ Object.assign(window.ECOLE, {
     "Complète : The more you practise, ___ you get.|the better;better;the best|Double comparatif : the more…, the better…",
     "Que veut dire « She might come » ?|Elle viendra peut-être;Elle doit venir;Elle est venue|Might = possibilité.",
     "Complète : I have been waiting ___ an hour.|for;since;during|For + durée.",
-    "Quel est le prétérit de « buy » ?|bought;buyed;brought|Buy est irrégulier : buy, bought, bought. Brought est le prétérit de bring."
+    "Quel est le prétérit de « buy » ?|bought;buyed;brought|Buy est irrégulier : buy, bought, bought. Brought est le prétérit de bring.",
+    "Comment dit-on « je n'ai jamais vu la neige » en anglais ?|I have never seen snow;I never see snow;I am never seen snow|Le present perfect avec never parle d'une expérience de vie.",
   ],
 },
 });

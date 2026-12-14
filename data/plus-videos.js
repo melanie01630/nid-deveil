@@ -2,7 +2,7 @@
    Chaque bouton ouvre la recherche dans l'appli (TikTok, Instagram) ou YouTube.
    c = catégorie, t = titre, d = description, q = recherche TikTok/YouTube, h = hashtag (sans #), y = recherche YouTube (facultatif)
    Pour ajouter une idée : copie une ligne et change les mots. */
-window.VIDEOS_DATE = '7 décembre 2026';
+window.VIDEOS_DATE = '14 décembre 2026';
 window.VIDEOS_CATS = { buzz: 'Ça cartonne', quotidien: 'Vie de quartier', humour: 'Fous rires', astuces: 'Astuces', recettes: 'Recettes', activites: 'Activités enfants', fetes: 'Fêtes et Noël' };
 window.VIDEOS = [
   /* Ça cartonne en ce moment */
@@ -20,6 +20,8 @@ window.VIDEOS = [
   { c: 'buzz', t: 'Les pyjamas de Noël assortis', d: 'Toute la famille en pyjama pareil, même le chien : la photo que tout le monde partage en décembre. Des idées pour en trouver à petit prix ou les personnaliser soi-même.', q: 'pyjama noël assorti famille', h: 'pyjamadenoel' },
   { c: 'buzz', t: 'Le calendrier de l’Avent inversé', d: 'Au lieu de recevoir, on donne : chaque jour de décembre, les enfants mettent un objet dans un carton (conserve, jouet en bon état, produit d’hygiène) pour une association. Une belle façon de parler de partage.', q: 'calendrier de l avent inversé enfants', h: 'calendrierinverse' },
   { c: 'buzz', t: 'Le Noël rétro des années 90', d: 'La mode qui revient : guirlandes brillantes, grosses ampoules colorées, vieux films de Noël en famille et décos comme chez nos parents. Les vidéos montrent comment recréer cette ambiance douce et nostalgique avec ce qu’on a déjà.', q: 'noël rétro années 90 déco', h: 'noelretro' },
+  { c: 'buzz', t: 'Le Noël tout en rose', d: 'Sapin, boules, nappe et même bûche en rose pâle ou rose bonbon : le « pinksmas » fait partie des grandes tendances de ce Noël. Des idées pour ajouter une touche de rose à sa déco, sans tout racheter.', q: 'décoration noël rose idées', h: 'pinkchristmas' },
+  { c: 'buzz', t: 'Les ongles de Noël faciles', d: 'Petits sapins, flocons ou paillettes : le nail art de Noël fait un carton. Des modèles simples à faire soi-même, et des versions sans danger pour les filles avec du vernis à l’eau qui part au lavage.', q: 'ongles de noël facile tuto', h: 'christmasnails' },
   /* Vie de quartier */
   { c: 'quotidien', t: 'Une maman de quartier et ses enfants', d: 'Des mams comme toi qui filment leur quotidien : le matin pressé, le trajet de l’école, le goûter.', q: 'maman de quartier avec ses enfants', h: 'mamandequartier' },
   { c: 'quotidien', t: 'Routine du matin avec les enfants', d: 'Habillage, petit-déjeuner, cartable : comment elles s’organisent pour partir à l’heure.', q: 'routine du matin maman enfants école', h: 'routinematin' },
@@ -59,6 +61,7 @@ window.VIDEOS = [
   { c: 'activites', t: 'Expériences scientifiques faciles', d: 'Volcan, arc-en-ciel, slime : des expériences à faire à la cuisine.', q: 'expérience scientifique facile enfants maison', h: 'experienceenfants' },
   { c: 'activites', t: 'Sorties gratuites avec les enfants', d: 'Parcs, balades, musées gratuits : des idées près de chez toi.', q: 'sortie gratuite avec enfants idées', h: 'sortieenfants' },
   { c: 'activites', t: 'Danse et chansons pour les petits', d: 'Comptines, danses et jeux pour bouger ensemble.', q: 'comptines danse enfants bouger', h: 'comptines', y: 'comptines et chansons à gestes' },
+  { c: 'activites', t: 'Programme des vacances de Noël', d: 'Une idée par jour pour les deux semaines de vacances : bricolage, balade, cuisine, film, jeux. Les mamans partagent leur planning pour éviter « je m’ennuie ».', q: 'idées activités vacances de noël enfants', h: 'vacancesdenoel' },
   /* Fêtes */
   { c: 'fetes', t: 'Décorations de Noël faites maison', d: 'Guirlandes, boules, couronnes : à faire avec les enfants.', q: 'décoration noël maison enfants diy', h: 'noeldiy' },
   { c: 'fetes', t: 'Décorations en oranges séchées', d: 'Des rondelles d’orange séchées au four pour faire des guirlandes et des suspensions qui sentent bon Noël.', q: 'oranges séchées décoration noël guirlande', h: 'orangesechee' },
@@ -67,5 +70,6 @@ window.VIDEOS = [
   { c: 'fetes', t: 'Cadeaux faits maison par les enfants', d: 'Bougie décorée, pot de biscuits, cadre photo, marque-page : des cadeaux simples que les enfants fabriquent eux-mêmes pour les grands-parents, la maîtresse ou la nounou.', q: 'cadeau fait maison enfant noël', h: 'cadeaufaitmaison' },
   { c: 'fetes', t: 'Emballer ses cadeaux sans papier jetable', d: 'Un foulard noué (le furoshiki japonais), du papier kraft tamponné par les enfants ou un vieux journal : des paquets jolis et moins de déchets.', q: 'furoshiki emballage cadeau tissu', h: 'furoshiki' },
   { c: 'fetes', t: 'Idées de thème d’anniversaire', d: 'Décoration, gâteau et jeux pour un anniversaire réussi.', q: 'anniversaire enfant idées thème déco', h: 'anniversaireenfant' },
-  { c: 'fetes', t: 'Soirée pyjama réussie', d: 'Programme, jeux, repas et coucher d’une soirée pyjama.', q: 'soirée pyjama enfants idées', h: 'soireepyjama' }
+  { c: 'fetes', t: 'Soirée pyjama réussie', d: 'Programme, jeux, repas et coucher d’une soirée pyjama.', q: 'soirée pyjama enfants idées', h: 'soireepyjama' },
+  { c: 'fetes', t: 'Nouvel An avec les enfants', d: 'Le faux minuit à 21 h, le compte à rebours avec des ballons, la boîte à souvenirs de l’année : des idées pour fêter le 31 décembre avec les petits sans les coucher trop tard.', q: 'nouvel an avec les enfants idées réveillon', h: 'nouvelanenfants' },
 ];

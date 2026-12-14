@@ -4,7 +4,7 @@
    Pour mettre à jour : modifie cette liste, puis la date VERIFIE_LE.
    plateformes (on) : netflix, disney, prime, canal, apple, max, francetv, paramount
    age : âge minimum conseillé (indicatif). L'âge officiel reste celui indiqué par la plateforme. */
-window.VERIFIE_LE = '07/12/2026';
+window.VERIFIE_LE = '14/12/2026';
 
 window.PLATEFORMES = [
   { id: 'netflix',  nom: 'Netflix',     couleur: '#E50914' },
@@ -36,6 +36,10 @@ window.FILMS = [
   { titre: "Gabby et la maison magique : Les petits défis de Noël", an: '2026', type: 'serie', age: 3, on: ['netflix'], genre: "Série jeunesse, Noël", note: "Gabby et ses chats préparent Noël avec de petits défis. Dès le 9 décembre 2026." },
   { titre: "L'École des licornes", type: 'serie', age: 7, on: ['netflix'], genre: "Aventure, fantastique", note: "Une école magique pour jeunes lecteurs de romans." },
   { titre: "Schooled!", an: '2027', type: 'serie', age: 7, on: ['netflix'], genre: "Jeu, sciences", note: "Le youtubeur Mark Rober lance de jeunes inventeurs dans des défis de science et de construction. Dès le 1er janvier 2027." },
+  { titre: "Gabby et la maison magique – Le film", an: '2025', type: 'film', age: 3, on: ['netflix'], genre: "Animation, aventure", note: "Gabby part en voyage avec sa mamie et doit retrouver sa maison de poupée magique. Pour les petits. Au catalogue dès le 8 janvier 2027." },
+  { titre: "Marcel et Monsieur Pagnol", an: '2025', type: 'film', age: 8, on: ['netflix'], genre: "Animation, biographie", note: "La vie de l'écrivain Marcel Pagnol en dessin animé, par Sylvain Chomet. Tendre et poétique. Au catalogue dès le 15 janvier 2027." },
+  { titre: "L'Arctique", an: '2027', type: 'serie', age: 6, on: ['netflix'], genre: "Documentaire, animaux", note: "Ours polaires, baleines et renards des neiges dans une série nature de l'équipe de Notre planète. Dès le 20 janvier 2027." },
+  { titre: "Arco", an: '2025', type: 'film', age: 8, on: ['netflix'], genre: "Animation, science-fiction", note: "Un garçon venu du futur atterrit à notre époque et se lie d'amitié avec une petite fille. Un très beau film français. Au catalogue dès le 22 janvier 2027." },
   /* ----- Disney+ ----- */
   { titre: "Le Grinch (2018)", an: '2018', type: 'film', age: 4, on: ['disney'], genre: "Animation, Noël", note: "Au catalogue dès le 1er novembre 2026." },
   { titre: "Le Grinch (2000, avec Jim Carrey)", an: '2000', type: 'film', age: 6, on: ['disney'], genre: "Comédie, Noël", note: "Version en prises de vues réelles, plus sombre que l'animation." },

@@ -3,6 +3,10 @@
 window.CULTURE = window.CULTURE || {};
 Object.assign(window.CULTURE, {
 '4-6': {
+  perso: [
+    "Comment s'appelait la jeune paysanne qui est devenue une héroïne de France il y a très longtemps ? 🛡️|Jeanne d'Arc;Cendrillon;Blanche-Neige|Jeanne d'Arc a aidé le roi de France il y a presque 600 ans. Cendrillon et Blanche-Neige sont des personnages de contes.",
+    "Quel savant a donné son nom au lait « pasteurisé », qui se garde plus longtemps ? 🥛|Louis Pasteur;Le Père Noël;Le Petit Prince|Louis Pasteur a découvert qu'en chauffant un aliment, on tue les petits microbes qui le font tourner.",
+  ],
   nat: [
     "Quel animal a une très longue trompe ?|L'éléphant 🐘;La girafe 🦒;Le lion 🦁|L'éléphant attrape la nourriture et boit avec sa trompe.",
     "Quel animal a un très long cou ?|La girafe 🦒;Le cochon 🐷;Le lapin 🐰|La girafe est l'animal le plus grand du monde.",
@@ -27,6 +31,7 @@ Object.assign(window.CULTURE, {
     "Combien de jours dans une semaine ?|7;5;10|Lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche.",
     "Qu'est-ce qui tombe des nuages quand il pleut ?|De l'eau 💧;Du sable;Des feuilles|La pluie, ce sont des gouttes d'eau.",
     "Quelle forme a une roue ?|Ronde ⚪;Carrée;Triangle|Les roues sont rondes pour pouvoir rouler.",
+    "Combien avons-nous de doigts en tout sur les deux mains ? 🖐️🖐️|10;5;8|Il y a 5 doigts sur chaque main : 5 + 5 = 10.",
   ],
   geo: [
     "Où vivent les pingouins et les manchots ?|Là où il fait très froid ❄️;Dans le désert;Dans la forêt|Les manchots vivent surtout au pôle Sud.",
@@ -37,6 +42,7 @@ Object.assign(window.CULTURE, {
     "Quel grand monument de Paris est en fer ?|La tour Eiffel;Le château de Versailles;Le mont Blanc|La tour Eiffel a été construite en 1889.",
     "Où va-t-on faire de la luge en hiver ?|À la montagne 🏔️;À la plage 🏖️;Dans le désert 🏜️|En hiver, il y a de la neige à la montagne.",
     "Qu'est-ce qui entoure une île ?|De l'eau 🌊;Des montagnes 🏔️;Une forêt 🌲|Une île est une terre entourée d'eau de tous les côtés.",
+    "Où vit le chameau ? 🐫|Dans le désert 🏜️;Sur la banquise ❄️;Au fond de la mer 🌊|Le chameau vit dans le désert : il peut rester longtemps sans boire.",
   ],
   cine: [
     "Quel animal est Bambi ?|Un faon (petit cerf) 🦌;Un lapin;Un ours|Bambi est un jeune cerf dans le dessin animé de Disney.",
@@ -85,7 +91,8 @@ Object.assign(window.CULTURE, {
     "Avec quoi écrivait-on autrefois, en trempant une plume ?|De l'encre ✒️;Du lait 🥛;De la confiture|On trempait la plume dans un petit pot d'encre appelé encrier.",
     "Avant les voitures, quel animal tirait souvent les charrettes ?|Le cheval 🐴;Le chat 🐱;Le lapin 🐰|Les chevaux tiraient les charrettes et les calèches.",
     "Avec quoi les hommes préhistoriques se réchauffaient-ils ?|Avec le feu 🔥;Avec un radiateur;Avec une couverture chauffante|Les hommes préhistoriques ont appris à faire du feu pour se chauffer et cuire.",
-    "Avant l'électricité, avec quoi les gens s'éclairaient-ils le soir ?|Des bougies 🕯️;Des téléphones 📱;Des télévisions 📺|Autrefois, on s'éclairait avec des bougies et des lampes à huile."
+    "Avant l'électricité, avec quoi les gens s'éclairaient-ils le soir ?|Des bougies 🕯️;Des téléphones 📱;Des télévisions 📺|Autrefois, on s'éclairait avec des bougies et des lampes à huile.",
+    "Avant les téléphones, comment envoyait-on des nouvelles à quelqu'un qui habitait loin ? ✉️|Avec une lettre ✉️;Avec une télévision 📺;Avec un ballon 🎈|On écrivait une lettre, et le facteur l'apportait.",
   ],
   art: [
     "Avec quoi le peintre étale-t-il la peinture sur son tableau ? 🎨|Avec un pinceau 🖌️;Avec une fourchette 🍴;Avec une cuillère 🥄|Le peintre trempe son pinceau dans la peinture.",
@@ -94,7 +101,8 @@ Object.assign(window.CULTURE, {
     "Qui invente et écrit les histoires des livres ? 📚|L'auteur ✍️;Le boulanger 🥖;Le pompier 🚒|L'auteur écrit l'histoire, et l'illustrateur fait les dessins.",
     "Avec quoi peut-on faire des empreintes de mains sur une feuille ? 🖐️|De la peinture 🎨;Du sable sec;De l'eau froide 💧|On trempe la main dans la peinture, puis on l'appuie sur la feuille.",
     "Quelle couleur obtient-on en mélangeant du rouge et du blanc ? 🎨|Le rose;Le vert;Le bleu|Un peu de blanc dans du rouge, et voilà du rose !",
-    "Sur quoi le peintre pose-t-il son tableau pour peindre debout ?|Un chevalet;Un lit;Une baignoire|Le chevalet est un support en bois qui tient le tableau bien droit."
+    "Sur quoi le peintre pose-t-il son tableau pour peindre debout ?|Un chevalet;Un lit;Une baignoire|Le chevalet est un support en bois qui tient le tableau bien droit.",
+    "Quelle couleur obtient-on en mélangeant du noir et du blanc ? 🎨|Du gris;Du vert;De l'orange|Le noir et le blanc mélangés donnent du gris, comme un ciel d'hiver.",
   ],
   lang: [
     "Quel mot rime avec « chat » 🐱 ?|Rat 🐭;Chien 🐶;Lapin 🐰|« Chat » et « rat » finissent par le même son.",
@@ -102,7 +110,9 @@ Object.assign(window.CULTURE, {
     "Quel mot commence comme « bateau » ⛵ ?|Ballon ⚽;Maison 🏠;Soleil ☀️|« Bateau » et « ballon » commencent tous les deux par « ba ».",
     "Quel est le contraire de « chaud » ?|Froid;Mouillé;Petit|Le contraire de chaud, c'est froid : la neige est froide, la soupe est chaude.",
     "Que dit-on quand quelqu'un éternue ?|À tes souhaits !;Bon appétit !;Bonne nuit !|C'est une petite phrase gentille pour lui souhaiter une bonne santé.",
-    "Que se souhaite-t-on le 1er janvier ?|Bonne année !;Joyeux anniversaire !;Bon voyage !|Le 1er janvier, une nouvelle année commence : on se souhaite une bonne année."
+    "Que se souhaite-t-on le 1er janvier ?|Bonne année !;Joyeux anniversaire !;Bon voyage !|Le 1er janvier, une nouvelle année commence : on se souhaite une bonne année.",
+    "Que répond-on quand quelqu'un nous dit « merci » ? 🙂|De rien;Au revoir;Bonne nuit|On peut répondre « de rien » ou « avec plaisir ».",
+    "Comment appelle-t-on la maison du chien ? 🐶|La niche;Le nid;La ruche|Le chien dort dans sa niche, l'oiseau dans son nid et l'abeille dans sa ruche.",
   ]
 },
 '7-9': {
@@ -117,7 +127,8 @@ Object.assign(window.CULTURE, {
     "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?|1969;1789;2000|Neil Armstrong a posé le pied sur la Lune le 21 juillet 1969 (heure française).",
     "Pour quel grand événement la tour Eiffel a-t-elle été construite à Paris, en 1889 ?|L'Exposition universelle;Les Jeux olympiques;La Coupe du monde|La tour Eiffel a été construite pour l'Exposition universelle de 1889.",
     "Comment s'appelait la grande fête d'hiver des Romains, en décembre ?|Les Saturnales;Les Jeux olympiques;Le Carnaval|Pendant les Saturnales, en l'honneur du dieu Saturne, les Romains faisaient des banquets et s'offraient des cadeaux.",
-    "Quelle grotte de Dordogne est célèbre pour ses peintures préhistoriques d'animaux ?|Lascaux;Lourdes;Chamonix|Les peintures de la grotte de Lascaux ont plus de 17 000 ans."
+    "Quelle grotte de Dordogne est célèbre pour ses peintures préhistoriques d'animaux ?|Lascaux;Lourdes;Chamonix|Les peintures de la grotte de Lascaux ont plus de 17 000 ans.",
+    "Comment s'appelait la monnaie de la France avant l'euro ?|Le franc;Le dollar;La livre sterling|Le franc a été remplacé par l'euro en 2002.",
   ],
   perso: [
     "Qui a été le premier homme à marcher sur la Lune ?|Neil Armstrong;Thomas Pesquet;Christophe Colomb|C'était pendant la mission Apollo 11, en 1969.",
@@ -130,7 +141,8 @@ Object.assign(window.CULTURE, {
     "Quel navigateur est arrivé en Amérique en 1492 ?|Christophe Colomb;Magellan;Vasco de Gama|Il pensait être arrivé en Inde !",
     "Qui a inventé le saxophone ?|Adolphe Sax;Wolfgang Amadeus Mozart;Louis Braille|Le Belge Adolphe Sax l'a inventé vers 1840 et lui a donné son nom.",
     "Qui a présenté le premier film de cinéma au public, à Paris, en 1895 ?|Les frères Lumière;Les frères Grimm;Les frères Wright|Auguste et Louis Lumière ont montré leurs films grâce au cinématographe, en décembre 1895.",
-    "Qui était Cléopâtre ?|Une reine d'Égypte;Une reine de France;Une déesse grecque|Cléopâtre VII a été la dernière reine de l'Égypte antique, il y a plus de 2 000 ans."
+    "Qui était Cléopâtre ?|Une reine d'Égypte;Une reine de France;Une déesse grecque|Cléopâtre VII a été la dernière reine de l'Égypte antique, il y a plus de 2 000 ans.",
+    "Quel commandant français a fait découvrir les fonds marins au monde entier avec son bateau, la Calypso ?|Jacques-Yves Cousteau;Thomas Pesquet;Jules Verne|Le commandant Cousteau a aussi aidé à inventer le scaphandre autonome pour plonger.",
   ],
   geo: [
     "Quel est le plus grand océan du monde ?|L'océan Pacifique;L'océan Atlantique;La mer Méditerranée|Le Pacifique est immense.",
@@ -143,7 +155,8 @@ Object.assign(window.CULTURE, {
     "Quel désert se trouve en Afrique et est le plus grand désert chaud ?|Le Sahara;Le Gobi;L'Atacama|Le Sahara est presque aussi grand que les États-Unis.",
     "Quel est le plus haut sommet du monde ?|L'Everest;Le mont Blanc;Le Kilimandjaro|L'Everest mesure environ 8 849 mètres.",
     "Dans quel pays se trouve la Grande Muraille ?|La Chine;Le Japon;L'Inde|Elle a été construite pour protéger la Chine.",
-    "Sur quel continent se trouve le pôle Sud ?|L'Antarctique;L'Afrique;L'Asie|Le pôle Sud est au milieu de l'Antarctique, un continent recouvert de glace."
+    "Sur quel continent se trouve le pôle Sud ?|L'Antarctique;L'Afrique;L'Asie|Le pôle Sud est au milieu de l'Antarctique, un continent recouvert de glace.",
+    "Quel océan borde la côte ouest de la France ?|L'océan Atlantique;L'océan Pacifique;L'océan Indien|De la Bretagne au Pays basque, les plages de l'ouest donnent sur l'océan Atlantique.",
   ],
   nat: [
     "Quel est le plus grand animal du monde ?|La baleine bleue;L'éléphant;La girafe|La baleine bleue peut mesurer 30 mètres !",
@@ -169,6 +182,8 @@ Object.assign(window.CULTURE, {
     "À combien de degrés l'eau gèle-t-elle ?|0 °C;100 °C;20 °C|L'eau gèle à 0 °C et bout à 100 °C.",
     "Que fabrique une plante grâce au soleil ?|Sa nourriture et de l'oxygène;Du chocolat;De l'électricité|C'est la photosynthèse.",
     "Quel organe nous sert à respirer ?|Les poumons;L'estomac;Les reins|Les poumons font entrer l'air et donnent l'oxygène au sang.",
+    "Combien un enfant a-t-il de dents de lait ?|20;32;10|Un enfant a 20 dents de lait. Elles tombent peu à peu et sont remplacées par les dents définitives.",
+    "Quel est le satellite naturel de la Terre ?|La Lune;Le Soleil;Mars|La Lune tourne autour de la Terre en environ un mois.",
   ],
   cine: [
     "Dans « Le Roi Lion », comment s'appelle le lionceau ?|Simba;Nemo;Dumbo|Simba est le fils de Mufasa.",
@@ -180,7 +195,8 @@ Object.assign(window.CULTURE, {
     "Comment s'appelle le chien blanc de Tintin ?|Milou;Idéfix;Snoopy|Idéfix est le chien d'Obélix.",
     "Dans quel dessin animé de petites créatures bleues vivent dans des champignons ?|Les Schtroumpfs;Les Minions;Les Razmoket|Les Schtroumpfs ont été créés par le Belge Peyo.",
     "Dans quel film d'animation un bonhomme de neige qui parle s'appelle-t-il Olaf ?|La Reine des neiges;Le Roi Lion;Cars|Olaf est le bonhomme de neige rigolo créé par Elsa.",
-    "Comment appelle-t-on un film fait avec des dessins ou des images de synthèse qui bougent ?|Un film d'animation;Un documentaire;Un reportage|Les films d'animation sont faits image par image, avec des dessins, de la pâte à modeler ou des ordinateurs."
+    "Comment appelle-t-on un film fait avec des dessins ou des images de synthèse qui bougent ?|Un film d'animation;Un documentaire;Un reportage|Les films d'animation sont faits image par image, avec des dessins, de la pâte à modeler ou des ordinateurs.",
+    "Dans quel pays l'ours Paddington vivait-il avant d'arriver à Londres ?|Au Pérou;Au Canada;En Australie|Paddington arrive de la forêt du Pérou avec sa valise et son chapeau, et adore la marmelade.",
   ],
   mus: [
     "Combien de cordes a une guitare classique ?|6;4;12|La guitare classique a 6 cordes.",
@@ -192,7 +208,8 @@ Object.assign(window.CULTURE, {
     "Comment appelle-t-on un groupe de deux musiciens ?|Un duo;Un trio;Un quatuor|Deux, c'est un duo. Trois, un trio. Quatre, un quatuor.",
     "Quel instrument en cuivre a trois pistons ?|La trompette;La flûte;Le violon|On souffle dans la trompette et on appuie sur les pistons pour changer de note.",
     "Comment appelle-t-on la personne qui dirige un orchestre avec une baguette ?|Le chef d'orchestre;Le capitaine;L'arbitre|Le chef d'orchestre donne le rythme et le départ aux musiciens.",
-    "Quel grand instrument à cordes, en forme de triangle, se joue en pinçant les cordes ?|La harpe;La batterie;La trompette|La harpe est l'un des plus vieux instruments de musique du monde."
+    "Quel grand instrument à cordes, en forme de triangle, se joue en pinçant les cordes ?|La harpe;La batterie;La trompette|La harpe est l'un des plus vieux instruments de musique du monde.",
+    "Quelle chanson de Noël parle d'un Père Noël qui descend du ciel avec des jouets par milliers ?|Petit Papa Noël;Vive le vent;Douce nuit|« Petit Papa Noël » a été chantée par Tino Rossi en 1946 et reste un grand classique.",
   ],
   sport: [
     "Combien de joueurs par équipe sur le terrain au football ?|11;5;7|Dix joueurs et un gardien.",
@@ -217,7 +234,8 @@ Object.assign(window.CULTURE, {
     "Avec quel fruit fabrique-t-on le cidre ?|La pomme;La banane;La cerise|Le cidre est fait avec du jus de pomme. On en fait beaucoup en Normandie et en Bretagne.",
     "De quel pays viennent les tacos ?|Le Mexique;Le Japon;La Norvège|Les tacos sont des galettes de maïs garnies, une spécialité du Mexique.",
     "Avec quel fruit séché fait-on les pruneaux ?|La prune;Le raisin;La figue|Le pruneau est une prune séchée. Ceux d'Agen sont très connus.",
-    "Avec quelle farine fait-on les galettes bretonnes ?|La farine de sarrasin;La farine de riz;La farine de maïs|Le sarrasin, qu'on appelle aussi blé noir, donne leur couleur brune aux galettes."
+    "Avec quelle farine fait-on les galettes bretonnes ?|La farine de sarrasin;La farine de riz;La farine de maïs|Le sarrasin, qu'on appelle aussi blé noir, donne leur couleur brune aux galettes.",
+    "Avec quel fruit sec fait-on la frangipane de la galette des rois ?|L'amande;La noix;La noisette|La frangipane est une crème faite avec de la poudre d'amande, du beurre, du sucre et des œufs.",
   ],
   art: [
     "Qui a peint « La Nuit étoilée » ?|Vincent van Gogh;Léonard de Vinci;Picasso|Van Gogh l'a peinte en 1889.",
@@ -229,7 +247,8 @@ Object.assign(window.CULTURE, {
     "Comment s'appelle une histoire courte, souvent avec des animaux, qui se termine par une morale ?|Une fable;Une recette;Une chanson|Les fables de Jean de La Fontaine sont les plus célèbres en France.",
     "Comment s'appelle la personne qui écrit des livres ?|Un écrivain;Un imprimeur;Un bibliothécaire|L'écrivain invente l'histoire, l'imprimeur fabrique le livre, le bibliothécaire le prête.",
     "Qui a créé les aventures de Tintin ?|Hergé;Goscinny;Uderzo|Le dessinateur belge Hergé a publié la première aventure de Tintin en 1929.",
-    "Combien y a-t-il de couleurs primaires en peinture ?|3;5;7|Le rouge, le jaune et le bleu : en les mélangeant, on obtient presque toutes les autres couleurs."
+    "Combien y a-t-il de couleurs primaires en peinture ?|3;5;7|Le rouge, le jaune et le bleu : en les mélangeant, on obtient presque toutes les autres couleurs.",
+    "Qui a écrit le conte « La Petite Sirène » ?|Hans Christian Andersen;Charles Perrault;Jules Verne|Andersen était un écrivain danois. Il a aussi écrit « Le Vilain Petit Canard ».",
   ],
   lang: [
     "Quel est le contraire de « grand » ?|Petit;Gros;Haut|Grand et petit sont des contraires.",
@@ -242,7 +261,8 @@ Object.assign(window.CULTURE, {
     "Quel est le pluriel de « un œil » ?|Des yeux;Des œils;Des œuils|C'est un pluriel irrégulier : un œil, des yeux.",
     "Que veut dire « avoir la chair de poule » ?|Avoir des frissons;Avoir envie de manger du poulet;Avoir des plumes|Quand on a froid ou peur, de petites bosses apparaissent sur la peau, comme sur une poule plumée.",
     "Quel est le contraire de « allumer » ?|Éteindre;Briller;Ouvrir|On allume la lumière, puis on l'éteint.",
-    "Quel mot veut dire presque la même chose que « content » ?|Joyeux;Fatigué;Fâché|Content et joyeux sont des synonymes : ils ont presque le même sens."
+    "Quel mot veut dire presque la même chose que « content » ?|Joyeux;Fatigué;Fâché|Content et joyeux sont des synonymes : ils ont presque le même sens.",
+    "Que veut dire « avoir un cœur d'artichaut » ?|Tomber amoureux très facilement;Aimer manger des légumes;Être très courageux|Comme l'artichaut qu'on effeuille, on donne une feuille de son cœur à chacun.",
   ],
 },
 '10-12': {
@@ -258,7 +278,8 @@ Object.assign(window.CULTURE, {
     "Quel empereur français a perdu la bataille de Waterloo ?|Napoléon Ier;Louis XIV;Charlemagne|C'était en 1815, en Belgique.",
     "Quel paquebot « insubmersible » a coulé en 1912 ?|Le Titanic;Le Queen Mary;Le France|Il a heurté un iceberg lors de son premier voyage.",
     "Quel roi de France a été guillotiné en 1793, pendant la Révolution ?|Louis XVI;Louis XIV;Henri IV|Louis XVI a été exécuté le 21 janvier 1793 à Paris.",
-    "Quel château de la Loire, commencé sous François Ier en 1519, a un célèbre escalier à double révolution ?|Chambord;Versailles;Fontainebleau|Dans cet escalier, deux personnes peuvent monter et descendre sans jamais se croiser."
+    "Quel château de la Loire, commencé sous François Ier en 1519, a un célèbre escalier à double révolution ?|Chambord;Versailles;Fontainebleau|Dans cet escalier, deux personnes peuvent monter et descendre sans jamais se croiser.",
+    "Comment appelle-t-on l'époque des grands voyages en bateau des XVe et XVIe siècles vers des terres inconnues des Européens ?|Les grandes découvertes;Les croisades;Les invasions barbares|C'est l'époque de Christophe Colomb, Vasco de Gama et Magellan.",
   ],
   perso: [
     "Quelle scientifique a reçu deux prix Nobel ?|Marie Curie;Rosalind Franklin;Simone Veil|Un en physique (1903), un en chimie (1911).",
@@ -300,7 +321,9 @@ Object.assign(window.CULTURE, {
     "Quel est l'arbre qui donne des glands ?|Le chêne;Le sapin;Le pommier|Les écureuils adorent les glands.",
     "Combien de temps une abeille ouvrière vit-elle environ en été ?|Quelques semaines;10 ans;Un jour|La reine, elle, peut vivre plusieurs années.",
     "Quel est le plus grand reptile vivant ?|Le crocodile marin;Le serpent python;La tortue|Il peut dépasser 6 mètres.",
-    "Comment appelle-t-on les animaux qui mangent à la fois des plantes et de la viande ?|Les omnivores;Les herbivores;Les carnivores|L'ours, le cochon et l'être humain sont omnivores."
+    "Comment appelle-t-on les animaux qui mangent à la fois des plantes et de la viande ?|Les omnivores;Les herbivores;Les carnivores|L'ours, le cochon et l'être humain sont omnivores.",
+    "Comment le manchot empereur père garde-t-il son œuf au chaud ?|Il le garde sur ses pattes, sous un repli de peau;Il l'enterre dans la neige;Il le pose sur la glace|Pendant l'hiver en Antarctique, le père couve l'œuf environ deux mois, pendant que la mère part se nourrir en mer.",
+    "De combien une chouette peut-elle tourner la tête ?|Environ trois quarts de tour;Un demi-tour seulement;Un tour complet|La chouette tourne la tête d'environ 270 degrés, car ses yeux ne peuvent pas bouger dans leurs orbites.",
   ],
   sci: [
     "Quelle est la formule de l'eau ?|H₂O;CO₂;O₂|Deux atomes d'hydrogène et un d'oxygène.",
@@ -327,7 +350,8 @@ Object.assign(window.CULTURE, {
     "Dans « Ratatouille », quel animal rêve de devenir un grand chef cuisinier ?|Un rat;Un chat;Un chien|Il s'appelle Rémy et cuisine dans un restaurant à Paris.",
     "Dans « La Reine des neiges », comment s'appelle la sœur d'Elsa ?|Anna;Raiponce;Vaiana|Anna part à la recherche de sa sœur avec Kristoff et Olaf.",
     "Quel studio a créé « Toy Story », le premier long métrage entièrement en images de synthèse ?|Pixar;DreamWorks;Studio Ghibli|Toy Story est sorti en 1995.",
-    "Comment appelle-t-on la personne qui dirige le tournage d'un film ?|Le réalisateur;Le producteur;Le cascadeur|Le réalisateur dit aux acteurs comment jouer et choisit les plans ; le producteur, lui, trouve l'argent."
+    "Comment appelle-t-on la personne qui dirige le tournage d'un film ?|Le réalisateur;Le producteur;Le cascadeur|Le réalisateur dit aux acteurs comment jouer et choisit les plans ; le producteur, lui, trouve l'argent.",
+    "Dans quel pays se déroule le film « Coco » des studios Pixar ?|Au Mexique;En Espagne;Au Brésil|Le film se passe pendant la fête mexicaine des morts, qui célèbre les ancêtres en musique.",
   ],
   mus: [
     "Quel compositeur a continué à composer en étant devenu sourd ?|Beethoven;Mozart;Bach|Il a composé sa 9e symphonie en étant presque totalement sourd.",
@@ -340,7 +364,8 @@ Object.assign(window.CULTURE, {
     "Quel compositeur français a écrit le célèbre « Boléro » ?|Maurice Ravel;Claude Debussy;Frédéric Chopin|Maurice Ravel a composé le Boléro en 1928.",
     "Combien de musiciens y a-t-il dans un quatuor ?|4;3;5|Un quatuor réunit quatre musiciens, un trio trois, un quintette cinq.",
     "Dans quel pays la chanson de Noël « Douce nuit » a-t-elle été créée en 1818 ?|L'Autriche;L'Italie;Les États-Unis|« Stille Nacht » a été chantée pour la première fois dans le village d'Oberndorf, en Autriche.",
-    "Dans quelle ville est né Mozart, en 1756 ?|Salzbourg;Vienne;Berlin|Mozart est né à Salzbourg, aujourd'hui en Autriche. Il a ensuite vécu à Vienne."
+    "Dans quelle ville est né Mozart, en 1756 ?|Salzbourg;Vienne;Berlin|Mozart est né à Salzbourg, aujourd'hui en Autriche. Il a ensuite vécu à Vienne.",
+    "Combien de notes y a-t-il dans la gamme do, ré, mi, fa, sol, la, si ?|7;5;12|Do, ré, mi, fa, sol, la, si : 7 notes, puis on retrouve un do plus aigu.",
   ],
   sport: [
     "Combien de temps dure un match de football sans prolongation ?|90 minutes;60 minutes;120 minutes|Deux mi-temps de 45 minutes.",
@@ -353,7 +378,8 @@ Object.assign(window.CULTURE, {
     "Comment s'appelle la course de voile autour du monde, en solitaire et sans escale, qui part des Sables-d'Olonne ?|Le Vendée Globe;Le Dakar;La Transat Jacques Vabre|Les marins naviguent seuls pendant environ deux à trois mois.",
     "Combien de joueurs une équipe de handball a-t-elle sur le terrain, gardien compris ?|7;6;11|Au handball, il y a 6 joueurs de champ et 1 gardien.",
     "Dans quel pays ont eu lieu les Jeux olympiques d'hiver de 2026 ?|En Italie;En France;Au Canada|Les JO d'hiver 2026 se sont déroulés à Milan et Cortina d'Ampezzo, en février.",
-    "Combien de joueurs une équipe de basket a-t-elle sur le terrain ?|5;6;7|Chaque équipe joue avec 5 joueurs sur le terrain, et des remplaçants sur le banc."
+    "Combien de joueurs une équipe de basket a-t-elle sur le terrain ?|5;6;7|Chaque équipe joue avec 5 joueurs sur le terrain, et des remplaçants sur le banc.",
+    "Au tennis, comment appelle-t-on un service que l'adversaire ne réussit pas à toucher ?|Un ace;Un smash;Un lob|Un ace rapporte directement le point au serveur.",
   ],
   cuis: [
     "De quel pays vient le couscous ?|Du Maghreb (Afrique du Nord);Du Japon;De Suède|Il est inscrit au patrimoine immatériel de l'Unesco depuis 2020.",
@@ -365,7 +391,9 @@ Object.assign(window.CULTURE, {
     "De quelle plante vient la vanille ?|D'une orchidée;D'un palmier;D'un cactus|Les gousses de vanille sont les fruits d'une orchidée grimpante.",
     "Quel ingrédient fait gonfler la pâte à pain ?|La levure;Le sel;Le sucre glace|La levure produit du gaz qui fait lever la pâte.",
     "Avec quoi fabrique-t-on le beurre ?|Avec la crème du lait;Avec de l'huile d'olive;Avec du sucre|On bat la crème du lait jusqu'à ce qu'elle devienne du beurre.",
-    "De quelle région de France vient la tartiflette ?|La Savoie;La Bretagne;La Provence|La tartiflette est préparée avec du reblochon, un fromage de Savoie."
+    "De quelle région de France vient la tartiflette ?|La Savoie;La Bretagne;La Provence|La tartiflette est préparée avec du reblochon, un fromage de Savoie.",
+    "Dans le Sud de la France, quelle brioche en couronne aux fruits confits mange-t-on à l'Épiphanie ?|Le gâteau des rois;Le kouign-amann;Le kougelhopf|Le gâteau des rois est parfumé à la fleur d'oranger. Dans le Nord, on mange plutôt la galette à la frangipane.",
+    "Quelle ville a donné son nom à une moutarde célèbre dans le monde entier ?|Dijon;Lyon;Bordeaux|La moutarde de Dijon est une recette, elle peut être fabriquée ailleurs qu'à Dijon.",
   ],
   art: [
     "Qui a écrit « Les Misérables » ?|Victor Hugo;Émile Zola;Molière|Publié en 1862, avec Jean Valjean et Cosette.",
@@ -378,7 +406,8 @@ Object.assign(window.CULTURE, {
     "Qui a écrit les histoires du « Petit Nicolas », dessinées par Sempé ?|René Goscinny;Hergé;Albert Uderzo|René Goscinny, aussi scénariste d'Astérix, a écrit les aventures du Petit Nicolas.",
     "Quel écrivain anglais a raconté l'histoire de l'avare Scrooge un soir de Noël ?|Charles Dickens;William Shakespeare;J. K. Rowling|Charles Dickens a publié « Un chant de Noël » en 1843.",
     "Dans quel roman de Jules Verne Phileas Fogg fait-il le pari de faire le tour de la Terre ?|Le Tour du monde en quatre-vingts jours;Vingt mille lieues sous les mers;L'Île mystérieuse|Le roman est paru en 1872.",
-    "Comment s'appelle l'art japonais de plier le papier ?|L'origami;La calligraphie;Le manga|Avec une seule feuille, sans colle ni ciseaux, on peut faire une grue, une fleur ou une boîte."
+    "Comment s'appelle l'art japonais de plier le papier ?|L'origami;La calligraphie;Le manga|Avec une seule feuille, sans colle ni ciseaux, on peut faire une grue, une fleur ou une boîte.",
+    "Quel personnage de Jules Verne commande le sous-marin Nautilus ?|Le capitaine Nemo;Le capitaine Haddock;Phileas Fogg|On le découvre dans « Vingt mille lieues sous les mers ». Haddock est un personnage de bande dessinée.",
   ],
   lang: [
     "Que signifie « poser un lapin » ?|Ne pas venir à un rendez-vous;Offrir un lapin;Faire un câlin|Une expression familière bien connue.",
@@ -391,7 +420,8 @@ Object.assign(window.CULTURE, {
     "Quel est le contraire de « généreux » ?|Avare;Gentil;Riche|Une personne avare n'aime pas partager ni dépenser.",
     "Que veut dire « coûter les yeux de la tête » ?|Coûter très cher;Faire mal aux yeux;Être gratuit|L'expression veut dire que quelque chose est très cher.",
     "D'où vient le nom du mois de décembre ?|Du latin « decem », qui veut dire dix;Du jeu de dés;Du mot « décorer »|Dans l'ancien calendrier romain, l'année commençait en mars : décembre était le 10e mois.",
-    "Que veut dire « donner sa langue au chat » ?|Renoncer à trouver la réponse;Nourrir son chat;Parler très vite|On le dit quand on n'arrive pas à deviner et qu'on demande la solution."
+    "Que veut dire « donner sa langue au chat » ?|Renoncer à trouver la réponse;Nourrir son chat;Parler très vite|On le dit quand on n'arrive pas à deviner et qu'on demande la solution.",
+    "Que veut dire « tirer les rois » ?|Partager la galette pour savoir qui aura la fève;Renverser un roi;Jouer aux cartes|Au moment de l'Épiphanie, on tire les rois : celui qui trouve la fève devient roi ou reine.",
   ],
 },
 });

@@ -133,7 +133,15 @@ window.BLAGUES = [
   { a: 'f', q: "Les bonnes résolutions, c'est comme le vélo d'appartement.", r: "On s'y met avec motivation en janvier, et en février ça sert de portemanteau." },
   { a: 'f', q: "Chaque soir, j'ai le même rendez-vous avec mon frigo.", r: "J'ouvre, je regarde, je soupire, je referme. Et je reviens cinq minutes plus tard, au cas où." },
   { a: 'f', q: "J'ai demandé à mon assistant vocal de me motiver pour le sport.", r: "Il m'a mis une playlist pour dormir." },
-  { a: 'f', q: "Pourquoi les sapins détestent les soldes de janvier ?", r: "Parce qu'à ce moment-là, plus personne ne veut d'eux, même à moitié prix." }
+  { a: 'f', q: "Pourquoi les sapins détestent les soldes de janvier ?", r: "Parce qu'à ce moment-là, plus personne ne veut d'eux, même à moitié prix." },
+  { a: 'p', q: "Qu'est-ce qui est vert, qui a des boules et qui fait « dring dring » ?", r: "Un sapin de Noël qui a un téléphone !" },
+  { a: 'm', q: "Quel est le gâteau préféré des bûcherons à Noël ?", r: "La bûche, bien sûr !" },
+  { a: 'g', q: "Que dit la vieille année à la nouvelle, le 31 décembre à minuit ?", r: "« À ton tour, moi j'ai fait mon temps ! »" },
+  { a: 'f', q: "Au bureau, on m'a demandé où je me voyais dans cinq ans.", r: "J'ai répondu : « Toujours en train de chercher le chargeur que quelqu'un m'a emprunté. »" },
+  { a: 'f', q: "Après les fêtes, j'avais décidé de manger léger.", r: "Mais il restait trois boîtes de chocolats, et je déteste le gaspillage." },
+  { a: 'f', q: "On m'a offert un livre sur la confiance en soi.", r: "Je n'ose pas l'ouvrir." },
+  { a: 'f', q: "Ma bonne résolution pour 2027 : arrêter de tout remettre à plus tard.", r: "Je commence lundi. Enfin, sûrement le lundi d'après." },
+  { a: 'f', q: "En visio, j'ai parlé dix minutes avec le micro coupé.", r: "C'était ma meilleure intervention de l'année : personne ne m'a contredit." },
 ];
 
 window.DEVINETTES = [
@@ -171,7 +179,10 @@ window.DEVINETTES = [
   { a: 'g', q: "Je suis faite d'eau, mais si on me met dans l'eau chaude, je disparais. Qui suis-je ?", r: "La glace" },
   { a: 'p', q: "J'ai des bois sur la tête mais je ne suis pas un arbre, et je tire le traîneau du Père Noël. Qui suis-je ?", r: "Un renne" },
   { a: 'm', q: "Je suis rouge, on m'accroche à la cheminée, je suis vide le 24 au soir et pleine le 25 au matin. Qui suis-je ?", r: "La chaussette de Noël" },
-  { a: 'g', q: "Plus je brûle, plus je deviens petite, et je pleure de la cire. Qui suis-je ?", r: "Une bougie" }
+  { a: 'g', q: "Plus je brûle, plus je deviens petite, et je pleure de la cire. Qui suis-je ?", r: "Une bougie" },
+  { a: 'p', q: "Je suis ronde et blanche, on me lance en hiver et je fonds dans les mains. Qui suis-je ?", r: "Une boule de neige" },
+  { a: 'm', q: "Je suis cachée dans un gâteau en janvier, et celui qui me trouve devient roi ou reine. Qui suis-je ?", r: "La fève de la galette des rois" },
+  { a: 'g', q: "Je change chaque 1er janvier, j'ai douze mois et 365 jours la plupart du temps. Qui suis-je ?", r: "L'année" },
 ];
 
 window.ENIGMES = [
@@ -197,7 +208,9 @@ window.ENIGMES = [
   { a: 'm', q: "Le Père Noël attelle 5 rennes à son traîneau et se tient debout à côté. Combien de pattes et de jambes touchent le sol ?", r: "22 : 5 rennes × 4 pattes = 20, plus les 2 jambes du Père Noël." },
   { a: 'g', q: "Léna a autant de frères que de sœurs. Son frère Tom a deux fois plus de sœurs que de frères. Combien d'enfants y a-t-il dans la famille ?", r: "7 enfants : 4 filles et 3 garçons. Léna a 3 sœurs et 3 frères, Tom a 4 sœurs et 2 frères." },
   { a: 'm', q: "Lou accroche 3 guirlandes dans le sapin. Chaque guirlande a 12 ampoules, et une ampoule sur trois est rouge. Combien y a-t-il d'ampoules rouges en tout ?", r: "12 : chaque guirlande a 4 ampoules rouges (12 ÷ 3), et 3 × 4 = 12." },
-  { a: 'g', q: "Un père et son fils ont 36 ans à eux deux. Le père a 30 ans de plus que son fils. Quel âge a le fils ?", r: "3 ans, et le père 33 ans. Beaucoup répondent 6 ans, mais alors le père aurait 30 ans et n'aurait que 24 ans de plus." }
+  { a: 'g', q: "Un père et son fils ont 36 ans à eux deux. Le père a 30 ans de plus que son fils. Quel âge a le fils ?", r: "3 ans, et le père 33 ans. Beaucoup répondent 6 ans, mais alors le père aurait 30 ans et n'aurait que 24 ans de plus." },
+  { a: 'm', q: "Au réveillon, 4 cousins se font la bise deux par deux, une seule fois chacun avec chacun. Combien de bises en tout ?", r: "6 bises : si les cousins s'appellent A, B, C et D, cela fait A-B, A-C, A-D, B-C, B-D et C-D." },
+  { a: 'g', q: "Comment couper une galette des rois en 8 parts égales avec seulement 3 coups de couteau ?", r: "Deux coups en croix pour faire 4 parts, puis un coup à plat, dans l'épaisseur de la galette, pour couper chaque part en deux : 4 × 2 = 8." },
 ];
 
 window.QUIZ = [
@@ -249,5 +262,8 @@ window.QUIZ = [
   { a: 'g', q: "Dans quel pays se trouve Rovaniemi, la ville connue comme le « village du Père Noël » ?", o: ["La Norvège", "La Finlande", "Le Canada"], r: 1 },
   { a: 'p', q: "Quelle saison commence en décembre ?", o: ["L'hiver", "L'été", "Le printemps"], r: 0 },
   { a: 'm', q: "Vers quelle date a lieu le jour le plus court de l'année en France ?", o: ["Le 21 décembre", "Le 1er janvier", "Le 21 juin"], r: 0 },
-  { a: 'g', q: "En 2026, quel pays a accueilli les Jeux olympiques d'hiver ?", o: ["En Italie", "En Suisse", "En Autriche"], r: 0 }
+  { a: 'g', q: "En 2026, quel pays a accueilli les Jeux olympiques d'hiver ?", o: ["En Italie", "En Suisse", "En Autriche"], r: 0 },
+  { a: 'p', q: "Que cache-t-on dans la galette des rois ?", o: ["Une fève", "Une bille", "Une pièce"], r: 0 },
+  { a: 'm', q: "À quelle date tombe la fête de l'Épiphanie, celle de la galette des rois ?", o: ["Le 6 janvier", "Le 25 décembre", "Le 14 février"], r: 0 },
+  { a: 'g', q: "Combien de jours compte l'année 2027 ?", o: ["365", "366", "364"], r: 0 },
 ];

@@ -16,6 +16,7 @@ ps: {
     "Que dit-on quand on reçoit un cadeau ?|Merci 🎁;Au revoir;Bonne nuit|On dit merci pour être poli.",
     "Que dit-on le matin en arrivant à l'école ?|Bonjour 👋;Bonne nuit;Bon appétit|Le matin, on dit bonjour.",
     "Quel objet sert à dessiner ?|Un crayon ✏️;Une cuillère 🥄;Une chaussure 👟|Le crayon sert à dessiner et à écrire.",
+    "Quel animal fait « hou hou » la nuit ? 🌙|La chouette 🦉;La poule 🐔;Le cochon 🐷|La chouette hulule la nuit : hou hou !",
   ],
   ma: [
     "Combien y a-t-il de 🍎 ?  🍎 🍎|2;1;3|On compte : un, deux. Il y a 2 pommes.",
@@ -30,7 +31,8 @@ ps: {
     "Combien as-tu de mains ?|2;1;5|On a deux mains : la droite et la gauche.",
     "Combien y a-t-il de 🎄 ?  🎄 🎄 🎄|3;2;4|On compte en montrant chaque sapin du doigt : 1, 2, 3.",
     "Combien y a-t-il de bougies ? 🕯️🕯️|2;3;1|On compte : une, deux. Il y a 2 bougies.",
-    "Combien y a-t-il de bonshommes de neige ? ⛄⛄⛄|3;2;4|On compte avec le doigt : un, deux, trois bonshommes de neige."
+    "Combien y a-t-il de bonshommes de neige ? ⛄⛄⛄|3;2;4|On compte avec le doigt : un, deux, trois bonshommes de neige.",
+    "Combien y a-t-il de couronnes ? 👑👑|2;1;3|On compte : une, deux. Il y a 2 couronnes.",
   ],
   monde: [
     "De quelle couleur est la banane ?|Jaune 💛;Bleue 💙;Rouge ❤️|Une banane bien mûre est jaune.",
@@ -78,7 +80,8 @@ ms: {
     "Qu'est-ce qui vient ensuite ? 🔴 🔵 🔴 🔵 🔴 …|🔵;🔴;🟢|Rouge, bleu, rouge, bleu… après rouge vient bleu.",
     "Quel nombre vient après 5 ?|6;4;7|On compte : 4, 5, 6. Après 5 vient 6.",
     "Combien y a-t-il de 🎁 ?  🎁 🎁 🎁 🎁 🎁|5;4;6|On compte en montrant du doigt : un, deux, trois, quatre, cinq.",
-    "Quelle forme a un sapin 🎄 quand on le dessine ?|Un triangle 🔺;Un rond ⚪;Un carré 🟥|Le sapin est pointu en haut et large en bas, comme un triangle."
+    "Quelle forme a un sapin 🎄 quand on le dessine ?|Un triangle 🔺;Un rond ⚪;Un carré 🟥|Le sapin est pointu en haut et large en bas, comme un triangle.",
+    "Combien de pattes a un oiseau ? 🐦|2;4;6|Les oiseaux ont 2 pattes et 2 ailes.",
   ],
   monde: [
     "Quelle saison arrive après l'hiver ?|Le printemps 🌷;L'été ☀️;L'automne 🍂|Hiver, printemps, été, automne.",
@@ -93,7 +96,8 @@ ms: {
     "Que faut-il faire avant de manger ?|Se laver les mains 🧼;Se coucher;Mettre son manteau|On se lave les mains pour enlever les microbes.",
     "Qui soigne les malades ?|Le médecin 🩺;Le pompier 🚒;Le facteur 📮|Le médecin soigne les malades.",
     "Qui éteint le feu ?|Le pompier 🚒;Le boulanger 🥖;Le jardinier 🌱|Les pompiers éteignent les incendies.",
-    "Quand il neige ❄️, il fait…|Froid 🥶;Chaud 🥵;Très chaud ☀️|La neige tombe quand il fait très froid."
+    "Quand il neige ❄️, il fait…|Froid 🥶;Chaud 🥵;Très chaud ☀️|La neige tombe quand il fait très froid.",
+    "Que construit-on avec de la neige ? ❄️|Un bonhomme de neige ⛄;Un château de sable 🏖️;Une cabane en bois 🪵|Avec la neige, on roule de grosses boules pour faire un bonhomme.",
   ],
 },
 gs: {
@@ -111,7 +115,8 @@ gs: {
     "Quel mot est un fruit ?|La cerise 🍒;La carotte 🥕;Le pain 🥖|La cerise est un fruit.",
     "Quel mot range-t-on avec « chaise, table, lit » ?|Armoire;Pomme;Chien|Ce sont tous des meubles.",
     "Quel mot commence par le même son que « sapin » 🎄 ?|Soleil ☀️;Lapin 🐰;Maison 🏠|Sapin et soleil commencent tous les deux par le son [s].",
-    "Combien de syllabes dans « ca-deau » ? 🎁|2;1;3|On tape dans les mains : ca-deau, cela fait 2 syllabes."
+    "Combien de syllabes dans « ca-deau » ? 🎁|2;1;3|On tape dans les mains : ca-deau, cela fait 2 syllabes.",
+    "Quel mot commence par le même son que « roi » 👑 ?|Robot 🤖;Lune 🌙;Maison 🏠|Roi et robot commencent tous les deux par le son « r ».",
   ],
   ma: [
     "Combien font 2 + 1 ?  🍬🍬 + 🍬|3;2;4|Deux bonbons et encore un, ça fait 3.",
@@ -126,7 +131,8 @@ gs: {
     "Combien y a-t-il de jours dans une semaine ?|7;5;10|Une semaine a 7 jours.",
     "Combien font 4 + 2 ?  🍪🍪🍪🍪 + 🍪🍪|6;5;7|4 biscuits et encore 2 biscuits, ça fait 6 biscuits.",
     "🎁🎁🎁 et encore 🎁 : combien de cadeaux en tout ?|4;3;5|3 cadeaux plus 1 cadeau, ça fait 4 cadeaux.",
-    "🎁🎁🎁🎁🎁 et encore 🎁🎁 : combien de cadeaux en tout ?|7;6;8|5 cadeaux et encore 2 cadeaux, cela fait 7 cadeaux."
+    "🎁🎁🎁🎁🎁 et encore 🎁🎁 : combien de cadeaux en tout ?|7;6;8|5 cadeaux et encore 2 cadeaux, cela fait 7 cadeaux.",
+    "Quel nombre vient juste avant 10 ?|9;11;8|On compte : 8, 9, 10. Juste avant 10, il y a 9.",
   ],
   monde: [
     "De quoi une plante a-t-elle besoin pour pousser ?|D'eau et de lumière;De chocolat;De bruit|Une plante a besoin d'eau, de lumière et de terre.",
@@ -161,7 +167,8 @@ cp: {
     "Quel mot rime avec « train » ?|Lapin;Bateau;Fleur|Train et lapin finissent par [in].",
     "Range dans l'ordre alphabétique : quel mot vient en premier ?|ane;chat;zèbre|A vient avant C et Z.",
     "Quel mot contient le son [oi] ?|Étoile;Tasse;Moto|Dans « étoile », on entend [oi] comme dans « roi ».",
-    "Quel mot est bien écrit ?|neige;nège;neije|On écrit n-e-i-g-e : les lettres « ei » font le son « è »."
+    "Quel mot est bien écrit ?|neige;nège;neije|On écrit n-e-i-g-e : les lettres « ei » font le son « è ».",
+    "Quel mot est bien écrit ?|galette;galète;galéte|On écrit g-a-l-e-t-t-e, avec deux t.",
   ],
   ma: [
     "Combien de dizaines dans 30 ?|3;30;0|30, c'est 3 paquets de 10.",
@@ -175,7 +182,8 @@ cp: {
     "Combien font 10 + 5 ?|15;14;16|Une dizaine et cinq unités, ça fait 15.",
     "Quel nombre vient juste après 29 ?|30;28;31|Après 29, on passe à la dizaine suivante : 30.",
     "Combien font 10 + 7 ?|17;16;18|1 dizaine et 7 unités, cela fait 17.",
-    "Combien font 9 + 3 ?|12;11;13|9 + 1 = 10, puis encore 2 : cela fait 12."
+    "Combien font 9 + 3 ?|12;11;13|9 + 1 = 10, puis encore 2 : cela fait 12.",
+    "Combien font 8 + 2 ?|10;9;11|8 et encore 2, cela fait 10.",
   ],
   monde: [
     "Combien y a-t-il de saisons dans une année ?|4;2;12|Printemps, été, automne, hiver : 4 saisons.",
@@ -201,7 +209,8 @@ cp: {
     "Que veut dire « yellow » ?|Jaune;Vert;Noir|Yellow = jaune.",
     "Que veut dire « goodbye » ?|Au revoir;Bonjour;S'il te plaît|Goodbye = au revoir.",
     "Comment dit-on « sapin de Noël » en anglais ?|Christmas tree;Christmas card;Christmas hat|« Tree » veut dire arbre : un Christmas tree, c'est un sapin de Noël.",
-    "Comment dit-on « froid » en anglais ?|Cold;Hot;Old|Cold = froid, hot = chaud. Brr, it's cold !"
+    "Comment dit-on « froid » en anglais ?|Cold;Hot;Old|Cold = froid, hot = chaud. Brr, it's cold !",
+    "Comment dit-on « bonne année » en anglais ?|Happy New Year;Happy birthday;Good night|Le 1er janvier, on dit « Happy New Year ».",
   ],
 },
 ce1: {
@@ -221,7 +230,8 @@ ce1: {
     "Quel est le contraire de « rapide » ?|lent;fort;léger|Le contraire de rapide, c'est lent.",
     "Quel mot est un synonyme de « content » ?|heureux;triste;fâché|Content et heureux veulent dire presque la même chose.",
     "Quel est le pluriel de « un cadeau » ?|Des cadeaux;Des cadeaus;Des cadeau|Les noms en -eau prennent un x au pluriel.",
-    "Quel mot est un nom ?|le traîneau;rapide;chanter|Un nom désigne une chose, un animal ou une personne. On peut mettre « le » devant : le traîneau."
+    "Quel mot est un nom ?|le traîneau;rapide;chanter|Un nom désigne une chose, un animal ou une personne. On peut mettre « le » devant : le traîneau.",
+    "Quel est le pluriel de « un journal » ?|des journaux;des journals;des journaus|Les noms en -al font souvent leur pluriel en -aux : un journal, des journaux.",
   ],
   ma: [
     "Combien de centimètres dans 1 mètre ?|100;10;1 000|1 m = 100 cm.",
@@ -235,7 +245,8 @@ ce1: {
     "Combien font 45 - 10 ?|35;55;44|On enlève une dizaine : 45 - 10 = 35.",
     "Combien font 7 × 2 ?|14;12;16|7 fois 2, c'est 7 + 7 = 14.",
     "Combien font 45 + 20 ?|65;55;75|On ajoute 2 dizaines à 45 : cela fait 65.",
-    "Combien font 6 × 3 ?|18;16;21|6 × 3, c'est 6 + 6 + 6 = 18."
+    "Combien font 6 × 3 ?|18;16;21|6 × 3, c'est 6 + 6 + 6 = 18.",
+    "Combien font 5 × 4 ?|20;9;25|5 × 4, c'est 5 + 5 + 5 + 5 = 20.",
   ],
   monde: [
     "À quel état est l'eau dans un glaçon ?|Solide;Liquide;Gazeux|La glace est de l'eau à l'état solide.",
@@ -248,7 +259,8 @@ ce1: {
     "Sur quel continent est la France ?|L'Europe;L'Afrique;L'Asie|La France est en Europe.",
     "Quelle est la capitale de la France ?|Paris;Lyon;Marseille|Paris est la capitale de la France.",
     "Que montre une carte ?|Un lieu vu d'en haut;Une recette;Une histoire|Une carte représente un lieu vu de dessus.",
-    "Quel mois vient juste après décembre ?|Janvier;Novembre;Février|Après décembre, une nouvelle année commence avec le mois de janvier."
+    "Quel mois vient juste après décembre ?|Janvier;Novembre;Février|Après décembre, une nouvelle année commence avec le mois de janvier.",
+    "Quelle saison vient juste après l'hiver ?|Le printemps;L'été;L'automne|L'ordre des saisons est : hiver, printemps, été, automne.",
   ],
   en: [
     "Comment dit-on « je m'appelle » en anglais ?|My name is;I am six;Thank you|My name is Léa = je m'appelle Léa.",
@@ -279,7 +291,8 @@ ce2: {
     "Quel est le préfixe de « refaire » ?|re-;faire;-re|Re- veut dire « à nouveau ».",
     "Dans un dictionnaire, quel mot vient en premier ?|bateau;bonbon;boule|On compare la 2e lettre : a avant o.",
     "Conjugue « avoir » à l'imparfait avec « nous ».|Nous avions;Nous avons;Nous aurons|À l'imparfait : j'avais, tu avais, il avait, nous avions.",
-    "Dans « Les enfants décorent le sapin », quel est le verbe ?|décorent;enfants;sapin|Le verbe dit ce que font les enfants : ils décorent."
+    "Dans « Les enfants décorent le sapin », quel est le verbe ?|décorent;enfants;sapin|Le verbe dit ce que font les enfants : ils décorent.",
+    "Quel est le féminin de « un roi » ?|une reine;une roie;une princesse|Le féminin de roi est reine : c'est un mot complètement différent.",
   ],
   ma: [
     "Combien de minutes dans 1 heure ?|60;100;30|1 heure = 60 minutes.",
@@ -293,7 +306,8 @@ ce2: {
     "Combien font 6 × 9 ?|54;56;45|6 × 9 = 54. Astuce : 6 × 10 = 60, moins 6, ça fait 54.",
     "Combien font 8 × 5 ?|40;45;35|Dans la table de 5 : 8 × 5 = 40.",
     "Quel est le double de 25 ?|50;45;52|Le double, c'est deux fois le nombre : 25 + 25 = 50.",
-    "Combien font 250 + 150 ?|400;300;350|200 + 100 = 300, et 50 + 50 = 100. En tout : 400."
+    "Combien font 250 + 150 ?|400;300;350|200 + 100 = 300, et 50 + 50 = 100. En tout : 400.",
+    "Combien de minutes y a-t-il dans une heure ?|60;100;30|Une heure, c'est 60 minutes.",
   ],
   monde: [
     "Qu'est-ce qu'un herbivore ?|Un animal qui mange des plantes;Un animal qui mange de la viande;Une plante|Herbivore : qui mange de l'herbe et des plantes.",
@@ -307,6 +321,7 @@ ce2: {
     "Qu'est-ce qu'une frise chronologique ?|Une ligne qui range les événements dans le temps;Une carte;Un dessin d'animal|Elle montre ce qui s'est passé avant et après.",
     "Les dinosaures ont-ils vécu en même temps que les humains ?|Non, bien avant;Oui;Seulement en France|Les dinosaures ont disparu il y a environ 66 millions d'années, bien avant les humains.",
     "Dans quel état est l'eau quand elle gèle ?|Solide;Liquide;Gazeux|La glace, c'est de l'eau à l'état solide. L'eau gèle à 0 °C.",
+    "Que mesure un thermomètre ?|La température;Le poids;La longueur|Le thermomètre indique s'il fait chaud ou froid, en degrés.",
   ],
   en: [
     "Que veut dire « I like pizza » ?|J'aime la pizza;Je mange une pizza;Je n'aime pas la pizza|I like = j'aime.",
@@ -338,7 +353,8 @@ cm1: {
     "Quel est l'infinitif de « nous buvions » ?|boire;buver;bouvoir|Buvions vient du verbe boire.",
     "Accorde : « Les filles sont ……… » (parti)|parties;parti;partis|Avec être, le participe passé s'accorde : féminin pluriel.",
     "Conjugue « finir » au futur avec « tu ».|Tu finiras;Tu finissais;Tu finis|Au futur : je finirai, tu finiras, il finira.",
-    "Quel est le passé composé de « je finis » ?|j'ai fini;je suis fini;j'ai finis|Finir se conjugue avec l'auxiliaire avoir, et son participe passé est « fini »."
+    "Quel est le passé composé de « je finis » ?|j'ai fini;je suis fini;j'ai finis|Finir se conjugue avec l'auxiliaire avoir, et son participe passé est « fini ».",
+    "Dans « Nous avons mangé la galette », à quel temps est le verbe ?|Passé composé;Imparfait;Futur simple|« Avons mangé » : l'auxiliaire avoir au présent suivi du participe passé, c'est le passé composé.",
   ],
   ma: [
     "Combien vaut 1/2 de 30 ?|15;10;60|Prendre la moitié, c'est diviser par 2.",
@@ -352,7 +368,8 @@ cm1: {
     "Combien vaut 1/4 de 20 ?|5;4;10|On partage 20 en 4 parts égales : 20 ÷ 4 = 5.",
     "Combien de millimètres y a-t-il dans 1 centimètre ?|10;100;1 000|1 cm = 10 mm. Regarde ta règle : il y a 10 petits traits entre deux chiffres.",
     "Combien font 0,5 + 0,5 ?|1;0,10;10|Un demi plus un demi, cela fait un entier : 1.",
-    "Combien font 3/4 + 1/4 ?|1;4/8;3/16|3 quarts plus 1 quart, cela fait 4 quarts, donc une unité entière."
+    "Combien font 3/4 + 1/4 ?|1;4/8;3/16|3 quarts plus 1 quart, cela fait 4 quarts, donc une unité entière.",
+    "Combien font 9 × 6 ?|54;56;45|9 × 6 = 54. Astuce : 10 × 6 = 60, moins 6, cela fait 54.",
   ],
   monde: [
     "De quoi sont composés les aliments qui construisent les muscles ?|Des protéines;Des sucres rapides;De l'eau seulement|Viande, poisson, œufs, légumineuses apportent des protéines.",
@@ -376,7 +393,8 @@ cm1: {
     "Qui dirige une commune ?|Le maire;Le président;Le préfet|Le maire est élu par le conseil municipal.",
     "Au Moyen Âge, comment appelle-t-on les paysans qui ne sont pas libres et dépendent d'un seigneur ?|Les serfs;Les chevaliers;Les vassaux|Les serfs sont attachés à la terre du seigneur et ne peuvent pas la quitter.",
     "En quelle année Charlemagne est-il couronné empereur ?|800;1515;1789|Charlemagne est couronné empereur à Rome le jour de Noël de l'an 800.",
-    "Comment s'appelle la famille de rois qui commence avec Hugues Capet en 987 ?|Les Capétiens;Les Mérovingiens;Les Carolingiens|Hugues Capet est élu roi en 987 et donne son nom à la dynastie des Capétiens."
+    "Comment s'appelle la famille de rois qui commence avec Hugues Capet en 987 ?|Les Capétiens;Les Mérovingiens;Les Carolingiens|Hugues Capet est élu roi en 987 et donne son nom à la dynastie des Capétiens.",
+    "Quelle jeune femme a aidé à libérer la ville d'Orléans en 1429 ?|Jeanne d'Arc;Marie-Antoinette;Aliénor d'Aquitaine|Pendant la guerre de Cent Ans, Jeanne d'Arc aide l'armée du roi Charles VII à libérer Orléans, assiégée par les Anglais.",
   ],
   en: [
     "Que veut dire « I can swim » ?|Je sais nager;Je veux nager;Je nage pas|Can = savoir / pouvoir.",
@@ -387,6 +405,7 @@ cm1: {
     "Que veut dire « kitchen » ?|Cuisine;Chambre;Salle de bain|Kitchen = cuisine, bedroom = chambre.",
     "Comment dit-on « mercredi » ?|Wednesday;Thursday;Tuesday|Wednesday = mercredi.",
     "Que veut dire « I don't like carrots » ?|Je n'aime pas les carottes;J'aime les carottes;Je mange des carottes|Don't = ne… pas.",
+    "Comment dit-on « janvier » en anglais ?|January;June;July|En anglais, les mois s'écrivent avec une majuscule : January.",
   ],
 },
 cm2: {
@@ -405,7 +424,8 @@ cm2: {
     "Quel mot est un antonyme de « généreux » ?|avare;gentil;riche|Avare est le contraire de généreux.",
     "Quel est le radical de « chanteur » ?|chant;-eur;chanteu|Chant- se retrouve dans chanter, chanson, chanteur.",
     "Combien de propositions dans « Je mange et je pars » ?|2;1;3|Deux verbes conjugués : deux propositions.",
-    "Quel est le sujet dans « Les rennes tirent le traîneau » ?|Les rennes;tirent;le traîneau|Qui est-ce qui tire le traîneau ? Les rennes : c'est le sujet du verbe."
+    "Quel est le sujet dans « Les rennes tirent le traîneau » ?|Les rennes;tirent;le traîneau|Qui est-ce qui tire le traîneau ? Les rennes : c'est le sujet du verbe.",
+    "Quel est le futur de « nous pouvons » ?|nous pourrons;nous pouvrons;nous pouverons|Au futur, pouvoir change de radical : je pourrai, nous pourrons.",
   ],
   ma: [
     "Combien font 25 % de 80 ?|20;25;40|25 %, c'est un quart : 80 ÷ 4 = 20.",
@@ -419,7 +439,8 @@ cm2: {
     "Combien font 0,5 × 12 ?|6;0,6;60|Multiplier par 0,5, c'est prendre la moitié : 12 ÷ 2 = 6.",
     "Quelle est l'aire d'un rectangle de 4 cm sur 3 cm ?|12 cm²;7 cm²;14 cm²|Aire du rectangle = longueur × largeur = 4 × 3 = 12 cm².",
     "Combien font 10 % de 50 ?|5;10;0,5|10 % d'un nombre, c'est ce nombre divisé par 10 : 50 ÷ 10 = 5.",
-    "Combien font 2,5 × 4 ?|10;8,5;6,5|2,5 × 4, c'est 2 × 4 = 8, plus 0,5 × 4 = 2. En tout : 10."
+    "Combien font 2,5 × 4 ?|10;8,5;6,5|2,5 × 4, c'est 2 × 4 = 8, plus 0,5 × 4 = 2. En tout : 10.",
+    "Combien font 1,5 × 4 ?|6;5,4;4,5|1,5 × 4, c'est 1 × 4 + 0,5 × 4, donc 4 + 2 = 6.",
   ],
   monde: [
     "Quel organe filtre le sang ?|Les reins;Les poumons;L'estomac|Les reins filtrent le sang et fabriquent l'urine.",

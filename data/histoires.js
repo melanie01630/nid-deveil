@@ -286,5 +286,36 @@ window.HISTOIRES = [
     "« Je croyais que cette année, Noël passerait sans s'arrêter chez moi », dit-elle à Malik en lui serrant la main.",
     "Le lendemain matin, un petit renne en laine était de nouveau accroché à sa porte. Et le dimanche suivant, dans tout l'immeuble, on entendit l'accordéon."
   ],
-  q: "Pourquoi Malik a-t-il donné une lampe de poche à Léo ? Et toi, à qui aimerais-tu faire une surprise pendant les fêtes ?" }
+  q: "Pourquoi Malik a-t-il donné une lampe de poche à Léo ? Et toi, à qui aimerais-tu faire une surprise pendant les fêtes ?" },
+  { t: "La fève qui jouait à cache-cache", a: '4-6', e: '👑', m: 3, d: "Rosa et sa mamie préparent une galette des rois, mais au moment de la partager, personne ne trouve la fève.",
+    p: [
+    "Ce matin-là, Rosa met son tablier à fleurs. Aujourd'hui, avec Mamie Lucia, elle fait la galette des rois !",
+    "Rosa mélange la poudre d'amande, le sucre, le beurre et les œufs. Ça colle aux doigts et ça sent bon. Mamie Lucia déroule la pâte toute dorée.",
+    "« Et maintenant, le plus important, dit Mamie. La fève ! » Elle sort une petite fève en forme d'étoile. Rosa la tient dans sa main comme un trésor.",
+    "Le soir, toute la famille est autour de la table. Papa, Maman, le petit Gabriel et même Pistache, le chat, qui fait semblant de dormir sur sa chaise.",
+    "Gabriel se cache sous la table. « Cette part est pour qui ? » demande Mamie. « Pour Papa ! » Et ainsi de suite, jusqu'à la dernière part.",
+    "Tout le monde croque doucement… Crounch, crounch. Papa ne trouve rien. Maman non plus. Gabriel retourne sa part dans tous les sens. Rien ! Rosa regarde même sous son assiette.",
+    "« Elle s'est envolée ? » demande Gabriel. « Peut-être que Pistache l'a mangée ! » dit Papa en riant. Pistache ouvre un œil, l'air vexé.",
+    "Soudain, Rosa met la main dans la poche de son tablier. Quelque chose de petit et de dur… La fève en étoile ! Elle avait oublié de la mettre dans la galette.",
+    "Rosa devient toute rouge. Mais Mamie Lucia éclate de rire. « Alors ce soir, tout le monde est roi et reine ! »",
+    "Rosa découpe des couronnes en papier pour tout le monde. Même Pistache en reçoit une toute petite. Et ce soir-là, il y avait trois reines, deux rois… et un chat très chic."
+  ],
+  q: "Où était cachée la fève ? Et toi, si tu étais roi ou reine pour une journée, que ferais-tu ?" },
+  { t: "Le Nouvel An du matin", a: '6-8', e: '🎆', m: 4, d: "Cette année, Malo a décidé de rester éveillé jusqu'à minuit pour fêter le Nouvel An. Mais le sommeil a d'autres projets.",
+    p: [
+    "Le 31 décembre, Malo se réveilla avec une seule idée en tête : cette année, il verrait minuit. Il avait sept ans et demi, c'était bien assez grand.",
+    "Avec sa grande sœur Aïcha, il prépara un plan sur une feuille. À 20 heures, partie de cartes. À 21 heures, danse dans le salon. À 22 heures, chocolat chaud. À 23 heures, film. Et à minuit… les douze coups, les bisous et les confettis !",
+    "« Tu vas t'endormir avant », dit Aïcha. « Jamais de la vie », répondit Malo en croisant les bras.",
+    "La soirée commença très bien. Malo gagna deux parties de cartes, inventa une danse du pingouin qui fit pleurer de rire Papi Yves, et but son chocolat chaud avec une moustache de mousse.",
+    "Mais pendant le film, le canapé devint de plus en plus doux. Le plaid devint de plus en plus chaud. Les voix des acteurs devinrent de plus en plus lointaines… À 23 heures 12, Malo dormait, la bouche ouverte et une chaussette à moitié enlevée.",
+    "Quand il ouvrit les yeux, le soleil entrait par la fenêtre. Il était dans son lit. C'était le matin. Malo sentit une grosse boule dans sa gorge. Il avait raté minuit. Il avait raté la nouvelle année tout entière !",
+    "Il descendit l'escalier en traînant les pieds. Mais en bas, quelque chose d'étrange l'attendait. Toute la famille était assise autour de la table, en pyjama, avec des chapeaux pointus sur la tête. Au milieu de la table, il y avait une pile de crêpes et un réveil.",
+    "« Te voilà enfin ! dit Maman. On t'attendait pour le Nouvel An du matin. »",
+    "Aïcha tendit à Malo un sac de confettis. Papi Yves regarda le réveil, leva la main et commença : « Dix… neuf… huit… » Tout le monde compta en chœur. « … trois… deux… un… BONNE ANNÉE ! »",
+    "Les confettis volèrent jusque dans le sirop d'érable. Malo riait si fort qu'il en oublia sa boule dans la gorge.",
+    "« Mais ce n'est pas le vrai minuit », dit-il quand même, en mâchant sa crêpe.",
+    "« Tu sais, répondit Papi Yves, la nouvelle année ne dure pas une seconde. Elle dure trois cent soixante-cinq jours. On a tout le temps de la fêter. »",
+    "Malo réfléchit. Puis il prit un crayon et écrivit en haut d'une nouvelle feuille : « Plan pour l'année prochaine : faire une sieste l'après-midi du 31. »"
+  ],
+  q: "Pourquoi la famille a-t-elle organisé un Nouvel An le matin ? Et toi, comment aimerais-tu fêter la nouvelle année ?" }
 ];

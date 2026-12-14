@@ -16,7 +16,8 @@ Object.assign(window.CULTURE, {
     "En quelle année les femmes françaises ont-elles voté pour la première fois ?|1945;1918;1968|Le droit de vote leur a été accordé en 1944.",
     "Qu'appelait-on la « guerre froide » ?|L'opposition entre les États-Unis et l'URSS;Une guerre en Arctique;La guerre de Cent Ans|De 1947 à 1991 environ.",
     "Quel pharaon est célèbre pour son tombeau découvert presque intact en 1922 ?|Toutânkhamon;Ramsès II;Khéops|Découvert par Howard Carter.",
-    "En quelle année les frères Wright ont-ils réussi le premier vol en avion motorisé ?|1903;1869;1927|Le 17 décembre 1903, leur avion a volé 12 secondes aux États-Unis."
+    "En quelle année les frères Wright ont-ils réussi le premier vol en avion motorisé ?|1903;1869;1927|Le 17 décembre 1903, leur avion a volé 12 secondes aux États-Unis.",
+    "En quelle année l'Empire romain d'Occident a-t-il disparu ?|476;1453;800|En 476, le dernier empereur d'Occident est déposé. Cette date marque souvent le début du Moyen Âge.",
   ],
   perso: [
     "Qui a proposé la théorie de l'évolution par la sélection naturelle ?|Charles Darwin;Gregor Mendel;Louis Pasteur|« L'Origine des espèces » paraît en 1859.",
@@ -45,6 +46,7 @@ Object.assign(window.CULTURE, {
     "Dans quel pays se trouve le Machu Picchu ?|Le Pérou;Le Mexique;La Bolivie|Une cité inca dans les Andes.",
     "Quelle est la capitale du Sénégal ?|Dakar;Abidjan;Bamako|Abidjan est en Côte d'Ivoire, Bamako au Mali.",
     "Combien de pays composent l'Union européenne en 2026 ?|27;28;30|Depuis le départ du Royaume-Uni en 2020.",
+    "Quel est le plus haut sommet d'Afrique ?|Le Kilimandjaro;Le mont Kenya;Le mont Toubkal|Ce volcan de Tanzanie culmine à environ 5 895 mètres.",
   ],
   sci: [
     "Quelle particule porte une charge négative ?|L'électron;Le proton;Le neutron|Le proton est positif, le neutron neutre.",
@@ -57,6 +59,8 @@ Object.assign(window.CULTURE, {
     "Quelle est la vitesse de la lumière dans le vide, environ ?|300 000 km/s;340 m/s;30 km/h|Rien ne va plus vite.",
     "Que mesure l'échelle de Richter ?|La magnitude des séismes;La vitesse du vent;La température|On utilise aujourd'hui surtout la magnitude de moment.",
     "Quelle molécule porte l'information génétique ?|L'ADN;Le glucose;L'hémoglobine|L'ADN a une structure en double hélice.",
+    "Quelle partie de l'œil donne sa couleur aux yeux ?|L'iris;La pupille;La rétine|La pupille est le petit rond noir au centre de l'iris, la rétine est au fond de l'œil.",
+    "Quelle est l'unité de la puissance électrique ?|Le watt;Le volt;L'ampère|Elle porte le nom de James Watt. Le volt mesure la tension, l'ampère l'intensité.",
   ],
   cine: [
     "Quel réalisateur a signé « Titanic » et « Avatar » ?|James Cameron;Steven Spielberg;Christopher Nolan|« Avatar » est longtemps resté le plus gros succès au box-office.",
@@ -68,7 +72,8 @@ Object.assign(window.CULTURE, {
     "Quel film français de 2011 raconte l'amitié entre un aristocrate tétraplégique et son aide à domicile ?|Intouchables;Bienvenue chez les Ch'tis;Le Fabuleux Destin d'Amélie Poulain|Avec Omar Sy et François Cluzet.",
     "Quelle saga met en scène Katniss Everdeen ?|Hunger Games;Divergente;Twilight|D'après les romans de Suzanne Collins.",
     "Quel réalisateur a créé la saga « Star Wars » ?|George Lucas;Steven Spielberg;James Cameron|Le premier film, « La Guerre des étoiles », est sorti en 1977.",
-    "Dans quelle ville se déroule chaque année en mai le plus célèbre festival de cinéma de France ?|Cannes;Deauville;Lyon|Le Festival de Cannes existe depuis 1946. Le meilleur film reçoit la Palme d'or."
+    "Dans quelle ville se déroule chaque année en mai le plus célèbre festival de cinéma de France ?|Cannes;Deauville;Lyon|Le Festival de Cannes existe depuis 1946. Le meilleur film reçoit la Palme d'or.",
+    "Qui a réalisé la trilogie « Le Seigneur des anneaux » ?|Peter Jackson;Steven Spielberg;Christopher Nolan|Ce réalisateur néo-zélandais a tourné les trois films dans son pays, au début des années 2000.",
   ],
   mus: [
     "Quel chanteur belge a chanté « Alors on danse » ?|Stromae;Angèle;Jacques Brel|Le titre est sorti en 2009.",
@@ -106,7 +111,8 @@ Object.assign(window.CULTURE, {
     "Qui a écrit « Les Hauts de Hurlevent » ?|Emily Brontë;Jane Austen;Charlotte Brontë|Emily Brontë a publié ce roman en 1847. Charlotte, sa sœur, a écrit « Jane Eyre ».",
     "Qui a écrit la pièce « Cyrano de Bergerac » ?|Edmond Rostand;Molière;Victor Hugo|Edmond Rostand a écrit Cyrano de Bergerac en 1897.",
     "Quel écrivain russe a écrit « Guerre et Paix » ?|Léon Tolstoï;Fiodor Dostoïevski;Alexandre Pouchkine|Ce très long roman raconte la Russie au temps des guerres contre Napoléon.",
-    "Quelle romancière anglaise a écrit « Orgueil et Préjugés », publié en 1813 ?|Jane Austen;Emily Brontë;Agatha Christie|Le roman raconte l'histoire d'Elizabeth Bennet et de M. Darcy. Il est souvent adapté au cinéma et en série."
+    "Quelle romancière anglaise a écrit « Orgueil et Préjugés », publié en 1813 ?|Jane Austen;Emily Brontë;Agatha Christie|Le roman raconte l'histoire d'Elizabeth Bennet et de M. Darcy. Il est souvent adapté au cinéma et en série.",
+    "Quel poète a écrit « Le Dormeur du val » ?|Arthur Rimbaud;Paul Verlaine;Charles Baudelaire|Rimbaud a écrit ce sonnet en 1870, à seulement 16 ans.",
   ],
   nat: [
     "Quel est le mammifère marin le plus intelligent selon de nombreux chercheurs ?|Le dauphin;Le phoque;Le lamantin|Il utilise même des outils.",
@@ -118,7 +124,8 @@ Object.assign(window.CULTURE, {
     "Quel conifère perd ses aiguilles en automne, contrairement au sapin ?|Le mélèze;L'épicéa;Le pin|Le mélèze devient jaune doré en automne avant de perdre ses aiguilles.",
     "Parmi ces animaux marins, lequel est un mammifère ?|Le dauphin;Le requin;Le thon|Le dauphin respire de l'air et allaite ses petits.",
     "Quel animal des montagnes change de pelage et devient blanc en hiver ?|L'hermine;Le blaireau;Le sanglier|En hiver, le pelage de l'hermine devient blanc, sauf le bout de la queue qui reste noir.",
-    "Combien d'années un arbre peut-il mettre pour devenir un sapin de Noël de 2 mètres ?|Environ 7 à 10 ans;Environ 1 an;Environ 50 ans|Un sapin de Noël met environ 7 à 10 ans à pousser avant d'être coupé."
+    "Combien d'années un arbre peut-il mettre pour devenir un sapin de Noël de 2 mètres ?|Environ 7 à 10 ans;Environ 1 an;Environ 50 ans|Un sapin de Noël met environ 7 à 10 ans à pousser avant d'être coupé.",
+    "Quel petit amphibien du Mexique peut faire repousser une patte perdue ?|L'axolotl;La grenouille verte;Le crapaud|L'axolotl peut régénérer ses membres et même une partie de certains organes : les scientifiques l'étudient beaucoup.",
   ],
   lang: [
     "Que signifie l'expression « avoir le compas dans l'œil » ?|Évaluer précisément à vue d'œil;Avoir mal aux yeux;Être distrait|Elle vient des métiers manuels.",
@@ -130,7 +137,8 @@ Object.assign(window.CULTURE, {
     "Que signifie « être aux anges » ?|Être très heureux;Être très fatigué;Être en retard|Être aux anges, c'est être ravi, comme au paradis.",
     "Que veut dire l'adjectif « ubuesque » ?|Absurde et grotesque;Très riche;Très ancien|Le mot vient de la pièce « Ubu roi » d'Alfred Jarry.",
     "Que veut dire « mettre la main à la pâte » ?|Participer au travail;Faire un gâteau;Se salir les mains|L'expression veut dire aider, participer soi-même à une tâche.",
-    "Que veut dire « avoir le cœur sur la main » ?|Être très généreux;Être amoureux;Avoir mal au cœur|On le dit de quelqu'un qui donne et aide facilement les autres."
+    "Que veut dire « avoir le cœur sur la main » ?|Être très généreux;Être amoureux;Avoir mal au cœur|On le dit de quelqu'un qui donne et aide facilement les autres.",
+    "D'où vient le nom du mois de « janvier » ?|Du dieu romain Janus;Du mot latin pour la neige;D'un empereur romain|Janus, dieu des portes et des passages, avait deux visages : l'un tourné vers le passé, l'autre vers l'avenir.",
   ],
   cuis: [
     "De quel pays vient le guacamole ?|Le Mexique;L'Inde;La Grèce|C'est une purée d'avocat avec du citron vert, de l'oignon et de la coriandre.",
@@ -142,7 +150,8 @@ Object.assign(window.CULTURE, {
     "Quel est l'ingrédient principal du guacamole ?|L'avocat;La tomate;Le concombre|On écrase l'avocat avec du citron vert, de l'oignon et de la coriandre.",
     "De quel pays vient le panettone, la brioche de Noël aux fruits confits ?|L'Italie;L'Allemagne;L'Espagne|Le panettone est une spécialité de Milan.",
     "Quelle céréale utilise-t-on pour faire un risotto ?|Le riz;Le blé;L'orge|Le risotto est un plat italien de riz cuit lentement dans du bouillon.",
-    "Quel fromage italien utilise-t-on dans le tiramisu ?|Le mascarpone;La mozzarella;Le parmesan|Le mascarpone est un fromage très crémeux qu'on mélange avec des œufs et du sucre."
+    "Quel fromage italien utilise-t-on dans le tiramisu ?|Le mascarpone;La mozzarella;Le parmesan|Le mascarpone est un fromage très crémeux qu'on mélange avec des œufs et du sucre.",
+    "Quel fruit est l'ingrédient principal de la tarte Tatin ?|La pomme;La poire;La prune|C'est une tarte renversée : les pommes caramélisées cuisent sous la pâte, puis on retourne la tarte.",
   ],
   star: [
     "Quel acteur joue Paul Atréides dans les films « Dune » ?|Timothée Chalamet;Tom Holland;Robert Pattinson|Timothée Chalamet joue Paul Atréides depuis le premier film, sorti en 2021.",
@@ -150,7 +159,10 @@ Object.assign(window.CULTURE, {
     "Quel humoriste et acteur a réalisé le film « Un p'tit truc en plus », plus gros succès du cinéma français en 2024 ?|Artus;Kev Adams;Dany Boon|Le film a attiré plus de 10 millions de spectateurs en France.",
     "Quel acteur joue Spider-Man dans les films Marvel depuis 2016 ?|Tom Holland;Andrew Garfield;Tobey Maguire|Tom Holland apparaît pour la première fois en Spider-Man dans « Captain America : Civil War ».",
     "Quel rappeur français a sorti l'album « Civilisation » en 2021 ?|Orelsan;Nekfeu;Booba|Orelsan, originaire de Caen, a sorti cet album en novembre 2021.",
-    "Quelle chanteuse belge a eu un grand succès avec « Balance ton quoi » ?|Angèle;Aya Nakamura;Clara Luciani|Angèle, née à Bruxelles, s'est fait connaître avec son premier album « Brol »."
+    "Quelle chanteuse belge a eu un grand succès avec « Balance ton quoi » ?|Angèle;Aya Nakamura;Clara Luciani|Angèle, née à Bruxelles, s'est fait connaître avec son premier album « Brol ».",
+    "Quelle chanteuse a sorti l'album « The Life of a Showgirl » en octobre 2025 ?|Taylor Swift;Beyoncé;Adele|C'est son douzième album studio, sorti après sa tournée record « The Eras Tour ».",
+    "Quel club Kylian Mbappé a-t-il rejoint à l'été 2024, après le PSG ?|Le Real Madrid;Le FC Barcelone;Manchester City|Il a signé au Real Madrid, le club dont il rêvait depuis l'enfance.",
+    "Quelle actrice a joué Hermione Granger dans les huit films Harry Potter ?|Emma Watson;Emma Stone;Keira Knightley|Elle a joué ce rôle de 2001 à 2011, avec Daniel Radcliffe et Rupert Grint.",
   ]
 },
 adultes: {
@@ -172,7 +184,9 @@ adultes: {
     "En quelle année les femmes ont-elles voté pour la première fois en France ?|1945;1918;1968|Le droit de vote leur est accordé en 1944, et elles votent pour la première fois au printemps 1945.",
     "Quel roi de France était surnommé le « Roi-Soleil » ?|Louis XIV;Louis XVI;François Ier|Il a régné 72 ans et fait construire le château de Versailles.",
     "En quelle année la Ve République a-t-elle été fondée ?|1958;1946;1968|La Constitution de la Ve République est adoptée en 1958, à l'initiative du général de Gaulle.",
-    "Quel traité, signé en 1992, a créé l'Union européenne ?|Le traité de Maastricht;Le traité de Rome;Le traité de Lisbonne|Signé le 7 février 1992 aux Pays-Bas, il a aussi préparé la monnaie unique."
+    "Quel traité, signé en 1992, a créé l'Union européenne ?|Le traité de Maastricht;Le traité de Rome;Le traité de Lisbonne|Signé le 7 février 1992 aux Pays-Bas, il a aussi préparé la monnaie unique.",
+    "En quelle année la Sécurité sociale a-t-elle été créée en France ?|1945;1936;1968|Elle est créée par les ordonnances d'octobre 1945, après la Libération.",
+    "Quelle ville a accueilli les premiers Jeux olympiques modernes, en 1896 ?|Athènes;Paris;Londres|Ils ont été relancés à l'initiative de Pierre de Coubertin. Paris a accueilli les suivants, en 1900.",
   ],
   perso: [
     "Qui a découvert la pénicilline en 1928 ?|Alexander Fleming;Louis Pasteur;Robert Koch|Le premier antibiotique.",
@@ -192,7 +206,9 @@ adultes: {
     "Quel abbé a fondé le mouvement Emmaüs en 1949 ?|L'abbé Pierre;L'abbé Grégoire;Saint Vincent de Paul|Célèbre pour son appel de l'hiver 1954.",
     "Quel humoriste français a fondé les Restos du Cœur en 1985 ?|Coluche;Pierre Desproges;Jamel Debbouze|Ils servent des millions de repas chaque année.",
     "Qui a été la première présidente du Parlement européen élu au suffrage universel, en 1979 ?|Simone Veil;Christine Lagarde;Édith Cresson|Simone Veil a présidé le Parlement européen de 1979 à 1982.",
-    "Quel naturaliste britannique a publié « L'Origine des espèces » en 1859 ?|Charles Darwin;Gregor Mendel;Jean-Baptiste Lamarck|Darwin y explique l'évolution des espèces par la sélection naturelle."
+    "Quel naturaliste britannique a publié « L'Origine des espèces » en 1859 ?|Charles Darwin;Gregor Mendel;Jean-Baptiste Lamarck|Darwin y explique l'évolution des espèces par la sélection naturelle.",
+    "Quelle femme est la première à être entrée au Panthéon pour ses propres mérites, en 1995 ?|Marie Curie;Simone Veil;Joséphine Baker|Elle y a été transférée avec son mari Pierre en 1995. Simone Veil y est entrée en 2018, Joséphine Baker en 2021.",
+    "Quel inventeur français a réalisé l'une des plus anciennes photographies connues, vers 1827 ?|Nicéphore Niépce;Louis Daguerre;Louis Lumière|Sa vue depuis une fenêtre de sa maison de Saint-Loup-de-Varennes a demandé des heures de pose.",
   ],
   geo: [
     "Quelle est la capitale de la Nouvelle-Zélande ?|Wellington;Auckland;Christchurch|Auckland est la plus grande ville.",
@@ -210,7 +226,9 @@ adultes: {
     "Quelle est la capitale de la Suisse (ville fédérale) ?|Berne;Genève;Zurich|La Suisse n'a pas officiellement de capitale, Berne est la ville fédérale.",
     "Quel pays a pour capitale Addis-Abeba ?|L'Éthiopie;Le Kenya;La Somalie|Le siège de l'Union africaine s'y trouve.",
     "Quel est le plus long fleuve d'Europe ?|La Volga;Le Danube;Le Rhin|La Volga traverse la Russie sur environ 3 500 km.",
-    "De quel pays Nairobi est-elle la capitale ?|Le Kenya;La Tanzanie;L'Ouganda|Nairobi est l'une des plus grandes villes d'Afrique de l'Est."
+    "De quel pays Nairobi est-elle la capitale ?|Le Kenya;La Tanzanie;L'Ouganda|Nairobi est l'une des plus grandes villes d'Afrique de l'Est.",
+    "Quelle est la capitale de la Norvège ?|Oslo;Bergen;Stockholm|Stockholm est la capitale de la Suède. Bergen est la deuxième ville de Norvège.",
+    "Quelle rivière se jette dans le Rhône à Lyon ?|La Saône;La Loire;L'Isère|Le Rhône et la Saône se rejoignent au sud de Lyon, au quartier du Confluent.",
   ],
   sci: [
     "Quel est l'élément chimique le plus abondant dans l'univers ?|L'hydrogène;L'oxygène;Le carbone|Les étoiles sont surtout faites d'hydrogène.",
@@ -228,7 +246,9 @@ adultes: {
     "Combien de litres de sang le corps d'un adulte contient-il environ ?|Environ 5 litres;Environ 1 litre;Environ 15 litres|Le cœur fait circuler tout ce sang dans le corps en environ une minute.",
     "Combien de chromosomes contient une cellule humaine habituelle ?|46;23;64|Ils vont par paires : 23 paires de chromosomes.",
     "Quelle est la planète la plus chaude du système solaire ?|Vénus;Mercure;Mars|Son épaisse atmosphère retient la chaleur : plus de 450 °C, plus que Mercure.",
-    "Quel est le symbole chimique du fer ?|Fe;Fr;F|Fe vient du latin ferrum. F est le symbole du fluor."
+    "Quel est le symbole chimique du fer ?|Fe;Fr;F|Fe vient du latin ferrum. F est le symbole du fluor.",
+    "Quel est l'os le plus long du corps humain ?|Le fémur;Le tibia;L'humérus|Le fémur, l'os de la cuisse, mesure environ un quart de la taille d'une personne.",
+    "Quel métal est liquide à température ambiante ?|Le mercure;Le plomb;L'étain|On l'utilisait autrefois dans les thermomètres, aujourd'hui interdits car il est toxique.",
   ],
   cine: [
     "Quel film a remporté 11 Oscars, comme « Titanic » et « Ben-Hur » ?|Le Seigneur des anneaux : Le Retour du roi;Avatar;Forrest Gump|Trois films détiennent ce record.",
@@ -249,7 +269,8 @@ adultes: {
     "Dans quel film le petit Kevin se retrouve-t-il seul chez lui pendant les vacances de Noël ?|Maman, j'ai raté l'avion;Elfe;Le Grinch|Le film est sorti en 1990, avec Macaulay Culkin.",
     "Quel réalisateur français a tourné « Le Grand Bleu » et « Le Cinquième Élément » ?|Luc Besson;Jean-Pierre Jeunet;Jacques Audiard|« Le Grand Bleu » est sorti en 1988 et « Le Cinquième Élément » en 1997.",
     "Quel film de Jacques Audiard a reçu le Prix du jury au Festival de Cannes en 2024 ?|Emilia Pérez;Un prophète;De rouille et d'os|Ses quatre actrices ont aussi reçu ensemble le prix d'interprétation féminine.",
-    "Quel réalisateur a tourné « Les Parapluies de Cherbourg » ?|Jacques Demy;François Truffaut;Claude Lelouch|Ce film entièrement chanté, avec Catherine Deneuve, a reçu la Palme d'or en 1964."
+    "Quel réalisateur a tourné « Les Parapluies de Cherbourg » ?|Jacques Demy;François Truffaut;Claude Lelouch|Ce film entièrement chanté, avec Catherine Deneuve, a reçu la Palme d'or en 1964.",
+    "Quel cinéaste a créé le personnage de monsieur Hulot ?|Jacques Tati;Louis de Funès;Pierre Étaix|On le découvre dans « Les Vacances de monsieur Hulot », sorti en 1953.",
   ],
   mus: [
     "Quelle chanteuse québécoise a chanté « My Heart Will Go On » ?|Céline Dion;Lara Fabian;Mylène Farmer|La chanson du film « Titanic ».",
@@ -268,7 +289,8 @@ adultes: {
     "Quel chanteur a interprété « Les Lacs du Connemara » ?|Michel Sardou;Johnny Hallyday;Julien Clerc|La chanson est sortie en 1981.",
     "Qui chante le tube de Noël « All I Want for Christmas Is You » ?|Mariah Carey;Céline Dion;Whitney Houston|La chanson est sortie en 1994 et revient en tête des classements presque chaque mois de décembre.",
     "Quel compositeur français a écrit les « Gymnopédies » ?|Erik Satie;Claude Debussy;Maurice Ravel|Ces trois pièces pour piano datent de 1888.",
-    "Quelle chanteuse a rendu célèbre « Non, je ne regrette rien » en 1960 ?|Édith Piaf;Barbara;Dalida|La chanson a été écrite par Michel Vaucaire et composée par Charles Dumont."
+    "Quelle chanteuse a rendu célèbre « Non, je ne regrette rien » en 1960 ?|Édith Piaf;Barbara;Dalida|La chanson a été écrite par Michel Vaucaire et composée par Charles Dumont.",
+    "De quel instrument jouait le musicien de jazz manouche Django Reinhardt ?|La guitare;Le violon;Le piano|Il jouait de façon virtuose alors que deux doigts de sa main gauche avaient été abîmés dans un incendie.",
   ],
   star: [
     "Quel footballeur argentin a remporté la Coupe du monde 2022 en tant que capitaine ?|Lionel Messi;Diego Maradona;Ángel Di María|L'Argentine a battu la France en finale aux tirs au but.",
@@ -287,7 +309,8 @@ adultes: {
     "Quel chanteur a représenté la France à l'Eurovision 2024 avec la chanson « Mon amour » ?|Slimane;Amir;Vianney|Slimane a terminé 4e du concours à Malmö.",
     "Quelle actrice joue Mercredi Addams dans la série « Mercredi » ?|Jenna Ortega;Zendaya;Millie Bobby Brown|La série est diffusée sur Netflix depuis 2022.",
     "Quel humoriste et réalisateur a créé la série « Kaamelott » ?|Alexandre Astier;Kad Merad;Jamel Debbouze|Il en est aussi l'acteur principal, dans le rôle du roi Arthur.",
-    "Quel acteur joue Assane Diop dans la série « Lupin » sur Netflix ?|Omar Sy;Vincent Cassel;Jean Dujardin|Son personnage s'inspire du gentleman cambrioleur imaginé par Maurice Leblanc."
+    "Quel acteur joue Assane Diop dans la série « Lupin » sur Netflix ?|Omar Sy;Vincent Cassel;Jean Dujardin|Son personnage s'inspire du gentleman cambrioleur imaginé par Maurice Leblanc.",
+    "Quelle chanteuse a interprété « L'Hymne à l'amour » sur la tour Eiffel à la fin de la cérémonie d'ouverture des JO de Paris 2024 ?|Céline Dion;Lady Gaga;Aya Nakamura|C'était l'un de ses grands retours sur scène, chanté en hommage à Édith Piaf.",
   ],
   sport: [
     "Quel pays a remporté le plus de Coupes du monde de football masculine ?|Le Brésil;L'Allemagne;L'Italie|Cinq titres.",
@@ -306,7 +329,8 @@ adultes: {
     "Quel footballeur a reçu le Ballon d'or en 2025 ?|Ousmane Dembélé;Kylian Mbappé;Lamine Yamal|Le joueur français du PSG l'a reçu le 22 septembre 2025, à Paris.",
     "Dans quelle ville française se sont déroulés les Jeux olympiques d'hiver de 1992 ?|Albertville;Grenoble;Chamonix|Grenoble avait accueilli ceux de 1968, et Chamonix les tout premiers, en 1924.",
     "Combien de fois Paris a-t-elle accueilli les Jeux olympiques d'été, en comptant ceux de 2024 ?|3;2;4|Paris a accueilli les Jeux en 1900, en 1924 et en 2024.",
-    "Quel biathlète français a remporté sept fois de suite le classement général de la Coupe du monde ?|Martin Fourcade;Quentin Fillon Maillet;Simon Fourcade|Il a gagné le gros globe de cristal chaque hiver de 2012 à 2018."
+    "Quel biathlète français a remporté sept fois de suite le classement général de la Coupe du monde ?|Martin Fourcade;Quentin Fillon Maillet;Simon Fourcade|Il a gagné le gros globe de cristal chaque hiver de 2012 à 2018.",
+    "Dans quelle ville se court la célèbre course automobile des 24 Heures ?|Le Mans;Monaco;Magny-Cours|Elle a lieu chaque année depuis 1923 sur le circuit de la Sarthe.",
   ],
   art: [
     "Qui a écrit « À la recherche du temps perdu » ?|Marcel Proust;Gustave Flaubert;Émile Zola|La célèbre madeleine se trouve dans le premier tome.",
@@ -325,7 +349,8 @@ adultes: {
     "Qui a peint « La Liberté guidant le peuple » ?|Eugène Delacroix;Jacques-Louis David;Gustave Courbet|Ce tableau de 1830 est exposé au musée du Louvre.",
     "Quelle romancière a écrit « Changer l'eau des fleurs » ?|Valérie Perrin;Guillaume Musso;Joël Dicker|Le roman est sorti en 2018. Jean-Pierre Jeunet l'a adapté au cinéma en 2026.",
     "Quel architecte a conçu la pyramide de verre du Louvre ?|Ieoh Ming Pei;Jean Nouvel;Le Corbusier|L'architecte sino-américain l'a imaginée pour la nouvelle entrée du musée, inaugurée en 1989.",
-    "Quel écrivain a créé le gentleman cambrioleur Arsène Lupin ?|Maurice Leblanc;Gaston Leroux;Georges Simenon|Le personnage apparaît pour la première fois en 1905."
+    "Quel écrivain a créé le gentleman cambrioleur Arsène Lupin ?|Maurice Leblanc;Gaston Leroux;Georges Simenon|Le personnage apparaît pour la première fois en 1905.",
+    "Quel musée parisien est installé dans une ancienne gare ?|Le musée d'Orsay;Le musée du Louvre;Le Centre Pompidou|La gare d'Orsay a été construite pour l'Exposition universelle de 1900. Le musée a ouvert en 1986.",
   ],
   nat: [
     "Quel est l'oiseau le plus rapide en piqué ?|Le faucon pèlerin;L'aigle royal;Le martinet|Il peut dépasser 300 km/h.",
@@ -341,7 +366,10 @@ adultes: {
     "Quel oiseau marin au bec coloré niche sur l'archipel des Sept-Îles, en Bretagne ?|Le macareux moine;Le goéland argenté;Le grand cormoran|Les Sept-Îles abritent la principale colonie de macareux de France.",
     "Quel arbre figure sur le drapeau du Liban ?|Le cèdre;L'olivier;Le palmier|Le cèdre du Liban est le symbole du pays.",
     "Combien de temps une tortue géante des Galápagos peut-elle vivre ?|Plus de 100 ans;Environ 20 ans;Environ 50 ans|Ces tortues font partie des animaux qui vivent le plus longtemps sur Terre.",
-    "Comment distinguer un sapin d'un pin ?|Le sapin a des aiguilles une par une, le pin les a en petits groupes;Le sapin n'a pas d'aiguilles;Le pin perd toutes ses aiguilles en hiver|Les aiguilles du pin poussent par groupes de deux, trois ou cinq."
+    "Comment distinguer un sapin d'un pin ?|Le sapin a des aiguilles une par une, le pin les a en petits groupes;Le sapin n'a pas d'aiguilles;Le pin perd toutes ses aiguilles en hiver|Les aiguilles du pin poussent par groupes de deux, trois ou cinq.",
+    "Chez quelle espèce de cervidé les femelles portent-elles aussi des bois ?|Le renne;Le cerf élaphe;Le chevreuil|Chez le renne, appelé caribou au Canada, mâles et femelles ont des bois.",
+    "Quel oiseau fait la plus longue migration du monde, d'un pôle à l'autre ?|La sterne arctique;La cigogne blanche;L'hirondelle rustique|Elle part de l'Arctique pour passer l'été austral en Antarctique, et parcourt des dizaines de milliers de kilomètres par an.",
+    "Combien d'yeux possède une abeille ?|5;2;8|Deux grands yeux composés sur les côtés et trois petits yeux simples, les ocelles, sur le dessus de la tête.",
   ],
   cuis: [
     "De quelle ville vient la bouillabaisse ?|Marseille;Nice;Bordeaux|Une soupe de poissons de roche.",
@@ -359,7 +387,9 @@ adultes: {
     "Quels ingrédients sont à la base de la sauce béchamel ?|Beurre, farine et lait;Œufs et huile;Tomates et oignons|On fait d'abord un roux avec le beurre et la farine, puis on ajoute le lait.",
     "De quel pays vient le stollen, gâteau de Noël aux fruits secs ?|L'Allemagne;La Suède;La Belgique|Le stollen le plus célèbre est celui de Dresde.",
     "Quelle viande est traditionnellement utilisée dans le bœuf bourguignon ?|Le bœuf;Le porc;L'agneau|Le bœuf mijote longuement dans du vin rouge de Bourgogne.",
-    "De quelle région vient le kouign-amann ?|La Bretagne;L'Alsace;La Provence|Ce gâteau très beurré vient de Douarnenez, dans le Finistère."
+    "De quelle région vient le kouign-amann ?|La Bretagne;L'Alsace;La Provence|Ce gâteau très beurré vient de Douarnenez, dans le Finistère.",
+    "Quel est l'ingrédient principal de la tapenade ?|Les olives;Les tomates séchées;Les poivrons|Cette pâte provençale mélange olives, câpres, anchois et huile d'olive. Son nom vient de « tapena », la câpre en provençal.",
+    "Quelle volaille de l'Ain a une appellation d'origine, avec des pattes bleues, des plumes blanches et une crête rouge ?|La volaille de Bresse;Le poulet de Loué;La poularde du Mans|Ses couleurs rappellent le drapeau français. Elle est élevée en plein air dans la Bresse.",
   ],
   lang: [
     "Que signifie « tirer les marrons du feu » ?|Profiter du travail d'un autre (ou prendre des risques pour un autre);Faire griller des châtaignes;Éteindre un incendie|L'expression vient d'une fable de La Fontaine.",
@@ -377,7 +407,9 @@ adultes: {
     "Combien de voyelles compte l'alphabet français ?|6;5;7|A, E, I, O, U et Y.",
     "Que signifie l'expression « avoir du pain sur la planche » ?|Avoir beaucoup de travail;Être très riche;Préparer le repas|L'expression veut dire avoir beaucoup de choses à faire.",
     "Que veut dire « mettre les pieds dans le plat » ?|Aborder maladroitement un sujet gênant;Renverser son assiette;Cuisiner sans recette|On le dit quand quelqu'un parle sans tact d'un sujet que tout le monde évitait.",
-    "Que veut dire « avoir du pain sur la planche » ?|Avoir beaucoup de travail;Être boulanger;Avoir très faim|On le dit quand une longue liste de choses à faire nous attend."
+    "Que veut dire « avoir du pain sur la planche » ?|Avoir beaucoup de travail;Être boulanger;Avoir très faim|On le dit quand une longue liste de choses à faire nous attend.",
+    "D'où vient le mot « réveillon » ?|Du verbe réveiller : on reste éveillé tard pour ce repas;Du nom d'un saint;Du mot rêve|Le réveillon est un repas pris tard dans la nuit, le 24 ou le 31 décembre.",
+    "Que signifie « prendre ses cliques et ses claques » ?|Partir en emportant toutes ses affaires;Se mettre en colère;Applaudir très fort|On s'en va rapidement, avec tout ce qu'on possède.",
   ],
 },
 });
