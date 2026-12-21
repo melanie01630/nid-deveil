@@ -1,10 +1,10 @@
 /* Films & séries - catalogue France
-   Les titres ci-dessous ont été relevés dans les calendriers de novembre et décembre 2026 (Netflix, Disney+, Prime Video) et la presse spécialisée.
+   Les titres ci-dessous ont été relevés dans les calendriers de décembre 2026 et janvier 2027 (Netflix, Disney+, Prime Video) et la presse spécialisée.
    Les catalogues changent chaque mois : vérifie toujours sur ta plateforme.
    Pour mettre à jour : modifie cette liste, puis la date VERIFIE_LE.
    plateformes (on) : netflix, disney, prime, canal, apple, max, francetv, paramount
    age : âge minimum conseillé (indicatif). L'âge officiel reste celui indiqué par la plateforme. */
-window.VERIFIE_LE = '14/12/2026';
+window.VERIFIE_LE = '21/12/2026';
 
 window.PLATEFORMES = [
   { id: 'netflix',  nom: 'Netflix',     couleur: '#E50914' },
@@ -40,6 +40,10 @@ window.FILMS = [
   { titre: "Marcel et Monsieur Pagnol", an: '2025', type: 'film', age: 8, on: ['netflix'], genre: "Animation, biographie", note: "La vie de l'écrivain Marcel Pagnol en dessin animé, par Sylvain Chomet. Tendre et poétique. Au catalogue dès le 15 janvier 2027." },
   { titre: "L'Arctique", an: '2027', type: 'serie', age: 6, on: ['netflix'], genre: "Documentaire, animaux", note: "Ours polaires, baleines et renards des neiges dans une série nature de l'équipe de Notre planète. Dès le 20 janvier 2027." },
   { titre: "Arco", an: '2025', type: 'film', age: 8, on: ['netflix'], genre: "Animation, science-fiction", note: "Un garçon venu du futur atterrit à notre époque et se lie d'amitié avec une petite fille. Un très beau film français. Au catalogue dès le 22 janvier 2027." },
+  { titre: "Soul", an: '2020', type: 'film', age: 8, on: ['netflix'], genre: "Animation Pixar", note: "Un professeur de musique se retrouve dans le monde des âmes avec une petite âme qui n'a pas envie de vivre sur Terre. Drôle et profond. Dès le 1er janvier 2027." },
+  { titre: "Sauvez Willy", an: '1993', type: 'film', age: 7, on: ['netflix'], genre: "Famille, aventure", note: "Un garçon se lie d'amitié avec une orque prisonnière d'un parc et veut la rendre à l'océan. Dès le 5 janvier 2027." },
+  { titre: "Yogi l'ours", an: '2010', type: 'film', age: 5, on: ['netflix'], genre: "Comédie familiale", note: "L'ours gourmand et son ami Booboo doivent sauver leur parc. Dès le 7 janvier 2027." },
+  { titre: "Capitaine Superslip", an: '2017', type: 'film', age: 6, on: ['netflix'], genre: "Animation, humour", note: "Deux copains farceurs hypnotisent leur directeur, qui se croit super-héros. Humour pipi-caca garanti. Dès le 17 janvier 2027." },
   /* ----- Disney+ ----- */
   { titre: "Le Grinch (2018)", an: '2018', type: 'film', age: 4, on: ['disney'], genre: "Animation, Noël", note: "Au catalogue dès le 1er novembre 2026." },
   { titre: "Le Grinch (2000, avec Jim Carrey)", an: '2000', type: 'film', age: 6, on: ['disney'], genre: "Comédie, Noël", note: "Version en prises de vues réelles, plus sombre que l'animation." },

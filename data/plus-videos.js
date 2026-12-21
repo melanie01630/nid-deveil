@@ -2,7 +2,7 @@
    Chaque bouton ouvre la recherche dans l'appli (TikTok, Instagram) ou YouTube.
    c = catégorie, t = titre, d = description, q = recherche TikTok/YouTube, h = hashtag (sans #), y = recherche YouTube (facultatif)
    Pour ajouter une idée : copie une ligne et change les mots. */
-window.VIDEOS_DATE = '14 décembre 2026';
+window.VIDEOS_DATE = '21 décembre 2026';
 window.VIDEOS_CATS = { buzz: 'Ça cartonne', quotidien: 'Vie de quartier', humour: 'Fous rires', astuces: 'Astuces', recettes: 'Recettes', activites: 'Activités enfants', fetes: 'Fêtes et Noël' };
 window.VIDEOS = [
   /* Ça cartonne en ce moment */
@@ -18,10 +18,12 @@ window.VIDEOS = [
   { c: 'buzz', t: 'Les vidéos de mams qui font le plus rire', d: 'Les extraits de vie de famille les plus partagés du moment.', q: 'maman drôle enfants compilation', h: 'mamandrole' },
   { c: 'buzz', t: 'Une journée dans la vie d’une maman', d: 'Le format « une journée avec moi » : matin, école, goûter, soirée.', q: 'une journée dans la vie de maman', h: 'journeedemaman' },
   { c: 'buzz', t: 'Les pyjamas de Noël assortis', d: 'Toute la famille en pyjama pareil, même le chien : la photo que tout le monde partage en décembre. Des idées pour en trouver à petit prix ou les personnaliser soi-même.', q: 'pyjama noël assorti famille', h: 'pyjamadenoel' },
-  { c: 'buzz', t: 'Le calendrier de l’Avent inversé', d: 'Au lieu de recevoir, on donne : chaque jour de décembre, les enfants mettent un objet dans un carton (conserve, jouet en bon état, produit d’hygiène) pour une association. Une belle façon de parler de partage.', q: 'calendrier de l avent inversé enfants', h: 'calendrierinverse' },
   { c: 'buzz', t: 'Le Noël rétro des années 90', d: 'La mode qui revient : guirlandes brillantes, grosses ampoules colorées, vieux films de Noël en famille et décos comme chez nos parents. Les vidéos montrent comment recréer cette ambiance douce et nostalgique avec ce qu’on a déjà.', q: 'noël rétro années 90 déco', h: 'noelretro' },
   { c: 'buzz', t: 'Le Noël tout en rose', d: 'Sapin, boules, nappe et même bûche en rose pâle ou rose bonbon : le « pinksmas » fait partie des grandes tendances de ce Noël. Des idées pour ajouter une touche de rose à sa déco, sans tout racheter.', q: 'décoration noël rose idées', h: 'pinkchristmas' },
   { c: 'buzz', t: 'Les ongles de Noël faciles', d: 'Petits sapins, flocons ou paillettes : le nail art de Noël fait un carton. Des modèles simples à faire soi-même, et des versions sans danger pour les filles avec du vernis à l’eau qui part au lavage.', q: 'ongles de noël facile tuto', h: 'christmasnails' },
+  { c: 'buzz', t: 'Mon année en 12 petites vidéos', d: 'La tendance de fin d’année : on commence par « j’ai l’impression de n’avoir rien fait cette année », puis on montre un petit souvenir de chaque mois, de janvier à décembre. On se rend compte qu’il s’est passé plein de belles choses. À faire avec les photos du téléphone, et les enfants adorent revoir l’année.', q: 'récap de l année mois par mois vidéo souvenirs', h: 'recapannee' },
+  { c: 'buzz', t: '2027 sera mon année', d: 'Juste avant le Nouvel An, les mamans partagent leurs envies pour l’année qui arrive : tableau d’envies, carnet, petits objectifs faciles. Une idée douce à faire aussi avec les enfants, chacun avec ses rêves dessinés ou découpés dans des magazines.', q: 'tableau de vision 2027 idées bonnes résolutions', h: 'visionboard' },
+  { c: 'buzz', t: 'Les squishies en papier faits maison', d: 'Le jouet tout doux qu’on écrase et qui reprend sa forme est une des grandes modes de l’année chez les enfants. Les vidéos montrent comment le fabriquer avec une feuille dessinée, du ruban adhésif large et un peu de rembourrage. Évite les versions avec des ballons pour les moins de 8 ans.', q: 'squishy en papier facile tuto enfant', h: 'papersquishy' },
   /* Vie de quartier */
   { c: 'quotidien', t: 'Une maman de quartier et ses enfants', d: 'Des mams comme toi qui filment leur quotidien : le matin pressé, le trajet de l’école, le goûter.', q: 'maman de quartier avec ses enfants', h: 'mamandequartier' },
   { c: 'quotidien', t: 'Routine du matin avec les enfants', d: 'Habillage, petit-déjeuner, cartable : comment elles s’organisent pour partir à l’heure.', q: 'routine du matin maman enfants école', h: 'routinematin' },

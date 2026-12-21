@@ -71,6 +71,7 @@ window.ECOLE_CYCLES = {
       "Que fait-on avant de traverser la rue ?|On s'arrête et on regarde à gauche et à droite;On court très vite;On regarde son téléphone|On s'arrête au bord du trottoir et on vérifie qu'aucune voiture n'arrive.",
       "Un camarade est tombé dans la cour et s'est fait mal. Que fais-tu ?|Je préviens un adulte;Je me moque de lui;Je continue à jouer|On aide et on prévient vite un adulte : c'est être solidaire.",
       "Que dit-on à ses proches le 1er janvier ?|Bonne année;Bon anniversaire;Bonne nuit|Le 1er janvier, on souhaite une bonne année à sa famille et à ses amis.",
+      "Que peut-on faire d'un jouet en bon état dont on ne se sert plus ?|Le donner à une association ou à un autre enfant;Le jeter dans la rue;Le casser|Donner un jouet fait plaisir à un autre enfant et évite de gaspiller."
     ],
   },
   emc2: {
@@ -118,7 +119,8 @@ window.ECOLE_CYCLES = {
       "Combien d'heures de sommeil pour un enfant de 8 ans environ ?|10 à 11 heures;5 heures;15 heures|Le sommeil aide à grandir et à apprendre.",
       "Que faut-il faire après un effort ?|Boire de l'eau et s'étirer doucement;Manger des bonbons;Repartir en courant très vite|Boire et s'étirer aide le corps à récupérer.",
       "Dans quel sport fait-on des roulades et des équilibres ?|La gymnastique;Le football;Le basket|En gymnastique, on travaille les roulades, les équilibres et les sauts.",
-      "Pour faire du sport dehors quand il fait froid, que faut-il porter ?|Plusieurs couches de vêtements;Un short et un tee-shirt;Un maillot de bain|Plusieurs couches gardent la chaleur, et on peut en enlever une quand on a chaud."
+      "Pour faire du sport dehors quand il fait froid, que faut-il porter ?|Plusieurs couches de vêtements;Un short et un tee-shirt;Un maillot de bain|Plusieurs couches gardent la chaleur, et on peut en enlever une quand on a chaud.",
+      "Au volley-ball, combien de touches de balle une équipe a-t-elle au maximum pour renvoyer le ballon ?|3;2;5|Une équipe a droit à trois touches au maximum, sans compter le contre."
     ],
   },
   eps2: {
@@ -157,6 +159,7 @@ window.ECOLE_CYCLES = {
       "Quel élément d'un ordinateur garde les fichiers même quand il est éteint ?|Le disque dur ou le SSD;La mémoire vive;Le processeur|La mémoire vive s'efface à l'extinction, alors que le disque garde les fichiers.",
       "Dans une guirlande lumineuse moderne, quel composant produit la lumière ?|Une LED;Un moteur;Un aimant|Une LED (diode électroluminescente) produit de la lumière en consommant très peu d'électricité.",
       "Que veut dire « sauvegarder » un fichier ?|L'enregistrer pour ne pas le perdre;L'effacer;L'imprimer|On sauvegarde souvent son travail, et on garde une copie sur une clé ou en ligne.",
+      "Quelle partie de l'ordinateur garde les fichiers même quand il est éteint ?|Le disque dur ou le SSD;La mémoire vive;L'écran|La mémoire vive s'efface quand on éteint. Le disque dur ou le SSD garde les fichiers."
     ],
   },
   es: {
@@ -179,6 +182,7 @@ window.ECOLE_CYCLES = {
       "Comment dit-on « les Rois mages » en espagnol ?|Los Reyes Magos;Los Reyes Altos;Las Reinas Magas|En Espagne, beaucoup d'enfants reçoivent leurs cadeaux le 6 janvier, le jour des Rois mages.",
       "Comment dit-on « le cadeau » en espagnol ?|el regalo;la regla;el queso|El regalo = le cadeau, la regla = la règle, el queso = le fromage.",
       "Comment dit-on « bonne année » en espagnol ?|Feliz año nuevo;Feliz cumpleaños;Buenas noches|En Espagne, on mange 12 grains de raisin aux 12 coups de minuit avant de se souhaiter une bonne année.",
+      "Comment dit-on « l'hiver » en espagnol ?|El invierno;El verano;La primavera|El invierno veut dire l'hiver. El verano, c'est l'été."
     ],
   },
   de: {
@@ -198,6 +202,7 @@ window.ECOLE_CYCLES = {
       "Comment dit-on « le sapin » en allemand ?|der Tannenbaum;der Schneemann;das Geschenk|« Der Tannenbaum » est le sapin. Le sapin de Noël se dit aussi « der Weihnachtsbaum ».",
       "Comment dit-on « le bonhomme de neige » en allemand ?|der Schneemann;die Schneeflocke;der Winter|Schnee = la neige, Mann = l'homme : der Schneemann. Die Schneeflocke = le flocon.",
       "Comment dit-on « bonne année » en allemand ?|Frohes neues Jahr;Gute Nacht;Alles Gute zum Geburtstag|Le soir du 31 décembre, on dit aussi « Guten Rutsch », c'est-à-dire bon passage dans la nouvelle année.",
+      "Comment dit-on « l'hiver » en allemand ?|Der Winter;Der Sommer;Der Frühling|Der Winter veut dire l'hiver. Der Sommer, c'est l'été."
     ],
   },
 };

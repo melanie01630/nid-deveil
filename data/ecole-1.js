@@ -33,6 +33,7 @@ ps: {
     "Combien y a-t-il de bougies ? 🕯️🕯️|2;3;1|On compte : une, deux. Il y a 2 bougies.",
     "Combien y a-t-il de bonshommes de neige ? ⛄⛄⛄|3;2;4|On compte avec le doigt : un, deux, trois bonshommes de neige.",
     "Combien y a-t-il de couronnes ? 👑👑|2;1;3|On compte : une, deux. Il y a 2 couronnes.",
+    "Combien y a-t-il de flocons ? ❄️❄️❄️❄️|4;3;6|On compte avec le doigt : un, deux, trois, quatre flocons."
   ],
   monde: [
     "De quelle couleur est la banane ?|Jaune 💛;Bleue 💙;Rouge ❤️|Une banane bien mûre est jaune.",
@@ -48,7 +49,8 @@ ps: {
     "Que boit le bébé ?|Du lait 🍼;Du café ☕;De la soupe 🍲|Le bébé boit du lait.",
     "Quand fait-il nuit ?|Le soir, quand on va dormir 🌙;Le midi;Au goûter|La nuit arrive le soir.",
     "Quand il neige, de quelle couleur est la neige ?|Blanche ❄️;Rouge 🔴;Verte 🟢|La neige est blanche comme du coton.",
-    "Avec quoi garde-t-on les mains au chaud en hiver ? 🥶|Des gants 🧤;Un chapeau de paille 👒;Des sandales 🩴|Les gants protègent les mains du froid."
+    "Avec quoi garde-t-on les mains au chaud en hiver ? 🥶|Des gants 🧤;Un chapeau de paille 👒;Des sandales 🩴|Les gants protègent les mains du froid.",
+    "Quel vêtement met-on quand il fait très froid ?|Une écharpe 🧣;Un maillot de bain 🩱;Des lunettes de soleil 🕶️|En hiver, l'écharpe garde le cou bien au chaud."
   ],
 },
 ms: {
@@ -65,7 +67,8 @@ ms: {
     "Quel est le contraire de « jour » ?|Nuit;Matin;Soleil|Le jour et la nuit sont des contraires.",
     "Quelle lettre est la première de l'alphabet ?|A;B;Z|L'alphabet commence par A, B, C…",
     "Quel mot désigne un petit chat ?|Un chaton;Un poussin;Un agneau|Le petit du chat est le chaton.",
-    "Quel mot rime avec « sapin » 🎄 ?|Lapin 🐰;Soleil ☀️;Maison 🏠|Sapin et lapin finissent par le même son : « pin »."
+    "Quel mot rime avec « sapin » 🎄 ?|Lapin 🐰;Soleil ☀️;Maison 🏠|Sapin et lapin finissent par le même son : « pin ».",
+    "Quel mot commence comme « sapin » 🎄 ?|Savon 🧼;Lapin 🐰;Tapis|Sapin et savon commencent par le même son « sa »."
   ],
   ma: [
     "Combien y a-t-il de 🐞 ?  🐞 🐞 🐞 🐞|4;3;5|On compte : 1, 2, 3, 4.",
@@ -82,6 +85,7 @@ ms: {
     "Combien y a-t-il de 🎁 ?  🎁 🎁 🎁 🎁 🎁|5;4;6|On compte en montrant du doigt : un, deux, trois, quatre, cinq.",
     "Quelle forme a un sapin 🎄 quand on le dessine ?|Un triangle 🔺;Un rond ⚪;Un carré 🟥|Le sapin est pointu en haut et large en bas, comme un triangle.",
     "Combien de pattes a un oiseau ? 🐦|2;4;6|Les oiseaux ont 2 pattes et 2 ailes.",
+    "Il y a 2 cadeaux 🎁🎁 et on en ajoute 1 🎁. Combien de cadeaux en tout ?|3;2;4|2 cadeaux et encore 1, ça fait 3 cadeaux."
   ],
   monde: [
     "Quelle saison arrive après l'hiver ?|Le printemps 🌷;L'été ☀️;L'automne 🍂|Hiver, printemps, été, automne.",
@@ -117,6 +121,7 @@ gs: {
     "Quel mot commence par le même son que « sapin » 🎄 ?|Soleil ☀️;Lapin 🐰;Maison 🏠|Sapin et soleil commencent tous les deux par le son [s].",
     "Combien de syllabes dans « ca-deau » ? 🎁|2;1;3|On tape dans les mains : ca-deau, cela fait 2 syllabes.",
     "Quel mot commence par le même son que « roi » 👑 ?|Robot 🤖;Lune 🌙;Maison 🏠|Roi et robot commencent tous les deux par le son « r ».",
+    "Quel mot rime avec « neige » ❄️ ?|Manège 🎠;Nuage ☁️;Bonnet|Neige et manège finissent par le même son « ège »."
   ],
   ma: [
     "Combien font 2 + 1 ?  🍬🍬 + 🍬|3;2;4|Deux bonbons et encore un, ça fait 3.",
@@ -147,7 +152,8 @@ gs: {
     "Combien de pattes a un insecte ?|6;8;4|Tous les insectes ont 6 pattes.",
     "Quel est le bon geste pour traverser la rue ?|Regarder à gauche et à droite 🚦;Courir sans regarder;Traverser au feu vert des voitures|On traverse au passage piéton en regardant bien.",
     "D'où vient la lumière du jour ?|Du Soleil ☀️;De la Lune 🌙;Des nuages ☁️|Le Soleil éclaire la Terre le jour.",
-    "Quel animal vit sur la banquise, là où il fait très froid ? ❄️|L'ours blanc 🐻‍❄️;Le lion 🦁;Le singe 🐒|L'ours blanc vit près du pôle Nord, sur la glace et dans la neige."
+    "Quel animal vit sur la banquise, là où il fait très froid ? ❄️|L'ours blanc 🐻‍❄️;Le lion 🦁;Le singe 🐒|L'ours blanc vit près du pôle Nord, sur la glace et dans la neige.",
+    "Pendant quel mois fête-t-on Noël ? 🎄|Décembre;Juillet;Avril|Noël, c'est le 25 décembre, en hiver."
   ],
 },
 cp: {
@@ -169,6 +175,7 @@ cp: {
     "Quel mot contient le son [oi] ?|Étoile;Tasse;Moto|Dans « étoile », on entend [oi] comme dans « roi ».",
     "Quel mot est bien écrit ?|neige;nège;neije|On écrit n-e-i-g-e : les lettres « ei » font le son « è ».",
     "Quel mot est bien écrit ?|galette;galète;galéte|On écrit g-a-l-e-t-t-e, avec deux t.",
+    "Combien de syllabes y a-t-il dans le mot « chocolat » ?|3;2;4|cho-co-lat : on frappe 3 fois dans les mains, il y a 3 syllabes."
   ],
   ma: [
     "Combien de dizaines dans 30 ?|3;30;0|30, c'est 3 paquets de 10.",
@@ -184,6 +191,7 @@ cp: {
     "Combien font 10 + 7 ?|17;16;18|1 dizaine et 7 unités, cela fait 17.",
     "Combien font 9 + 3 ?|12;11;13|9 + 1 = 10, puis encore 2 : cela fait 12.",
     "Combien font 8 + 2 ?|10;9;11|8 et encore 2, cela fait 10.",
+    "Quel nombre vient juste avant 40 ?|39;41;30|On recule d'un : juste avant 40, il y a 39."
   ],
   monde: [
     "Combien y a-t-il de saisons dans une année ?|4;2;12|Printemps, été, automne, hiver : 4 saisons.",
@@ -211,6 +219,7 @@ cp: {
     "Comment dit-on « sapin de Noël » en anglais ?|Christmas tree;Christmas card;Christmas hat|« Tree » veut dire arbre : un Christmas tree, c'est un sapin de Noël.",
     "Comment dit-on « froid » en anglais ?|Cold;Hot;Old|Cold = froid, hot = chaud. Brr, it's cold !",
     "Comment dit-on « bonne année » en anglais ?|Happy New Year;Happy birthday;Good night|Le 1er janvier, on dit « Happy New Year ».",
+    "Comment dit-on « étoile » en anglais ?|Star;Moon;Sky|Star veut dire étoile. Moon veut dire lune et sky veut dire ciel."
   ],
 },
 ce1: {
@@ -232,6 +241,7 @@ ce1: {
     "Quel est le pluriel de « un cadeau » ?|Des cadeaux;Des cadeaus;Des cadeau|Les noms en -eau prennent un x au pluriel.",
     "Quel mot est un nom ?|le traîneau;rapide;chanter|Un nom désigne une chose, un animal ou une personne. On peut mettre « le » devant : le traîneau.",
     "Quel est le pluriel de « un journal » ?|des journaux;des journals;des journaus|Les noms en -al font souvent leur pluriel en -aux : un journal, des journaux.",
+    "Quel est le féminin de « le roi » ?|La reine;La roite;La princesse|Le roi et la reine : le féminin de roi est un mot différent."
   ],
   ma: [
     "Combien de centimètres dans 1 mètre ?|100;10;1 000|1 m = 100 cm.",
@@ -247,6 +257,7 @@ ce1: {
     "Combien font 45 + 20 ?|65;55;75|On ajoute 2 dizaines à 45 : cela fait 65.",
     "Combien font 6 × 3 ?|18;16;21|6 × 3, c'est 6 + 6 + 6 = 18.",
     "Combien font 5 × 4 ?|20;9;25|5 × 4, c'est 5 + 5 + 5 + 5 = 20.",
+    "Combien font 5 + 5 + 5 ?|15;10;20|5 + 5 = 10, et 10 + 5 = 15. C'est aussi 3 fois 5."
   ],
   monde: [
     "À quel état est l'eau dans un glaçon ?|Solide;Liquide;Gazeux|La glace est de l'eau à l'état solide.",
@@ -272,6 +283,7 @@ ce1: {
     "Que veut dire « blue » ?|Bleu;Blanc;Brun|Blue = bleu.",
     "Comment dit-on « lundi » ?|Monday;Sunday;Friday|Monday = lundi.",
     "Que veut dire « Merry Christmas » ?|Joyeux Noël;Bonne année;Joyeux anniversaire|On dit « Merry Christmas » pour souhaiter un joyeux Noël.",
+    "Comment dit-on « bonnet » en anglais ?|Hat;Shoe;Coat|Hat veut dire bonnet ou chapeau. Coat veut dire manteau."
   ],
 },
 ce2: {
@@ -293,6 +305,7 @@ ce2: {
     "Conjugue « avoir » à l'imparfait avec « nous ».|Nous avions;Nous avons;Nous aurons|À l'imparfait : j'avais, tu avais, il avait, nous avions.",
     "Dans « Les enfants décorent le sapin », quel est le verbe ?|décorent;enfants;sapin|Le verbe dit ce que font les enfants : ils décorent.",
     "Quel est le féminin de « un roi » ?|une reine;une roie;une princesse|Le féminin de roi est reine : c'est un mot complètement différent.",
+    "Quel est le pluriel de « un genou » ?|Des genoux;Des genous;Des genoue|Genou fait partie des sept mots en -ou qui prennent un x au pluriel, comme bijou, caillou et hibou."
   ],
   ma: [
     "Combien de minutes dans 1 heure ?|60;100;30|1 heure = 60 minutes.",
@@ -308,6 +321,7 @@ ce2: {
     "Quel est le double de 25 ?|50;45;52|Le double, c'est deux fois le nombre : 25 + 25 = 50.",
     "Combien font 250 + 150 ?|400;300;350|200 + 100 = 300, et 50 + 50 = 100. En tout : 400.",
     "Combien de minutes y a-t-il dans une heure ?|60;100;30|Une heure, c'est 60 minutes.",
+    "Combien font 9 × 4 ?|36;32;45|9 × 4 = 36. On peut aussi faire 10 × 4 = 40, moins 4."
   ],
   monde: [
     "Qu'est-ce qu'un herbivore ?|Un animal qui mange des plantes;Un animal qui mange de la viande;Une plante|Herbivore : qui mange de l'herbe et des plantes.",
@@ -322,6 +336,7 @@ ce2: {
     "Les dinosaures ont-ils vécu en même temps que les humains ?|Non, bien avant;Oui;Seulement en France|Les dinosaures ont disparu il y a environ 66 millions d'années, bien avant les humains.",
     "Dans quel état est l'eau quand elle gèle ?|Solide;Liquide;Gazeux|La glace, c'est de l'eau à l'état solide. L'eau gèle à 0 °C.",
     "Que mesure un thermomètre ?|La température;Le poids;La longueur|Le thermomètre indique s'il fait chaud ou froid, en degrés.",
+    "Combien de jours compte une année qui n'est pas bissextile ?|365;366;360|Une année normale compte 365 jours. Une année bissextile en compte 366."
   ],
   en: [
     "Que veut dire « I like pizza » ?|J'aime la pizza;Je mange une pizza;Je n'aime pas la pizza|I like = j'aime.",
@@ -370,6 +385,7 @@ cm1: {
     "Combien font 0,5 + 0,5 ?|1;0,10;10|Un demi plus un demi, cela fait un entier : 1.",
     "Combien font 3/4 + 1/4 ?|1;4/8;3/16|3 quarts plus 1 quart, cela fait 4 quarts, donc une unité entière.",
     "Combien font 9 × 6 ?|54;56;45|9 × 6 = 54. Astuce : 10 × 6 = 60, moins 6, cela fait 54.",
+    "Combien font 250 × 4 ?|1 000;900;1 250|4 × 200 = 800 et 4 × 50 = 200, donc 250 × 4 = 1 000."
   ],
   monde: [
     "De quoi sont composés les aliments qui construisent les muscles ?|Des protéines;Des sucres rapides;De l'eau seulement|Viande, poisson, œufs, légumineuses apportent des protéines.",
@@ -395,6 +411,7 @@ cm1: {
     "En quelle année Charlemagne est-il couronné empereur ?|800;1515;1789|Charlemagne est couronné empereur à Rome le jour de Noël de l'an 800.",
     "Comment s'appelle la famille de rois qui commence avec Hugues Capet en 987 ?|Les Capétiens;Les Mérovingiens;Les Carolingiens|Hugues Capet est élu roi en 987 et donne son nom à la dynastie des Capétiens.",
     "Quelle jeune femme a aidé à libérer la ville d'Orléans en 1429 ?|Jeanne d'Arc;Marie-Antoinette;Aliénor d'Aquitaine|Pendant la guerre de Cent Ans, Jeanne d'Arc aide l'armée du roi Charles VII à libérer Orléans, assiégée par les Anglais.",
+    "Quel roi des Francs s'est fait baptiser à Reims, vers l'an 500 ?|Clovis;Charlemagne;Louis XIV|Clovis est le premier roi des Francs à devenir chrétien. Il a été baptisé à Reims."
   ],
   en: [
     "Que veut dire « I can swim » ?|Je sais nager;Je veux nager;Je nage pas|Can = savoir / pouvoir.",
@@ -406,6 +423,7 @@ cm1: {
     "Comment dit-on « mercredi » ?|Wednesday;Thursday;Tuesday|Wednesday = mercredi.",
     "Que veut dire « I don't like carrots » ?|Je n'aime pas les carottes;J'aime les carottes;Je mange des carottes|Don't = ne… pas.",
     "Comment dit-on « janvier » en anglais ?|January;June;July|En anglais, les mois s'écrivent avec une majuscule : January.",
+    "Comment dit-on « hiver » en anglais ?|Winter;Summer;Spring|Winter veut dire hiver. Summer veut dire été et spring printemps."
   ],
 },
 cm2: {
@@ -426,6 +444,7 @@ cm2: {
     "Combien de propositions dans « Je mange et je pars » ?|2;1;3|Deux verbes conjugués : deux propositions.",
     "Quel est le sujet dans « Les rennes tirent le traîneau » ?|Les rennes;tirent;le traîneau|Qui est-ce qui tire le traîneau ? Les rennes : c'est le sujet du verbe.",
     "Quel est le futur de « nous pouvons » ?|nous pourrons;nous pouvrons;nous pouverons|Au futur, pouvoir change de radical : je pourrai, nous pourrons.",
+    "Conjugue « faire » au futur avec « nous ».|Nous ferons;Nous fairons;Nous ferrons|Au futur, le verbe faire devient fer- : nous ferons."
   ],
   ma: [
     "Combien font 25 % de 80 ?|20;25;40|25 %, c'est un quart : 80 ÷ 4 = 20.",
@@ -441,6 +460,7 @@ cm2: {
     "Combien font 10 % de 50 ?|5;10;0,5|10 % d'un nombre, c'est ce nombre divisé par 10 : 50 ÷ 10 = 5.",
     "Combien font 2,5 × 4 ?|10;8,5;6,5|2,5 × 4, c'est 2 × 4 = 8, plus 0,5 × 4 = 2. En tout : 10.",
     "Combien font 1,5 × 4 ?|6;5,4;4,5|1,5 × 4, c'est 1 × 4 + 0,5 × 4, donc 4 + 2 = 6.",
+    "Combien font 0,5 + 0,25 ?|0,75;0,30;0,525|0,5 c'est 0,50. Et 0,50 + 0,25 = 0,75."
   ],
   monde: [
     "Quel organe filtre le sang ?|Les reins;Les poumons;L'estomac|Les reins filtrent le sang et fabriquent l'urine.",
@@ -465,7 +485,8 @@ cm2: {
     "Quel est le plus grand océan ?|L'océan Pacifique;L'océan Atlantique;L'océan Indien|Le Pacifique couvre près d'un tiers de la Terre.",
     "Qui a inventé l'imprimerie en Europe vers 1450 ?|Gutenberg;Pasteur;Léonard de Vinci|Gutenberg a permis d'imprimer des livres plus vite.",
     "Quel ministre a rendu l'école primaire gratuite, laïque et obligatoire en 1881 et 1882 ?|Jules Ferry;Victor Hugo;Napoléon Bonaparte|Les lois Jules Ferry ont rendu l'école primaire gratuite, obligatoire et laïque.",
-    "Quel savant français a mis au point le vaccin contre la rage en 1885 ?|Louis Pasteur;Marie Curie;Victor Hugo|En 1885, Louis Pasteur vaccine avec succès un jeune garçon mordu par un chien enragé."
+    "Quel savant français a mis au point le vaccin contre la rage en 1885 ?|Louis Pasteur;Marie Curie;Victor Hugo|En 1885, Louis Pasteur vaccine avec succès un jeune garçon mordu par un chien enragé.",
+    "Quel roi a fait agrandir le château de Versailles pour y installer la cour ?|Louis XIV;Henri IV;Louis XVI|Louis XIV, le Roi-Soleil, s'installe à Versailles avec la cour en 1682."
   ],
   en: [
     "Quel est le prétérit de « go » ?|went;goed;gone|Go est irrégulier : go, went, gone.",

@@ -3,8 +3,17 @@
    On ne garantit pas la plateforme : cherche le titre dans ton abonnement ou à la médiathèque.
    Vérifie toujours l'interdiction d'âge avant de regarder. */
 window.ADULTES = [
-  /* ===================== NOUVEAUTÉS ET AU CINÉMA (relevées le 14/12/2026) =====================
+  /* ===================== NOUVEAUTÉS ET AU CINÉMA (relevées le 21/12/2026) =====================
      ou : où le voir (Au cinéma, Netflix...) ; d : date de sortie AAAA-MM-JJ. À mettre à jour chaque semaine. */
+  { type: 'film', g: 'Romance', titre: "Les Cœurs affamés", an: '2026', d: '2026-12-30', ou: 'Au cinéma', note: "Le nouveau film de Nanni Moretti, une histoire d'amour avec Louis Garrel et Jasmine Trinca." },
+  { type: 'film', g: 'Émotion', titre: "Tabloïd", an: '2026', d: '2027-01-06', ou: 'Au cinéma', note: "Danny Boyle raconte comment Rupert Murdoch a racheté le journal The Sun et l'a transformé. Avec Guy Pearce, Jack O'Connell et Claire Foy." },
+  { type: 'film', g: 'Suspense', titre: "Le Joueur", an: '2026', d: '2027-01-06', ou: 'Au cinéma', note: "Un metteur en scène de théâtre joue au poker en cachette et met sa pièce en danger. Film d'Élie Wajeman avec Pio Marmaï et William Lebghil." },
+  { type: 'film', g: 'Rire et se détendre', titre: "Beaux-parents", an: '2019', d: '2027-01-01', ou: 'Netflix', note: "Un gendre quitte sa femme mais n'arrive pas à quitter ses beaux-parents, qu'il continue de voir en cachette. Comédie avec Josiane Balasko, Didier Bourdon et Bertrand Usclat." },
+  { type: 'serie', g: 'Émotion', titre: "Des grandes personnes", an: '2027', d: '2027-01-14', ou: 'Netflix', note: "Une grande famille irlandaise entre disputes et tendresse après la mort du père, d'après un roman de Marian Keyes. Huit épisodes." },
+  { type: 'film', g: 'Suspense', titre: "Painter", an: '2027', d: '2027-01-15', ou: 'Disney+', note: "Un film d'espionnage nerveux avec Amber Midthunder et Walton Goggins. Scènes d'action violentes." },
+  { type: 'serie', g: 'Grand spectacle', titre: "Bloodaxe", an: '2027', d: '2027-01-20', ou: 'Prime Video', note: "Une saga viking par les créateurs de la série Vikings, avec les huit épisodes d'un coup. Batailles violentes." },
+  { type: 'film', g: 'Suspense', titre: "Chien 51", an: '2025', d: '2027-01-21', ou: 'Netflix', note: "Dans un Paris du futur divisé en zones, deux policiers très différents enquêtent sur un meurtre. Film de Cédric Jimenez avec Gilles Lellouche et Adèle Exarchopoulos. Quelques scènes violentes." },
+  { type: 'serie', g: 'Grand spectacle', titre: "Neuromancien", an: '2027', d: '2027-01-22', ou: 'Apple TV', note: "Un pirate informatique et une tueuse s'attaquent à une famille toute-puissante, d'après le roman culte de William Gibson. Avec Callum Turner et Briana Middleton. Quelques scènes violentes." },
   { type: 'film', g: 'Suspense', titre: "L'Homme qui s'envola", an: '2026', d: '2026-12-30', ou: 'Au cinéma', note: "Un homme décide de tout quitter et de disparaître pour refaire sa vie, d'après le roman d'Antoine Bello. Avec Charlotte Gainsbourg, Yvan Attal et Pierre Deladonchamps." },
   { type: 'serie', g: 'Suspense', titre: "La Part du mal", an: '2027', d: '2027-01-06', ou: 'Netflix', note: "Série policière française : une commandante traque un tueur dans l'Est de la France en plein hiver. Avec Cécile de France. Sombre, avec des scènes de crime." },
   { type: 'serie', g: 'Suspense', titre: "The Wanted Man", an: '2027', d: '2027-01-06', ou: 'Apple TV', note: "Hugh Laurie joue un cerveau du crime enfermé en prison, dans une série du créateur de Hijack." },
@@ -33,9 +42,9 @@ window.ADULTES = [
   { type: 'film', g: 'Suspense', titre: "Jupiter", an: '2026', d: '2026-11-18', ou: 'Au cinéma', note: "Un président de la République se retrouve enfermé dans le bunker de l'Élysée face à un ultimatum nucléaire. Avec Denis Ménochet, André Dussollier et Reda Kateb." },
   { type: 'film', g: 'Rire et se détendre', titre: "Camembert", an: '2026', d: '2026-11-18', ou: 'Au cinéma', note: "Un jeu de société déclenche une guerre de famille. Comédie avec Kristin Scott Thomas et Guillermo Guiz." },
   { type: 'film', g: 'Émotion', titre: "Les Braves", an: '2026', d: '2026-11-18', ou: 'Au cinéma', note: "Un jeune soldat sur le front pendant la Première Guerre mondiale. Film de Lukas Dhont. Scènes de guerre." },
-  { type: 'film', g: 'Rire et se détendre', titre: "Il faut brûler Maman", an: '2026', d: '2026-11-11', ou: 'Au cinéma', note: "Le nouveau Dupontel : trois frères et sœurs d'une famille de pompes funèbres doivent organiser l'enterrement de leur mère en pleine grève. Avec Artus." },
-  { type: 'film', g: 'Grand spectacle', titre: "Comment braquer une banque", an: '2026', d: '2026-11-11', ou: 'Au cinéma', note: "Une bande devient célèbre en diffusant ses braquages en direct. Film d'action de David Leitch avec Nicholas Hoult et Zoë Kravitz." },
-  { type: 'film', g: 'Suspense', titre: "Scrooge", an: '2026', d: '2026-11-11', ou: 'Au cinéma', note: "Le conte de Noël de Dickens transformé en histoire de fantômes, avec Johnny Depp. Plutôt sombre, pas pour les petits." },
+  { type: 'film', g: 'Rire et se détendre', titre: "Il faut brûler Maman", an: '2026', note: "Le nouveau Dupontel : trois frères et sœurs d'une famille de pompes funèbres doivent organiser l'enterrement de leur mère en pleine grève. Avec Artus." },
+  { type: 'film', g: 'Grand spectacle', titre: "Comment braquer une banque", an: '2026', note: "Une bande devient célèbre en diffusant ses braquages en direct. Film d'action de David Leitch avec Nicholas Hoult et Zoë Kravitz." },
+  { type: 'film', g: 'Suspense', titre: "Scrooge", an: '2026', note: "Le conte de Noël de Dickens transformé en histoire de fantômes, avec Johnny Depp. Plutôt sombre, pas pour les petits." },
   { type: 'film', g: 'Émotion', titre: "L'Affaire Marie-Claire", an: '2026', note: "Le procès de Bobigny en 1972, qui a fait avancer le droit à l'avortement. Avec Charlotte Gainsbourg et Cécile de France." },
   { type: 'film', g: 'Suspense', titre: "Wild Horse Nine", an: '2026', note: "Deux agents de la CIA sur l'île de Pâques, juste avant le coup d'État au Chili en 1973. Comédie noire de Martin McDonagh avec Sam Rockwell." },
   { type: 'film', g: 'Grand spectacle', titre: "Godzilla Minus Zero", an: '2026', note: "Le retour du monstre géant, par le réalisateur de Godzilla Minus One. Spectaculaire en IMAX." },
@@ -55,7 +64,7 @@ window.ADULTES = [
   { type: 'film', g: 'Grand spectacle', titre: "Quasimodo, l'âme de Paris", an: '2026', d: '2026-11-27', ou: 'Netflix', note: "Dans le Paris de 1830, l'histoire de l'homme qui aurait inspiré Victor Hugo. Avec Vincent Cassel et Benjamin Voisin." },
   { type: 'film', g: 'Grand spectacle', titre: "The Mosquito Bowl", an: '2026', d: '2026-11-25', ou: 'Netflix', note: "La Seconde Guerre mondiale racontée sous un angle inattendu." },
   { type: 'film', g: 'Émotion', titre: "Madden", an: '2026', d: '2026-11-18', ou: 'Prime Video', note: "Un film biographique porté par Nicolas Cage." },
-  { type: 'film', g: 'Romance', titre: "Possible Love", an: '2026', d: '2026-11-06', ou: 'Netflix', note: "Le nouveau Lee Chang-dong (Burning), Lion d'argent à Venise : les destins croisés de deux couples. Long (2 h 44) et tout en finesse." },
+  { type: 'film', g: 'Romance', titre: "Possible Love", an: '2026', note: "Le nouveau Lee Chang-dong (Burning), Lion d'argent à Venise : les destins croisés de deux couples. Long (2 h 44) et tout en finesse." },
   { type: 'film', g: 'Émotion', titre: "Le Théorème de Marguerite", an: '2023', note: "Une brillante étudiante en maths voit sa vie bousculée après une erreur, et doit tout réinventer. Touchant et original." },
   { type: 'serie', g: 'Rire et se détendre', titre: "Bad Monkey, saison 2", an: '2024', d: '2026-12-02', ou: 'Apple TV', note: "Vince Vaughn revient en ancien flic devenu inspecteur sanitaire en Floride, mêlé à des enquêtes farfelues. Un épisode chaque mercredi. Quelques scènes violentes." },
   { type: 'serie', g: 'Romance', titre: "Emily in Paris, saison 6", an: '2020', d: '2026-12-24', ou: 'Netflix', note: "La dernière saison des aventures d'Emily (Lily Collins), entre Paris, la Grèce et Monaco. Léger et plein de jolis décors." },
@@ -67,7 +76,7 @@ window.ADULTES = [
   { type: 'serie', g: 'Suspense', titre: "Trinity", an: '2026', d: '2026-12-01', ou: 'Netflix', note: "Un thriller politique signé Jed Mercurio (Bodyguard), avec Richard Madden en ministre de la Défense et Gugu Mbatha-Raw en officier de marine." },
   { type: 'serie', g: 'Grand spectacle', titre: "Blade Runner 2099", an: '2026', d: '2026-11-25', ou: 'Prime Video', note: "La nouvelle série de l'univers Blade Runner. Science-fiction." },
   { type: 'serie', g: 'Suspense', titre: "The Altruists", an: '2026', d: '2026-11-19', ou: 'Netflix', note: "Mini-série sur l'ascension et la chute de la plateforme de cryptomonnaies FTX." },
-  { type: 'serie', g: 'Suspense', titre: "Black Doves, saison 2", an: '2024', d: '2026-11-05', ou: 'Netflix', note: "Le retour de l'espionne jouée par Keira Knightley, dans un Londres plein de dangers." },
+  { type: 'serie', g: 'Suspense', titre: "Black Doves, saison 2", an: '2024', note: "Le retour de l'espionne jouée par Keira Knightley, dans un Londres plein de dangers." },
 
   /* ===================== FILMS ===================== */
   /* ----- Rire et se détendre ----- */

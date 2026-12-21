@@ -20,6 +20,7 @@ Object.assign(window.ECOLE, {
     "Quel est le passé composé de « ils descendent l'escalier » ?|ils ont descendu l'escalier;ils sont descendus l'escalier;ils ont descendus l'escalier|Avec un COD, descendre se conjugue avec avoir.",
     "Quelle est la nature du mot « rapidement » ?|Un adverbe;Un adjectif;Un verbe|Beaucoup de mots en -ment formés à partir d'un adjectif sont des adverbes.",
     "Quel est le sujet dans « Au loin brillent les étoiles » ?|les étoiles;au loin;brillent|Le sujet est placé après le verbe. Qui est-ce qui brille ? Les étoiles.",
+    "À quel temps est le verbe dans « il marcha longtemps » ?|Le passé simple;L'imparfait;Le futur|Marcha est le passé simple de marcher. À l'imparfait, on dirait il marchait."
   ],
   ma: [
     "Quelle est la somme des angles d'un triangle ?|180°;360°;90°|Dans tout triangle, les trois angles font 180°.",
@@ -34,6 +35,7 @@ Object.assign(window.ECOLE, {
     "Combien font 3/4 de 20 ?|15;12;5|On divise 20 par 4 (cela fait 5), puis on multiplie par 3 : 15.",
     "Quel est le périmètre d'un rectangle de 6 cm sur 4 cm ?|20 cm;24 cm;10 cm|Périmètre du rectangle = (longueur + largeur) × 2 = (6 + 4) × 2 = 20 cm.",
     "Combien font 3,2 × 10 ?|32;3,20;320|Multiplier par 10, c'est décaler chaque chiffre d'un rang vers la gauche : 3,2 devient 32.",
+    "Combien valent les 2/3 de 30 ?|20;10;15|30 divisé par 3 = 10, puis 10 × 2 = 20."
   ],
   sci: [
     "Quelle est l'unité de base du vivant ?|La cellule;L'atome;L'organe|Tous les êtres vivants sont faits de cellules.",
@@ -61,6 +63,7 @@ Object.assign(window.ECOLE, {
     "Qu'est-ce qu'un espace de faible densité ?|Un lieu où vivent peu d'habitants;Une grande ville;Une usine|Exemple : le désert ou la haute montagne.",
     "Quel dieu grec est le roi des dieux de l'Olympe ?|Zeus;Poséidon;Hermès|Dans la mythologie grecque, Zeus règne sur les dieux depuis le mont Olympe.",
     "Sur quelle colline d'Athènes se trouve le Parthénon ?|L'Acropole;Le Capitole;Le Palatin|Le Parthénon, temple dédié à la déesse Athéna, domine Athènes depuis la colline de l'Acropole.",
+    "Dans quelle ville grecque se déroulaient les Jeux olympiques de l'Antiquité ?|Olympie;Athènes;Sparte|Les Jeux avaient lieu tous les quatre ans à Olympie, en l'honneur de Zeus."
   ],
   en: [
     "Complète : I ___ watching TV now.|am;is;are|Présent en be + -ing : I am watching.",
@@ -107,6 +110,7 @@ Object.assign(window.ECOLE, {
     "Quelle est l'aire d'un disque de rayon 3 cm (π ≈ 3,14) ?|28,26 cm²;18,84 cm²;9,42 cm²|Aire = π × r × r = 3,14 × 3 × 3 = 28,26 cm².",
     "Combien font (−3) + 5 ?|2;−8;8|On part de −3 et on avance de 5 : on arrive à 2.",
     "Combien font -3 + 7 ?|4;-10;-4|On part de -3 et on avance de 7 : on arrive à 4.",
+    "Combien vaut -7 + 10 ?|3;-3;17|On part de -7 et on avance de 10 sur la droite graduée : on arrive à 3."
   ],
   sci: [
     "Quel organe permet les échanges de gaz chez l'humain ?|Les poumons;L'estomac;Le foie|Dans les alvéoles des poumons, le sang prend le dioxygène.",
@@ -134,6 +138,7 @@ Object.assign(window.ECOLE, {
     "Qu'est-ce que la transition énergétique ?|Passer à des énergies moins polluantes;Augmenter le pétrole;Fermer les écoles|Elle vise à réduire les énergies fossiles.",
     "Quel empire avait pour capitale Constantinople ?|L'Empire byzantin;L'Empire romain d'Occident;L'Empire aztèque|Constantinople est l'actuelle Istanbul.",
     "Quel roi de France signe l'édit de Nantes en 1598 ?|Henri IV;Louis XIV;François Ier|L'édit de Nantes accorde aux protestants la liberté de culte, avec des limites.",
+    "Quel savant italien a observé les lunes de Jupiter avec une lunette vers 1610 ?|Galilée;Newton;Pasteur|Galilée a tourné sa lunette vers le ciel et découvert quatre lunes autour de Jupiter."
   ],
   en: [
     "Complète : Yesterday, she ___ to the cinema.|went;goes;go|Prétérit de go : went.",
@@ -164,6 +169,7 @@ Object.assign(window.ECOLE, {
     "Accorde : « Les efforts qu'il a ……… » (fournir)|fournis;fourni;fournies|Le COD « qu' » (les efforts) est avant avoir : masculin pluriel.",
     "Qu'est-ce qu'un argument ?|Une idée qui soutient une thèse;Un personnage;Une rime|L'argument justifie une opinion, souvent avec un exemple.",
     "Conjugue « mourir » au passé composé avec « il ».|il est mort;il a mouru;il a mort|Mourir se conjugue avec être.",
+    "À quel mode est le verbe dans « Il faut que tu viennes » ?|Le subjonctif;L'indicatif;L'impératif|Après « il faut que », on emploie le subjonctif."
   ],
   ma: [
     "Combien vaut (-4) × (-3) ?|12;-12;-7|Moins par moins donne plus.",
@@ -191,6 +197,7 @@ Object.assign(window.ECOLE, {
     "Où se forment les cellules sexuelles chez la femme ?|Dans les ovaires;Dans le cœur;Dans l'estomac|Les ovaires produisent les ovules.",
     "Quelle est l'unité de la masse volumique dans le système international ?|kg/m³;m/s;N|Masse ÷ volume.",
     "Quelle est la plus grande planète du système solaire ?|Jupiter;Saturne;Neptune|Jupiter est une planète géante gazeuse, bien plus grosse que la Terre.",
+    "Quelle est la formule chimique du dioxyde de carbone ?|CO2;O2;H2O|Une molécule de dioxyde de carbone contient un atome de carbone et deux atomes d'oxygène."
   ],
   hg: [
     "Qu'est-ce que les Lumières au XVIIIe siècle ?|Un mouvement d'idées qui défend la raison et la liberté;L'invention de l'électricité;Une guerre|Voltaire, Rousseau et Diderot en sont des figures.",
@@ -246,7 +253,8 @@ Object.assign(window.ECOLE, {
     "Quelles sont les solutions de l'équation x² = 25 ?|x = 5 ou x = -5;x = 5 seulement;x = 12,5|5 × 5 = 25 et (-5) × (-5) = 25 : il y a deux solutions.",
     "Quel est le plus grand diviseur commun de 12 et 18 ?|6;3;36|Les diviseurs communs de 12 et 18 sont 1, 2, 3 et 6. Le plus grand est 6.",
     "Quelle est l'écriture scientifique de 45 000 ?|4,5 × 10⁴;45 × 10³;4,5 × 10³|En écriture scientifique, le premier nombre est entre 1 et 10 : 4,5 × 10 000.",
-    "Quelle est la racine carrée de 81 ?|9;8;40,5|9 × 9 = 81, donc la racine carrée de 81 est 9."
+    "Quelle est la racine carrée de 81 ?|9;8;40,5|9 × 9 = 81, donc la racine carrée de 81 est 9.",
+    "Quelle est la racine carrée de 144 ?|12;14;72|12 × 12 = 144, donc la racine carrée de 144 est 12."
   ],
   sci: [
     "Qu'est-ce que l'ADN ?|La molécule qui porte l'information génétique;Une protéine du muscle;Un sucre|L'ADN se trouve dans le noyau des cellules.",
@@ -261,6 +269,7 @@ Object.assign(window.ECOLE, {
     "Que dit le principe de l'énergie ?|Elle ne se crée pas, elle se transforme;Elle disparaît;Elle est infinie|L'énergie se convertit d'une forme à une autre.",
     "Quelle couche de l'atmosphère filtre une partie des rayons ultraviolets du Soleil ?|La couche d'ozone;La croûte terrestre;Le noyau|La couche d'ozone, située dans la stratosphère, absorbe une grande partie des UV dangereux.",
     "Quelle force nous retient au sol ?|L'attraction de la Terre (le poids);La force magnétique;La force électrique|La Terre attire tous les objets vers son centre : c'est cette attraction qui nous donne un poids.",
+    "Dans quelle unité mesure-t-on la puissance électrique ?|Le watt;Le volt;L'ampère|La puissance se mesure en watts (W). Le volt mesure la tension et l'ampère l'intensité."
   ],
   hg: [
     "Que s'est-il passé le 11 novembre 1918 ?|L'armistice de la Première Guerre mondiale;Le début de la Seconde Guerre mondiale;La chute du mur de Berlin|Les combats s'arrêtent sur le front.",
@@ -289,6 +298,7 @@ Object.assign(window.ECOLE, {
     "Complète : I have been waiting ___ an hour.|for;since;during|For + durée.",
     "Quel est le prétérit de « buy » ?|bought;buyed;brought|Buy est irrégulier : buy, bought, bought. Brought est le prétérit de bring.",
     "Comment dit-on « je n'ai jamais vu la neige » en anglais ?|I have never seen snow;I never see snow;I am never seen snow|Le present perfect avec never parle d'une expérience de vie.",
+    "Quel est le prétérit du verbe « go » ?|Went;Goed;Gone|Go est un verbe irrégulier : go, went, gone. Gone est le participe passé."
   ],
 },
 });

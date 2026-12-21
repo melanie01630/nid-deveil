@@ -142,6 +142,14 @@ window.BLAGUES = [
   { a: 'f', q: "On m'a offert un livre sur la confiance en soi.", r: "Je n'ose pas l'ouvrir." },
   { a: 'f', q: "Ma bonne résolution pour 2027 : arrêter de tout remettre à plus tard.", r: "Je commence lundi. Enfin, sûrement le lundi d'après." },
   { a: 'f', q: "En visio, j'ai parlé dix minutes avec le micro coupé.", r: "C'était ma meilleure intervention de l'année : personne ne m'a contredit." },
+  { a: 'p', q: "Pourquoi les pingouins ne partent jamais en vacances au soleil ?", r: "Parce qu'ils n'ont pas de billet d'avion !" },
+  { a: 'm', q: "Que dit un confetti à un autre confetti le 1er janvier ?", r: "On s'est bien éparpillés hier soir !" },
+  { a: 'g', q: "Quel est le comble pour un horloger ?", r: "De ne jamais avoir le temps de rien !" },
+  { a: 'f', q: "Pour Noël, on m'a offert un livre sur l'art de bien ranger.", r: "Je l'ai posé quelque part. Impossible de le retrouver." },
+  { a: 'f', q: "Je me suis inscrit à la salle de sport le 2 janvier.", r: "Ils m'ont donné une carte d'abonné. Je l'utilise tous les matins : pour gratter le givre du pare-brise." },
+  { a: 'f', q: "Mon téléphone m'a proposé une mise à jour « pour améliorer mon expérience ».", r: "Depuis, mon expérience, c'est de chercher où sont passées mes applis." },
+  { a: 'f', q: "Comment appelle-t-on un chien qui fait des tours de magie ?", r: "Un labracadabrador." },
+  { a: 'f', q: "Avec mon mari, on ne se dispute jamais pour la télécommande.", r: "On se dispute pour savoir qui l'a perdue." },
 ];
 
 window.DEVINETTES = [
@@ -183,6 +191,9 @@ window.DEVINETTES = [
   { a: 'p', q: "Je suis ronde et blanche, on me lance en hiver et je fonds dans les mains. Qui suis-je ?", r: "Une boule de neige" },
   { a: 'm', q: "Je suis cachée dans un gâteau en janvier, et celui qui me trouve devient roi ou reine. Qui suis-je ?", r: "La fève de la galette des rois" },
   { a: 'g', q: "Je change chaque 1er janvier, j'ai douze mois et 365 jours la plupart du temps. Qui suis-je ?", r: "L'année" },
+  { a: 'p', q: "Je suis ronde et orange, on m'épluche facilement et je sens bon Noël. Qui suis-je ?", r: "La clémentine" },
+  { a: 'm', q: "On me déchire avec joie le matin de Noël, et pourtant j'ai passé des heures à tout cacher. Qui suis-je ?", r: "Le papier cadeau" },
+  { a: 'g', q: "Je commence à 10, je finis à 0, et quand j'arrive au bout, tout le monde crie et s'embrasse. Qui suis-je ?", r: "Le compte à rebours du Nouvel An" },
 ];
 
 window.ENIGMES = [
@@ -211,6 +222,8 @@ window.ENIGMES = [
   { a: 'g', q: "Un père et son fils ont 36 ans à eux deux. Le père a 30 ans de plus que son fils. Quel âge a le fils ?", r: "3 ans, et le père 33 ans. Beaucoup répondent 6 ans, mais alors le père aurait 30 ans et n'aurait que 24 ans de plus." },
   { a: 'm', q: "Au réveillon, 4 cousins se font la bise deux par deux, une seule fois chacun avec chacun. Combien de bises en tout ?", r: "6 bises : si les cousins s'appellent A, B, C et D, cela fait A-B, A-C, A-D, B-C, B-D et C-D." },
   { a: 'g', q: "Comment couper une galette des rois en 8 parts égales avec seulement 3 coups de couteau ?", r: "Deux coups en croix pour faire 4 parts, puis un coup à plat, dans l'épaisseur de la galette, pour couper chaque part en deux : 4 × 2 = 8." },
+  { a: 'm', q: "Dans le sapin, il y a 4 guirlandes de 15 boules chacune. Le chat fait tomber 9 boules. Combien en reste-t-il dans le sapin ?", r: "51 boules : 4 × 15 = 60, et 60 - 9 = 51." },
+  { a: 'g', q: "Le 31 décembre à minuit, il pleut. Peut-on espérer un grand soleil 72 heures plus tard ?", r: "Non : 72 heures, c'est exactement 3 jours, donc il sera de nouveau minuit, en pleine nuit !" },
 ];
 
 window.QUIZ = [
@@ -266,4 +279,7 @@ window.QUIZ = [
   { a: 'p', q: "Que cache-t-on dans la galette des rois ?", o: ["Une fève", "Une bille", "Une pièce"], r: 0 },
   { a: 'm', q: "À quelle date tombe la fête de l'Épiphanie, celle de la galette des rois ?", o: ["Le 6 janvier", "Le 25 décembre", "Le 14 février"], r: 0 },
   { a: 'g', q: "Combien de jours compte l'année 2027 ?", o: ["365", "366", "364"], r: 0 },
+  { a: 'p', q: "Que se souhaite-t-on le 1er janvier ?", o: ["Bonne année", "Joyeux anniversaire", "Bonne nuit"], r: 0 },
+  { a: 'm', q: "Combien y a-t-il de mois dans une année ?", o: ["10", "12", "14"], r: 1 },
+  { a: 'g', q: "En 2026, quels pays ont organisé ensemble la Coupe du monde de football ?", o: ["Les États-Unis, le Canada et le Mexique", "Le Brésil, l'Argentine et le Chili", "L'Espagne, le Portugal et le Maroc"], r: 0 },
 ];

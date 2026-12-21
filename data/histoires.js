@@ -317,5 +317,38 @@ window.HISTOIRES = [
     "« Tu sais, répondit Papi Yves, la nouvelle année ne dure pas une seconde. Elle dure trois cent soixante-cinq jours. On a tout le temps de la fêter. »",
     "Malo réfléchit. Puis il prit un crayon et écrivit en haut d'une nouvelle feuille : « Plan pour l'année prochaine : faire une sieste l'après-midi du 31. »"
   ],
-  q: "Pourquoi la famille a-t-elle organisé un Nouvel An le matin ? Et toi, comment aimerais-tu fêter la nouvelle année ?" }
+  q: "Pourquoi la famille a-t-elle organisé un Nouvel An le matin ? Et toi, comment aimerais-tu fêter la nouvelle année ?" },
+  { t: "Minou cherche un coin chaud", a: '2-4', e: '🐱', m: 2,
+  d: "Dehors il fait très froid : le petit chat Minou cherche partout un endroit bien chaud pour faire la sieste.",
+  p: [
+    "Dehors, il fait froid. Brrr ! Le vent souffle : fouuuu !",
+    "Dans la maison, le petit chat Minou a froid aux pattes. « Miaou ! Où est-ce que je vais trouver un coin bien chaud ? »",
+    "Minou va sur le tapis. Le tapis est doux… mais il est froid. « Miaou, pas ici ! »",
+    "Minou va sur la chaise. La chaise est haute… mais elle est froide. « Miaou, pas ici ! »",
+    "Minou va dans le panier à linge. Le panier sent bon… mais il est froid. « Miaou, pas ici ! »",
+    "Tout à coup, Minou entend une petite voix : « Minou ! Viens, Minou ! » C'est Aïcha, sous sa couverture toute moelleuse, avec son pyjama à étoiles.",
+    "Minou saute : hop ! Il tourne une fois, deux fois, trois fois… et il se couche sur les genoux d'Aïcha.",
+    "Là, c'est chaud. Là, c'est doux. Là, c'est parfait. Ron-ron, fait Minou. Ron-ron… Et Minou s'endort."
+  ],
+  q: "Où Minou a-t-il trouvé un coin bien chaud ? Et toi, où aimes-tu te blottir quand il fait froid ?" },
+  { t: "Le bouton vert de Mamie Odile", a: '11-14', e: '📱', m: 6,
+  d: "Pendant les vacances de Noël, Samira doit apprendre à sa grand-mère à faire des appels vidéo. Elle ne s'attendait pas à apprendre autant elle-même.",
+  p: [
+    "Le 26 décembre, pendant que tout le monde rangeait les papiers cadeaux, la mère de Samira lui confia une mission. « Mamie a reçu un téléphone. Toi qui es si douée, tu peux lui montrer comment il marche ? Comme ça, elle pourra voir tonton Karim et les cousins à Montréal. »",
+    "Samira avait treize ans et un programme très précis pour les vacances : dormir tard, regarder des séries et discuter avec ses amies. Elle soupira, mais elle accepta. Après tout, combien de temps fallait-il pour expliquer un téléphone ? Dix minutes. Quinze, au maximum.",
+    "Il lui en fallut beaucoup plus. Mamie Odile tenait l'appareil à bout de bras, comme s'il risquait de lui mordre les doigts. Elle appuyait trop fort, ou trop longtemps, et l'écran faisait des choses inattendues. Une fois, elle prit sans le vouloir quarante photos de son propre pouce. Une autre fois, elle réussit à mettre tout le téléphone en italien, sans que personne ne comprenne comment.",
+    "« Mamie, il faut juste toucher. Pas appuyer comme sur une sonnette. » « Mais je touche, ma chérie ! » « Non, là, tu écrases. » Samira sentait l'agacement monter. Elle se surprit à parler plus fort et plus vite, exactement comme elle détestait qu'on lui parle quand elle ne comprenait pas un exercice de maths.",
+    "Le troisième jour, Mamie Odile reposa le téléphone sur la table de la cuisine. « Je crois que je suis trop vieille pour ces choses-là, dit-elle doucement. Laisse, ce n'est pas grave. J'écrirai à Karim, comme avant. »",
+    "Samira resta un moment sans rien dire. « Comment ça, comme avant ? » Sa grand-mère sourit et alla chercher une boîte à chaussures en haut de l'armoire. Dedans, il y avait des dizaines de lettres, rangées par paquets et attachées avec des rubans de couleur. Des enveloppes avec des timbres du Canada, du Sénégal, du Portugal.",
+    "« Quand ton oncle est parti étudier à Montréal, il y a vingt-cinq ans, on s'écrivait toutes les semaines. Et là, ce sont les lettres de ma correspondante, Fatou. On s'écrit depuis qu'on a onze ans. On ne s'est vues que deux fois dans toute notre vie, et pourtant c'est une de mes meilleures amies. »",
+    "Samira prit une lettre au hasard. L'écriture était penchée, un peu difficile à lire, mais chaque phrase semblait avoir été pensée longtemps avant d'être posée sur le papier. Il y avait même un petit palmier dessiné dans la marge. Samira pensa à ses propres messages, tapés en marchant, pleins d'abréviations, qu'elle oubliait aussitôt envoyés.",
+    "« Tu sais quoi, Mamie ? On va faire un échange. Je t'apprends le téléphone, et toi, tu m'apprends à écrire une vraie lettre. Mais cette fois, on va à ton rythme. »",
+    "Ce soir-là, Samira changea de méthode. Elle prit une grande feuille et dessina l'écran du téléphone, avec ses boutons. Elle colla une gommette verte à l'endroit du bouton pour décrocher, et une rouge pour raccrocher. Elle écrivit les étapes en gros, une par ligne. Et surtout, elle laissa sa grand-mère faire toute seule, même quand c'était long, même quand elle avait très envie de lui prendre le téléphone des mains.",
+    "En échange, Mamie Odile sortit son beau papier, celui avec des fleurs dans le coin, et un vieux stylo-plume. « Une lettre, ce n'est pas un message. On prend son temps. On raconte ce qu'on voit, ce qu'on ressent, ce qu'on a envie de dire depuis longtemps. » Samira écrivit à sa meilleure amie, Léonie, partie vivre en Bretagne l'été dernier. Elle lui raconta le téléphone en italien et les quarante photos de pouce. Elle riait toute seule en écrivant.",
+    "Le 31 décembre, à 18 heures, toute la famille était réunie dans le salon. À Montréal, il était midi. Mamie Odile prit le téléphone, chercha ses lunettes, regarda la feuille aux gommettes, puis posa le doigt, bien doucement, sur le bouton vert.",
+    "Il y eut une petite musique, puis l'écran s'alluma. Tonton Karim apparut, en gros pull, avec la neige derrière la fenêtre et les deux cousins qui se bousculaient pour être dans l'image. « Maman ! C'est toi qui as appelé ? Toute seule ? »",
+    "Mamie Odile se redressa, très fière. « Bien sûr, toute seule. J'ai une excellente professeure. » Elle fit un clin d'œil à Samira, qui sentit ses joues chauffer.",
+    "Deux semaines plus tard, une enveloppe arriva de Bretagne, avec l'écriture ronde de Léonie et un phare dessiné dans la marge. Samira la lut trois fois. Puis elle alla chercher une boîte à chaussures vide et la posa tout en haut de son étagère."
+  ],
+  q: "Qu'est-ce que Samira a changé dans sa façon d'expliquer, et pourquoi est-ce que ça a marché ? Et toi, qu'est-ce que tu pourrais apprendre à un grand-parent, et qu'est-ce qu'il pourrait t'apprendre ?" }
 ];

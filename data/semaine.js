@@ -5,19 +5,20 @@
    k possibles : 'Activité', 'Recette', 'Blague', 'Devinette', 'Énigme', 'Astuce', 'Film' (FILMS), 'Nouveauté' (NOUV),
                  'Adulte' (ADULTES, visible seulement dans l'espace adultes), 'Vidéos', 'Bon plan', 'Info' (texte libre dans x) */
 window.SEMAINE = {
-  date: '14/12/2026',
+  date: '21/12/2026',
   items: [
-    { k: 'Recette', t: "Galette des rois à la frangipane", x: "La vraie galette maison, à préparer avec les enfants pour l'Épiphanie" },
-    { k: 'Activité', t: "Les ballons du compte à rebours", x: "Un ballon à éclater à chaque heure jusqu'à minuit, avec une mission cachée dedans" },
-    { k: 'Activité', t: "Le sapin feuilleté au chocolat", x: "La recette star des fêtes : des branches qu'on tortille, un vrai effet waouh" },
-    { k: 'Recette', t: "Roulés feuilletés jambon-fromage", x: "L'apéritif du réveillon que les enfants roulent eux-mêmes" },
-    { k: 'Activité', t: "La capsule temporelle de l'année", x: "Une boîte de souvenirs à ouvrir dans un an : fous rires garantis" },
-    { k: 'Activité', t: "La couronne des rois à décorer", x: "Une couronne pour chaque enfant, comme ça tout le monde est roi ou reine" },
-    { k: 'Nouveauté', t: "Arco", x: "Un très beau film d'animation français, sur Netflix le 22 janvier" },
-    { k: 'Nouveauté', t: "Gabby et la maison magique – Le film", x: "Le film de Gabby pour les petits, sur Netflix le 8 janvier" },
-    { k: 'Devinette', t: "Je suis cachée dans un gâteau en janvier, et celui qui me trouve devient roi ou reine. Qui suis-je ?", x: "La devinette de la semaine" },
-    { k: 'Info', t: "Nouveaux exercices, histoires et coloriages", x: "Cette semaine : 36 nouveaux exercices d'école, 60 nouvelles questions de culture G, 2 coloriages (« La galette des rois » et « Le feu d'artifice du Nouvel An »), 2 nouvelles histoires (« La fève qui jouait à cache-cache » et « Le Nouvel An du matin ») et 5 nouvelles blagues pour les adultes." },
-    { k: 'Adulte', t: "La Part du mal", x: "Cécile de France sur la piste d'un tueur, sur Netflix le 6 janvier" },
-    { k: 'Adulte', t: "L'Homme qui s'envola", x: "Un homme décide de tout quitter, au cinéma le 30 décembre" }
+    { k: 'Activité', t: "Le tableau des envies pour 2027", x: "La tendance du Nouvel An en version enfants : on colle ses rêves pour l'année qui arrive" },
+    { k: 'Recette', t: "Mini-quiches lorraines", x: "Parfaites pour l'apéritif du 31, et les enfants les garnissent eux-mêmes" },
+    { k: 'Activité', t: "Le squishy en papier", x: "Le jouet tout doux à la mode, fabriqué avec une feuille et du scotch" },
+    { k: 'Activité', t: "Les brochettes bonhomme de neige", x: "Un goûter tout en fruits qui fait rire, après les gros repas de fêtes" },
+    { k: 'Activité', t: "Les cartes de remerciement de Noël", x: "Un moment calme pendant les vacances pour dire merci aux mamies et aux tontons" },
+    { k: 'Recette', t: "Crumble pommes-poires", x: "Le dessert doudou de l'hiver, les enfants sablent la pâte avec les doigts" },
+    { k: 'Blague', t: "Pourquoi les pingouins ne partent jamais en vacances au soleil ?", x: "La blague de la semaine" },
+    { k: 'Nouveauté', t: "Soul", x: "Le très beau film Pixar arrive sur Netflix le 1er janvier" },
+    { k: 'Nouveauté', t: "Lovebirds", x: "Deux oiseaux en route pour New York, au cinéma le 27 janvier" },
+    { k: 'Vidéos', t: "Mon année en 12 petites vidéos", x: "La tendance de fin d'année : un souvenir par mois, à faire avec les photos du téléphone" },
+    { k: 'Info', t: "Nouveaux exercices, histoires et coloriages", x: "Cette semaine : 36 nouveaux exercices d'école, 60 nouvelles questions de culture G, 2 coloriages (« L'ours polaire » et « La luge et le cadeau ») et un coloriage magique (« Le flocon de neige »), 2 nouvelles histoires (« Minou cherche un coin chaud » et « Le bouton vert de Mamie Odile ») et 5 nouvelles blagues pour les adultes." },
+    { k: 'Adulte', t: "Beaux-parents", x: "Josiane Balasko et Didier Bourdon en beaux-parents inséparables, sur Netflix le 1er janvier" },
+    { k: 'Adulte', t: "Chien 51", x: "Le polar futuriste de Cédric Jimenez, sur Netflix le 21 janvier" }
   ]
 };
