@@ -47,8 +47,8 @@ header{background:radial-gradient(120% 140% at 0% 0%,#1b2a5c 0,#0d1430 45%,var(-
 .note b{color:var(--ink)}
 #alsum{display:flex;justify-content:space-between;gap:10px;align-items:center}
 #lost{background:rgba(244,63,94,.15);border-color:rgba(244,63,94,.5);color:#ffd5dc;font-weight:600;cursor:pointer}
-nav{position:fixed;inset:auto 0 0 0;background:rgba(12,17,32,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));z-index:5;padding-bottom:env(safe-area-inset-bottom)}
-nav button{border:0;background:none;color:var(--mut);padding:9px 2px 10px;font-size:11.5px;font-weight:700;min-height:62px;display:grid;justify-items:center;gap:3px}
+nav{position:fixed;inset:auto 0 0 0;background:rgba(12,17,32,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(6,minmax(0,1fr));z-index:5;padding-bottom:env(safe-area-inset-bottom)}
+nav button{border:0;background:none;color:var(--mut);padding:9px 1px 10px;font-size:10.5px;font-weight:700;min-height:62px;display:grid;justify-items:center;gap:3px}
 nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
 nav button.on{color:var(--ink)}nav button.on svg{stroke:var(--acc2)}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
@@ -100,6 +100,18 @@ nav button.on{color:var(--ink)}nav button.on svg{stroke:var(--acc2)}
 #alarm #a-k{font-size:13px;padding:5px 12px}
 #alarm .row{justify-content:center;margin-top:10px}
 @keyframes pulse{from{box-shadow:0 0 0 0 rgba(34,197,94,.6)}to{box-shadow:0 0 0 18px rgba(34,197,94,0)}}
+.btc{background:var(--s1);border:1px solid var(--line);border-radius:22px;padding:18px;margin-top:16px}
+.btc .hd{display:flex;align-items:center;gap:12px}
+.btc .coin{width:46px;height:46px;border-radius:50%;background:#f7931a;display:grid;place-items:center;color:#fff;font-size:26px;font-weight:800;flex:none}
+.btc .px{font-size:34px;font-weight:800;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.btc .dir{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:16px 0 4px}
+.btc .badge{font-size:22px;font-weight:800;padding:8px 16px;border-radius:14px}
+.btc .badge.up{background:rgba(34,197,94,.16)}.btc .badge.dn{background:rgba(244,63,94,.16)}.btc .badge.eq{background:var(--s2);color:var(--mut)}
+.btc .chg{font-size:17px;font-weight:700;font-variant-numeric:tabular-nums}
+.btc svg{width:100%;height:170px;display:block;margin-top:12px}
+.tf{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.tf div{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:10px;text-align:center;font-size:13px;color:var(--mut)}
+.tf b{display:block;font-size:16px;font-variant-numeric:tabular-nums}
 @media (prefers-reduced-motion:reduce){#alarm .box,.live.on i{animation:none}}
 </style>
 </head>
@@ -130,6 +142,19 @@ nav button.on{color:var(--ink)}nav button.on svg{stroke:var(--acc2)}
       <button class="chip" data-s="x">Memecoins DEX</button>
     </div>
     <div class="list" id="movers"></div>
+  </section>
+
+  <section id="v-btc" hidden>
+    <h2>Que fait le Bitcoin ?</h2>
+    <p class="sub">Choisis la durée : l'appli te dit si le Bitcoin monte ou descend depuis ce moment-là.</p>
+    <div class="chips pick" id="btc-w"></div>
+    <div class="btc">
+      <div class="hd"><div class="coin">₿</div><div><div style="color:var(--mut);font-size:14px;font-weight:700">Bitcoin · BTC</div><div class="px" id="btc-p">…</div></div></div>
+      <div class="dir"><span class="badge eq" id="btc-b">…</span><span class="chg" id="btc-c"></span></div>
+      <div class="sub" id="btc-x" style="margin:0"></div>
+      <svg id="btc-g" aria-label="Graphique du prix du Bitcoin"></svg>
+    </div>
+    <div class="tf" id="btc-tf"></div>
   </section>
 
   <section id="v-new" hidden>
@@ -224,6 +249,7 @@ nav button.on{color:var(--ink)}nav button.on svg{stroke:var(--acc2)}
 
 <nav id="nav">
   <button class="on" data-v="radar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg>Radar</button>
+  <button data-v="btc"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 7.5h3.5a2 2 0 0 1 0 4H9.5zM9.5 11.5h4a2 2 0 0 1 0 4h-4zM9.5 7.5v8M11 6v1.5M11 15.5V17"/></svg>Bitcoin</button>
   <button data-v="new"><svg viewBox="0 0 24 24"><path d="M12 3l2.4 5.2 5.6.6-4.2 3.8 1.2 5.6L12 15.4 7 18.2l1.2-5.6L4 8.8l5.6-.6z"/></svg>Nouveautés</button>
   <button data-v="fav"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>Mes cryptos</button>
   <button data-v="alerts"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>Alertes</button>
@@ -253,7 +279,7 @@ const LS = {
 };
 
 /* ---------- Réglages ---------- */
-const DEF = { rev: 3, flash: 2, pump: 5, win: 3, spike: 5, minBuy: 50000, minVol: 200000, dexPump: 25, dexMinLiq: 20000, dump: false, listing: true,
+const DEF = { btcWin: 5, rev: 3, flash: 2, pump: 5, win: 3, spike: 5, minBuy: 50000, minVol: 200000, dexPump: 25, dexMinLiq: 20000, dump: false, listing: true,
   ex_binance: true, ex_bybit: true, ex_okx: true, ex_mexc: true, ex_coinbase: true, ex_kraken: true, ex_kucoin: true, ex_gate: true, ex_bitget: true, ex_htx: true, ex_cdc: true, ex_bitvavo: true, ex_bitfinex: true, ex_bitstamp: true, every: 15, dex: true, sound: true, vibe: true, notif: true, wake: true };
 const saved = LS.get('set', {});
 let S = Object.assign({}, DEF, saved);
@@ -292,6 +318,74 @@ $('#alx').onclick = e => {
 $('#al-all').onclick = () => { AL_IDS().forEach(id => { S.al[id] = true; S[id === 'dex' ? 'dex' : 'ex_' + id] = true; }); saveAl(); if (running) tick(); };
 $('#al-none').onclick = () => { AL_IDS().forEach(id => S.al[id] = false); saveAl(); };
 document.addEventListener('click', e => { if (e.target.closest('#al-edit')) $('#nav [data-v=set]').click(); });
+
+/* ---------- Onglet Bitcoin ---------- */
+const BTCW = [1, 3, 5, 10, 15, 30, 60];
+let btcH = [], btcSrc = '', btcBinT = 0, btcSeeded = false;
+function feedBTC(id, p, now) {
+  if (!(p > 0)) return;
+  if (id === 'binance') btcBinT = now; else if (now - btcBinT < 15000) return;   // Binance en priorité, sinon une autre plateforme
+  const last = btcH[btcH.length - 1];
+  if (last && now - last[0] < 1000) { last[1] = p; } else btcH.push([now, p]);
+  while (btcH.length && now - btcH[0][0] > 65 * 60e3) btcH.shift();
+  btcSrc = id;
+}
+async function seedBTC() {                  // l'historique de la dernière heure, minute par minute
+  if (btcSeeded) return; btcSeeded = true;
+  try {
+    const k = await getJSON(['https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=62', 'https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=62']);
+    const old = k.map(c => [+c[6] + 1, +c[4]]).filter(q => !btcH.length || q[0] < btcH[0][0]);
+    btcH = [...old, ...btcH]; if (!btcSrc) btcSrc = 'binance';
+  } catch { btcSeeded = false; }
+}
+async function pollBTC() {
+  if (running && ST.binance.live) return;
+  try { const j = await getJSON(['https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT', 'https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT']); feedBTC('binance', +j.price, Date.now()); }
+  catch { try { const j = await getJSON(EX.kraken.urls); const r = EX.kraken.parse(j).find(x => x.b === 'BTC'); if (r) feedBTC('kraken', r.p, Date.now()); } catch {} }
+}
+function btcChange(min, now) {
+  if (btcH.length < 2) return null;
+  const last = btcH[btcH.length - 1]; let ref = at(btcH, min * 60e3, now);
+  const partial = !ref; if (!ref) ref = btcH[0];
+  if (ref === last) return null;
+  return { from: ref[1], to: last[1], pc: pct(last[1], ref[1]), d: last[1] - ref[1], partial, mins: Math.max(1, Math.round((now - ref[0]) / 60e3)) };
+}
+const usd = n => (n < 0 ? '-' : '+') + Math.abs(n).toLocaleString('fr-FR', { maximumFractionDigits: 0 }) + ' $';
+function renderBTC() {
+  const now = Date.now(), w = S.btcWin;
+  $('#btc-w').innerHTML = BTCW.map(m => `<button class="chip ${m === w ? 'on' : ''}" data-bw="${m}">${m < 60 ? m + ' min' : '1 h'}</button>`).join('');
+  const last = btcH[btcH.length - 1];
+  $('#btc-p').textContent = last ? price(last[1]) : '…';
+  const c = btcChange(w, now);
+  if (!c) { $('#btc-b').className = 'badge eq'; $('#btc-b').textContent = last ? 'Patiente…' : 'Chargement…'; $('#btc-c').textContent = ''; $('#btc-x').textContent = 'Il faut quelques secondes de données.'; }
+  else {
+    const k = Math.abs(c.pc) < 0.05 ? 'eq' : c.pc > 0 ? 'up' : 'dn';
+    $('#btc-b').className = 'badge ' + k; $('#btc-b').textContent = k === 'up' ? '▲ Monte' : k === 'dn' ? '▼ Descend' : '● Stable';
+    $('#btc-c').innerHTML = `<span class="${c.pc >= 0 ? 'up' : 'dn'}">${c.pc >= 0 ? '+' : ''}${c.pc.toFixed(2)} % (${usd(c.d)})</span>`;
+    $('#btc-x').textContent = `${c.partial ? `Depuis ${c.mins} min seulement (pas encore ${w} min de données)` : `En ${w} min`} : de ${price(c.from)} à ${price(c.to)}. Prix de ${EX[btcSrc] ? EX[btcSrc].n : 'Binance'}, mis à jour ${btcSrc === 'binance' && running && ST.binance.live ? 'chaque seconde' : 'toutes les 3 secondes'}.`;
+  }
+  drawBTC(now, w);
+  $('#btc-tf').innerHTML = [1, 5, 15, 60].map(m => { const q = btcChange(m, now); return `<div>${m < 60 ? m + ' min' : '1 h'}<b class="${q && q.pc < 0 ? 'dn' : 'up'}">${q ? (q.pc >= 0 ? '+' : '') + q.pc.toFixed(2) + ' %' : '…'}</b></div>`; }).join('');
+}
+function drawBTC(now, w) {
+  const g = $('#btc-g'), W = g.clientWidth || 320, H = 170;
+  const pts = btcH.filter(q => now - q[0] <= w * 60e3 + 60e3);
+  if (pts.length < 2) { g.innerHTML = ''; return; }
+  const t0 = pts[0][0], t1 = pts[pts.length - 1][0], ps = pts.map(q => q[1]);
+  let lo = Math.min(...ps), hi = Math.max(...ps); if (hi - lo < hi * 0.0005) { const m = (hi + lo) / 2; lo = m * 0.99975; hi = m * 1.00025; }
+  const X = t => 4 + (W - 8) * (t - t0) / Math.max(1, t1 - t0), Y = p => 10 + (H - 20) * (1 - (p - lo) / (hi - lo));
+  const d = pts.map((q, i) => (i ? 'L' : 'M') + X(q[0]).toFixed(1) + ' ' + Y(q[1]).toFixed(1)).join(' ');
+  const up = ps[ps.length - 1] >= ps[0], col = up ? '#22c55e' : '#f43f5e';
+  g.setAttribute('viewBox', `0 0 ${W} ${H}`);
+  g.innerHTML = `<defs><linearGradient id="bg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${col}" stop-opacity=".28"/><stop offset="1" stop-color="${col}" stop-opacity="0"/></linearGradient></defs>
+    <line x1="0" x2="${W}" y1="${Y(ps[0]).toFixed(1)}" y2="${Y(ps[0]).toFixed(1)}" stroke="#8c96b3" stroke-dasharray="4 5" stroke-width="1"/>
+    <path d="${d} L${X(t1).toFixed(1)} ${H} L${X(t0).toFixed(1)} ${H} Z" fill="url(#bg1)"/>
+    <path d="${d}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+    <circle cx="${X(t1).toFixed(1)}" cy="${Y(ps[ps.length - 1]).toFixed(1)}" r="4.5" fill="${col}"/>`;
+}
+$('#btc-w').onclick = e => { const b = e.target.closest('[data-bw]'); if (!b) return; S.btcWin = +b.dataset.bw; LS.set('set', S); renderBTC(); };
+setInterval(() => { if (!$('#v-btc').hidden && document.visibilityState === 'visible') { pollBTC(); renderBTC(); } }, 3000);
+$('#nav').addEventListener('click', e => { const b = e.target.closest('[data-v=btc]'); if (b) { seedBTC().then(() => { pollBTC(); renderBTC(); }); } });
 
 /* ---------- Mes plateformes (où j'ai un compte) ---------- */
 S.mine = Array.isArray(S.mine) ? S.mine : [];
@@ -490,6 +584,7 @@ function ingest(id, rows, now) {
     if (!st.known.has(r.b)) { st.known.add(r.b); added = true; if (!first) newListing(id, r); }
     let x = st.m.get(r.b); if (!x) { x = { b: r.b, h: [] }; st.m.set(r.b, x); }
     x.p = r.p; if (r.v != null) x.v = r.v; if (r.d != null) x.d = r.d;
+    if (r.b === 'BTC') feedBTC(id, r.p, now);
     const h = x.h, last = h[h.length - 1];
     if (!last || now - last[0] >= STEP) h.push([now, r.p, x.v, r.p]); else { last[1] = r.p; last[2] = x.v; last[3] = Math.min(last[3], r.p); }
     while (h.length && now - h[0][0] > (S.win + 1) * 60e3) h.shift();
@@ -740,7 +835,7 @@ function renderHist() {
     : `<div class="empty">Aucune alerte pour l'instant.</div>`;
 }
 $('#clear').onclick = () => { hist = []; LS.set('alerts', hist); renderHist(); };
-function render() { renderSrc(); const v = $('main section:not([hidden])').id; if (v === 'v-radar') renderMovers(); if (v === 'v-new') renderNew(); if (v === 'v-alerts') renderHist(); if (v === 'v-fav') updateFav(); }
+function render() { renderSrc(); const v = $('main section:not([hidden])').id; if (v === 'v-radar') renderMovers(); if (v === 'v-new') renderNew(); if (v === 'v-alerts') renderHist(); if (v === 'v-fav') updateFav(); if (v === 'v-btc') renderBTC(); }
 $('#nav').onclick = e => {
   const b = e.target.closest('button'); if (!b) return;
   $$('#nav button').forEach(x => x.classList.toggle('on', x === b));
