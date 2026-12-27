@@ -321,27 +321,50 @@ document.addEventListener('click', e => { if (e.target.closest('#al-edit')) $('#
 
 /* ---------- Onglet Bitcoin ---------- */
 const BTCW = [1, 3, 5, 10, 15, 30, 60];
-let btcH = [], btcSrc = '', btcBinT = 0, btcSeeded = false;
+let btcH = [], btcSrc = '', btcKrT = 0, btcSeeded = false, btcScale = false, btcSock = null;
 function feedBTC(id, p, now) {
   if (!(p > 0)) return;
-  if (id === 'binance') btcBinT = now; else if (now - btcBinT < 15000) return;   // Binance en priorité, sinon une autre plateforme
+  if (id === 'kraken') {                                   // Kraken en priorité, sinon une autre plateforme
+    if (btcScale && btcH.length) { const r = p / btcH[btcH.length - 1][1]; btcH.forEach(q => q[1] *= r); }  // historique Binance remis au prix Kraken
+    btcScale = false; btcKrT = now;
+  } else if (now - btcKrT < 15000) return;
   const last = btcH[btcH.length - 1];
   if (last && now - last[0] < 1000) { last[1] = p; } else btcH.push([now, p]);
   while (btcH.length && now - btcH[0][0] > 65 * 60e3) btcH.shift();
   btcSrc = id;
 }
-async function seedBTC() {                  // l'historique de la dernière heure, minute par minute
+async function seedBTC() {                  // l'historique de la dernière heure, minute par minute (Kraken, sinon Binance)
   if (btcSeeded) return; btcSeeded = true;
+  const add = rows => { const old = rows.filter(q => !btcH.length || q[0] < btcH[0][0]); btcH = [...old, ...btcH]; };
   try {
-    const k = await getJSON(['https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=62', 'https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=62']);
-    const old = k.map(c => [+c[6] + 1, +c[4]]).filter(q => !btcH.length || q[0] < btcH[0][0]);
-    btcH = [...old, ...btcH]; if (!btcSrc) btcSrc = 'binance';
-  } catch { btcSeeded = false; }
+    const j = await getJSON(['https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1']);
+    const k = Object.values(j.result).find(Array.isArray).slice(-62);
+    add(k.map(c => [(+c[0] + 60) * 1000, +c[4]]));
+  } catch {
+    try {
+      const k = await getJSON(['https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=62', 'https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=1m&limit=62']);
+      add(k.map(c => [+c[6] + 1, +c[4]])); if (!btcKrT) btcScale = true;
+    } catch { btcSeeded = false; }
+  }
+}
+const krPx = new Map();                        // prix Kraken en direct pour le Bitcoin et Mes cryptos
+const krSyms = () => [...new Set(['BTC', ...FAV.map(f => f.b)])].map(b => b + '/USD');
+function krSub() { if (btcSock && btcSock.readyState === 1) btcSock.send(JSON.stringify({ method: 'subscribe', params: { channel: 'ticker', symbol: krSyms() } })); }
+function openBtcSock() {
+  if (btcSock) return;
+  try { btcSock = new WebSocket('wss://ws.kraken.com/v2'); } catch { btcSock = null; return; }
+  const ws = btcSock; let ping = null;
+  ws.onopen = () => { krSub(); ping = setInterval(() => { try { ws.send('{"method":"ping"}'); } catch {} }, 20000); };
+  ws.onmessage = e => { let d; try { d = JSON.parse(e.data); } catch { return; } if (d.channel === 'ticker' && d.data) d.data.forEach(x => { const b = String(x.symbol).split('/')[0], now = Date.now();
+    krPx.set(b, { p: +x.last, d: +x.change_pct, t: now }); if (b === 'BTC') feedBTC('kraken', +x.last, now); }); };
+  ws.onclose = () => { clearInterval(ping); if (btcSock === ws) btcSock = null; };
+  ws.onerror = () => { try { ws.close(); } catch {} };
 }
 async function pollBTC() {
-  if (running && ST.binance.live) return;
-  try { const j = await getJSON(['https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT', 'https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT']); feedBTC('binance', +j.price, Date.now()); }
-  catch { try { const j = await getJSON(EX.kraken.urls); const r = EX.kraken.parse(j).find(x => x.b === 'BTC'); if (r) feedBTC('kraken', r.p, Date.now()); } catch {} }
+  openBtcSock();
+  if (Date.now() - btcKrT < 15000) return;   // Kraken répond : rien d'autre à faire
+  try { const j = await getJSON(EX.kraken.urls); const r = EX.kraken.parse(j).find(x => x.b === 'BTC'); if (r) { feedBTC('kraken', r.p, Date.now()); return; } } catch {}
+  try { const j = await getJSON(['https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT', 'https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT']); feedBTC('binance', +j.price, Date.now()); } catch {}
 }
 function btcChange(min, now) {
   if (btcH.length < 2) return null;
@@ -362,7 +385,7 @@ function renderBTC() {
     const k = Math.abs(c.pc) < 0.05 ? 'eq' : c.pc > 0 ? 'up' : 'dn';
     $('#btc-b').className = 'badge ' + k; $('#btc-b').textContent = k === 'up' ? '▲ Monte' : k === 'dn' ? '▼ Descend' : '● Stable';
     $('#btc-c').innerHTML = `<span class="${c.pc >= 0 ? 'up' : 'dn'}">${c.pc >= 0 ? '+' : ''}${c.pc.toFixed(2)} % (${usd(c.d)})</span>`;
-    $('#btc-x').textContent = `${c.partial ? `Depuis ${c.mins} min seulement (pas encore ${w} min de données)` : `En ${w} min`} : de ${price(c.from)} à ${price(c.to)}. Prix de ${EX[btcSrc] ? EX[btcSrc].n : 'Binance'}, mis à jour ${btcSrc === 'binance' && running && ST.binance.live ? 'chaque seconde' : 'toutes les 3 secondes'}.`;
+    $('#btc-x').textContent = `${c.partial ? `Depuis ${c.mins} min seulement (pas encore ${w} min de données)` : `En ${w} min`} : de ${price(c.from)} à ${price(c.to)}. ${btcSrc === 'kraken' && Date.now() - btcKrT < 15000 ? 'Prix de Kraken, en direct.' : `Kraken ne répond pas : prix de ${EX[btcSrc] ? EX[btcSrc].n : 'Binance'} en attendant.`}`;
   }
   drawBTC(now, w);
   $('#btc-tf').innerHTML = [1, 5, 15, 60].map(m => { const q = btcChange(m, now); return `<div>${m < 60 ? m + ' min' : '1 h'}<b class="${q && q.pc < 0 ? 'dn' : 'up'}">${q ? (q.pc >= 0 ? '+' : '') + q.pc.toFixed(2) + ' %' : '…'}</b></div>`; }).join('');
@@ -463,10 +486,10 @@ setInterval(() => {
 const FAVK = new Set(['fup', 'fdown', 'above', 'below']);
 let FAV = LS.get('fav', [{ b: 'BTC', up: 3, down: '', above: '', below: '' }, { b: 'ZEC', up: 3, down: '', above: '', below: '' }]);
 let FAVSET = new Set(FAV.map(f => f.b));
-const saveFav = () => { LS.set('fav', FAV); FAVSET = new Set(FAV.map(f => f.b)); };
+const saveFav = () => { LS.set('fav', FAV); FAVSET = new Set(FAV.map(f => f.b)); krSub(); };
 function favSrc(b) {                       // la plateforme qui donne le prix : d'abord une plateforme choisie pour l'alarme
   const ids = Object.keys(EX).filter(id => S['ex_' + id] && ST[id].m.has(b));
-  return ids.find(alOn) || ids[0];
+  return ids.includes('kraken') ? 'kraken' : ids.find(alOn) || ids[0];   // Kraken d'abord
 }
 function checkFav(id, x) {
   const f = FAV.find(q => q.b === x.b); if (!f) return;
@@ -498,9 +521,11 @@ function updateFav() {
     const f = FAV[+el.dataset.i]; if (!f) return; const id = favSrc(f.b), x = id && ST[id].m.get(f.b);
     const where = Object.keys(EX).filter(k => ST[k].m.has(f.b)).map(k => EX[k].n);
     el.querySelector('[data-k=buy]').innerHTML = buyLinks(f.b, id).map((l, j) => `<a class="btn ${j ? 'alt' : ''}" href="${esc(l.url)}" target="_blank" rel="noopener">Acheter sur ${esc(EX[l.id].n)}</a>`).join('');
-    el.querySelector('[data-k=p]').textContent = x ? price(x.p, EX[id].u) : '';
-    el.querySelector('[data-k=ch]').innerHTML = x ? `<span>1 min ${sign(x.m)}</span><span>${S.win} min ${sign(x.w)}</span><span>24 h ${sign(x.d)}</span><span>prix de ${esc(EX[id].n)}${where.length > 1 ? ', aussi sur ' + esc(where.filter(n => n !== EX[id].n).join(', ')) : ''}</span>`
-      : running ? 'Recherche du prix… Vérifie le nom (ex. BTC, ETH).' : 'Démarre la surveillance pour voir le prix en direct.';
+    const k = krPx.get(f.b), kOk = k && Date.now() - k.t < 120e3;
+    el.querySelector('[data-k=p]').textContent = id === 'kraken' && x ? price(x.p) : kOk ? price(k.p) : x ? price(x.p, EX[id].u) : '';
+    el.querySelector('[data-k=ch]').innerHTML = !(id === 'kraken' && x) && kOk ? `<span>24 h ${sign(k.d)}</span><span>prix de Kraken, en direct${running ? '' : ' · démarre la surveillance pour les variations sur 1 et ' + S.win + ' min'}</span>`
+      : x ? `<span>1 min ${sign(x.m)}</span><span>${S.win} min ${sign(x.w)}</span><span>24 h ${sign(x.d)}</span><span>prix de ${esc(EX[id].n)}${where.length > 1 ? ', aussi sur ' + esc(where.filter(n => n !== EX[id].n).join(', ')) : ''}</span>`
+      : 'Recherche du prix… Vérifie le nom (ex. BTC, ETH).';
   });
 }
 $('#f-add').addEventListener('submit', e => {
@@ -843,6 +868,7 @@ $('#nav').onclick = e => {
   scrollTo(0, 0); render();
 };
 setInterval(renderSrc, 30000);
+openBtcSock(); setInterval(openBtcSock, 10000);
 renderMine(); renderAl(); renderPre(); renderFavList(); renderSort(); renderGo(); render();
 }
 </script>
