@@ -177,7 +177,7 @@ nav button.on{color:var(--ink)}nav button.on svg{stroke:var(--acc2)}
     </div>
     <div class="chips pick" id="fd-w"></div>
     <div class="note" id="fd-note"></div>
-    <form class="add" id="fd-add"><input id="fd-sym" placeholder="Ajouter (ex. ADA, DOGE)" autocomplete="off" aria-label="Crypto Funded à ajouter"><button class="btn" type="submit">Ajouter</button></form>
+    <form class="add" id="fd-add"><input id="fd-sym" placeholder="Une ou plusieurs : ADA DOGE AVAX" autocomplete="off" aria-label="Crypto Funded à ajouter"><button class="btn" type="submit">Ajouter</button></form>
     <div id="fd-list" style="margin-top:14px"></div>
     <p class="sub" style="margin-top:6px">Kraken ne publie pas la liste complète : elle est dans ton appli Kraken, onglet Funded. Ajoute ou retire des cryptos pour que la liste corresponde à la tienne. L'effet de levier (×10, ×5) vient des chiffres publiés par Kraken et peut changer. Pour NVIDIA, le prix affiché est celui de l'action NVIDIA tokenisée sur Kraken (NVDAx), très proche de celui de Funded.</p>
   </section>
@@ -348,7 +348,9 @@ $('#al-none').onclick = () => { AL_IDS().forEach(id => S.al[id] = false); saveAl
 document.addEventListener('click', e => { if (e.target.closest('#al-edit')) $(S.fdOnly ? '#nav [data-v=fd]' : '#nav [data-v=set]').click(); });
 
 /* ---------- Onglet Bitcoin ---------- */
-const BTCW = [1, 3, 5, 10, 15, 30, 60];
+const BTCW = [10, 30, 60, 180, 300, 600, 900, 1800, 3600];   // en secondes
+const dur = min => { const sec = Math.round(min * 60); return sec < 60 ? sec + ' s' : sec % 60 ? Math.floor(sec / 60) + ' min ' + (sec % 60) + ' s' : sec === 3600 ? '1 h' : sec / 60 + ' min'; };
+const secInput = (id, min) => `<label class="chip" style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px">Sur mesure <input id="${id}" type="number" inputmode="numeric" min="5" max="3600" step="1" value="${Math.round(min * 60)}" style="width:72px;font:inherit;font-size:16px;font-weight:700;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 6px"> s</label>`;
 let btcH = [], btcSrc = '', btcKrT = 0, btcStart = Date.now(), btcSeeded = false, btcScale = false, btcSock = null;
 function feedBTC(id, p, now) {
   if (!(p > 0)) return;
@@ -400,12 +402,12 @@ function btcChange(min, now) {
   const last = btcH[btcH.length - 1]; let ref = at(btcH, min * 60e3, now);
   const partial = !ref; if (!ref) ref = btcH[0];
   if (ref === last) return null;
-  return { from: ref[1], to: last[1], pc: pct(last[1], ref[1]), d: last[1] - ref[1], partial, mins: Math.max(1, Math.round((now - ref[0]) / 60e3)) };
+  return { from: ref[1], to: last[1], pc: pct(last[1], ref[1]), d: last[1] - ref[1], partial, mins: (now - ref[0]) / 60e3 };
 }
 const usd = n => (n < 0 ? '-' : '+') + Math.abs(n).toLocaleString('fr-FR', { maximumFractionDigits: 0 }) + ' $';
 function renderBTC() {
   const now = Date.now(), w = S.btcWin;
-  $('#btc-w').innerHTML = BTCW.map(m => `<button class="chip ${m === w ? 'on' : ''}" data-bw="${m}">${m < 60 ? m + ' min' : '1 h'}</button>`).join('');
+  if (document.activeElement?.id !== 'btc-sec') $('#btc-w').innerHTML = BTCW.map(sec => `<button class="chip ${Math.round(w * 60) === sec ? 'on' : ''}" data-bw="${sec}">${dur(sec / 60)}</button>`).join('') + secInput('btc-sec', w);
   const last = btcH[btcH.length - 1];
   $('#btc-p').textContent = last ? price(last[1]) : '…';
   const c = btcChange(w, now);
@@ -414,7 +416,7 @@ function renderBTC() {
     const k = Math.abs(c.pc) < 0.05 ? 'eq' : c.pc > 0 ? 'up' : 'dn';
     $('#btc-b').className = 'badge ' + k; $('#btc-b').textContent = k === 'up' ? '▲ Monte' : k === 'dn' ? '▼ Descend' : '● Stable';
     $('#btc-c').innerHTML = `<span class="${c.pc >= 0 ? 'up' : 'dn'}">${c.pc >= 0 ? '+' : ''}${c.pc.toFixed(2)} % (${usd(c.d)})</span>`;
-    $('#btc-x').textContent = `${c.partial ? `Depuis ${c.mins} min seulement (pas encore ${w} min de données)` : `En ${w} min`} : de ${price(c.from)} à ${price(c.to)}. ${btcSrc === 'kraken' && Date.now() - btcKrT < 15000 ? 'Prix de Kraken, en direct.' : `Kraken ne répond pas : prix de ${EX[btcSrc] ? EX[btcSrc].n : 'Binance'} en attendant.`}`;
+    $('#btc-x').textContent = `${c.partial ? `Depuis ${dur(c.mins)} seulement (pas encore ${dur(w)} de données)` : `En ${dur(w)}`} : de ${price(c.from)} à ${price(c.to)}. ${btcSrc === 'kraken' && Date.now() - btcKrT < 15000 ? 'Prix de Kraken, en direct.' : `Kraken ne répond pas : prix de ${EX[btcSrc] ? EX[btcSrc].n : 'Binance'} en attendant.`}`;
   }
   drawBTC(now, w);
   $('#btc-tf').innerHTML = [1, 5, 15, 60].map(m => { const q = btcChange(m, now); return `<div>${m < 60 ? m + ' min' : '1 h'}<b class="${q && q.pc < 0 ? 'dn' : 'up'}">${q ? (q.pc >= 0 ? '+' : '') + q.pc.toFixed(2) + ' %' : '…'}</b></div>`; }).join('');
@@ -435,7 +437,8 @@ function drawBTC(now, w) {
     <path d="${d}" fill="none" stroke="${col}" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
     <circle cx="${X(t1).toFixed(1)}" cy="${Y(ps[ps.length - 1]).toFixed(1)}" r="4.5" fill="${col}"/>`;
 }
-$('#btc-w').onclick = e => { const b = e.target.closest('[data-bw]'); if (!b) return; S.btcWin = +b.dataset.bw; LS.set('set', S); renderBTC(); };
+$('#btc-w').onclick = e => { const b = e.target.closest('[data-bw]'); if (!b) return; S.btcWin = +b.dataset.bw / 60; LS.set('set', S); renderBTC(); };
+$('#btc-w').addEventListener('change', e => { if (e.target.id !== 'btc-sec') return; S.btcWin = Math.min(3600, Math.max(5, +e.target.value || 300)) / 60; LS.set('set', S); e.target.blur(); renderBTC(); });
 setInterval(() => { if (!$('#v-btc').hidden && document.visibilityState === 'visible') { pollBTC(); renderBTC(); } }, 3000);
 $('#nav').addEventListener('click', e => { const b = e.target.closest('[data-v=btc]'); if (b) { seedBTC().then(() => { pollBTC(); renderBTC(); }); } });
 
@@ -443,8 +446,8 @@ $('#nav').addEventListener('click', e => { const b = e.target.closest('[data-v=b
 const FDK = new Set(['fdl', 'fds', 'fdr']);
 const FDX = { BTC: 10, ETH: 5, SOL: 5, XRP: 5, NVDA: 10 };
 const KRSYM = { NVDA: 'NVDAx/USD' }, KRREV = { 'NVDAx': 'NVDA' };   // NVIDIA : prix de l'action tokenisée sur Kraken
-const FDNAME = { NVDA: 'NVIDIA', UNI: 'Uniswap', ZEC: 'Zcash', LDO: 'Lido', TAO: 'Bittensor', HYPE: 'Hyperliquid', BCH: 'Bitcoin Cash', LTC: 'Litecoin', FARTCOIN: 'Fartcoin', PENGU: 'Pudgy Penguins', BTC: 'Bitcoin', ETH: 'Ethereum', SOL: 'Solana', XRP: 'XRP' };              // effet de levier maximum publié par Kraken (16/12/2026)
-let FD = LS.get('fd', ['BTC', 'ETH', 'SOL', 'XRP', 'TAO', 'UNI', 'ZEC', 'NVDA', 'LDO', 'HYPE', 'BCH', 'LTC', 'FARTCOIN', 'PENGU'].map(b => ({ b })));
+const FDNAME = { NVDA: 'NVIDIA', UNI: 'Uniswap', ZEC: 'Zcash', LDO: 'Lido', TAO: 'Bittensor', HYPE: 'Hyperliquid', BCH: 'Bitcoin Cash', LTC: 'Litecoin', FARTCOIN: 'Fartcoin', PENGU: 'Pudgy Penguins', PEPE: 'Pepe', BTC: 'Bitcoin', ETH: 'Ethereum', SOL: 'Solana', XRP: 'XRP' };              // effet de levier maximum publié par Kraken (16/12/2026)
+let FD = LS.get('fd', ['BTC', 'ETH', 'SOL', 'XRP', 'TAO', 'UNI', 'ZEC', 'NVDA', 'LDO', 'HYPE', 'BCH', 'LTC', 'FARTCOIN', 'PENGU', 'PEPE'].map(b => ({ b })));
 const fdH = new Map();
 const saveFD = () => { LS.set('fd', FD.map(f => ({ b: f.b }))); krSub(); renderAl(); };
 function feedFD(b, p, now) {
@@ -458,8 +461,8 @@ function feedFD(b, p, now) {
 function fdChange(h, min, now) {
   if (!h || h.length < 2) return null;
   const last = h[h.length - 1]; let ref = at(h, min * 60e3, now); const partial = !ref; if (!ref) ref = h[0];
-  if (now - ref[0] < 45e3) return null;                    // au moins 45 secondes de données
-  return { pc: pct(last[1], ref[1]), partial, mins: Math.max(1, Math.round((now - ref[0]) / 60e3)) };
+  if (now - ref[0] < Math.min(45e3, min * 60e3 * 0.8)) return null;   // assez de données pour la durée choisie
+  return { pc: pct(last[1], ref[1]), partial, mins: (now - ref[0]) / 60e3 };
 }
 const fdSt = new Map();                                    // sommet ou creux après une alerte, pour le retournement
 function checkFD(b, h, now) {
@@ -471,8 +474,8 @@ function checkFD(b, h, now) {
     else if (st.dir > 0) { st.x = Math.max(st.x, p); const f = pct(p, st.x); if (S.fdRev > 0 && f <= -S.fdRev) { fdSt.delete(b); return fire('fdr', 'kraken', r, `${f.toFixed(2)} %`, `${b} redescend depuis son sommet à ${price(st.x)} : la hausse se retourne. À surveiller pour une position « Baisse » ou pour sortir.`, true); } }
     else { st.x = Math.min(st.x, p); const f = pct(p, st.x); if (S.fdRev > 0 && f >= S.fdRev) { fdSt.delete(b); return fire('fdr', 'kraken', r, `+${f.toFixed(2)} %`, `${b} remonte depuis son creux à ${price(st.x)} : la baisse se retourne. À surveiller pour une position « Hausse » ou pour sortir.`, true); } }
   }
-  if (c.pc >= S.fdUp) { if (fire('fdl', 'kraken', r, `+${c.pc.toFixed(2)} %`, `en ${c.partial ? c.mins : S.fdWin} min sur Kraken : mouvement de hausse.`)) fdSt.set(b, { dir: 1, x: p, t: now }); }
-  else if (c.pc <= -S.fdDown) { if (fire('fds', 'kraken', r, `${c.pc.toFixed(2)} %`, `en ${c.partial ? c.mins : S.fdWin} min sur Kraken : mouvement de baisse.`)) fdSt.set(b, { dir: -1, x: p, t: now }); }
+  if (c.pc >= S.fdUp) { if (fire('fdl', 'kraken', r, `+${c.pc.toFixed(2)} %`, `en ${dur(c.partial ? c.mins : S.fdWin)} sur Kraken : mouvement de hausse.`)) fdSt.set(b, { dir: 1, x: p, t: now }); }
+  else if (c.pc <= -S.fdDown) { if (fire('fds', 'kraken', r, `${c.pc.toFixed(2)} %`, `en ${dur(c.partial ? c.mins : S.fdWin)} sur Kraken : mouvement de baisse.`)) fdSt.set(b, { dir: -1, x: p, t: now }); }
 }
 function spark(h, now, min, W) {
   const pts = (h || []).filter(q => now - q[0] <= min * 60e3 + 30e3); if (pts.length < 2) return '';
@@ -483,7 +486,7 @@ function spark(h, now, min, W) {
 }
 function renderFD() {
   const now = Date.now(), w = S.fdWin;
-  $('#fd-w').innerHTML = [1, 3, 5, 10, 15].map(m => `<button class="chip ${m === w ? 'on' : ''}" data-fw="${m}">${m} min</button>`).join('');
+  if (document.activeElement?.id !== 'fd-sec') $('#fd-w').innerHTML = [10, 30, 60, 180, 300, 600, 900].map(sec => `<button class="chip ${Math.round(w * 60) === sec ? 'on' : ''}" data-fw="${sec}">${dur(sec / 60)}</button>`).join('') + secInput('fd-sec', w);
   $('#fd-note').innerHTML = (S.fdOnly ? '<b>Surveillance exclusive activée :</b> seules ces cryptos font sonner l\'alarme. ' : '') +
     (running ? 'Les prix viennent de Kraken, en direct.' : '<b>Touche « Démarrer la surveillance »</b> en haut pour que l\'alarme puisse sonner. Les prix s\'affichent déjà.');
   const rows = FD.map(f => { const h = fdH.get(f.b), k = krPx.get(f.b), c = fdChange(h, w, now); return { f, h, k, c, m1: fdChange(h, 1, now) }; })
@@ -493,13 +496,16 @@ function renderFD() {
     const kind = !c ? 'eq' : Math.abs(c.pc) < 0.05 ? 'eq' : c.pc > 0 ? 'up' : 'dn';
     const lab = !c ? (k ? 'Patiente…' : 'Connexion…') : kind === 'up' ? '▲ Monte' : kind === 'dn' ? '▼ Descend' : '● Stable';
     return `<div class="fdc">${avatar(esc(f.b))}<div><span class="nm">${esc(f.b)}</span>${FDNAME[f.b] ? `<span style="color:var(--mut);font-size:13px;margin-inline-start:6px">${FDNAME[f.b]}</span>` : ''}${FDX[f.b] ? `<span class="x">jusqu'à ×${FDX[f.b]}</span>` : ''}</div><div class="pr">${k ? price(k.p) : '…'}</div>
-      <div class="ln"><span class="badge ${kind}">${lab}</span>${c ? `<span>${c.partial ? c.mins : w} min ${sign(c.pc)}</span>` : ''}${m1 ? `<span>1 min ${sign(m1.pc)}</span>` : ''}${k ? `<span>24 h ${sign(k.d)}</span>` : ''}</div>
+      <div class="ln"><span class="badge ${kind}">${lab}</span>${c ? `<span>${dur(c.partial ? c.mins : w)} ${sign(c.pc)}</span>` : ''}${m1 ? `<span>1 min ${sign(m1.pc)}</span>` : ''}${k ? `<span>24 h ${sign(k.d)}</span>` : ''}</div>
       <svg viewBox="0 0 ${W} 56" preserveAspectRatio="none">${spark(h, now, w, W)}</svg>
       <button class="rmx" data-fdrm="${esc(f.b)}">Retirer ${esc(f.b)}</button></div>`; }).join('')
     : '<div class="empty">Ajoute les cryptos de ton onglet Funded.</div>';
 }
-$('#fd-w').onclick = e => { const b = e.target.closest('[data-fw]'); if (!b) return; S.fdWin = +b.dataset.fw; LS.set('set', S); renderFD(); };
-$('#fd-add').addEventListener('submit', e => { e.preventDefault(); const b = $('#fd-sym').value.trim().toUpperCase().replace(/[^A-Z0-9]/g, ''); if (b && !FD.some(f => f.b === b)) { FD.push({ b }); saveFD(); } $('#fd-sym').value = ''; renderFD(); });
+$('#fd-w').onclick = e => { const b = e.target.closest('[data-fw]'); if (!b) return; S.fdWin = +b.dataset.fw / 60; LS.set('set', S); renderFD(); };
+$('#fd-w').addEventListener('change', e => { if (e.target.id !== 'fd-sec') return; e.stopPropagation(); S.fdWin = Math.min(3600, Math.max(5, +e.target.value || 300)) / 60; LS.set('set', S); e.target.blur(); renderFD(); });
+$('#fd-add').addEventListener('submit', e => { e.preventDefault();
+  const names = $('#fd-sym').value.toUpperCase().split(/[\s,;+]+/).map(x => x.replace(/[^A-Z0-9]/g, '')).filter(Boolean);
+  names.forEach(b => { if (!FD.some(f => f.b === b)) FD.push({ b }); }); if (names.length) saveFD(); $('#fd-sym').value = ''; renderFD(); });
 $('#fd-list').addEventListener('click', e => { const b = e.target.closest('[data-fdrm]'); if (!b) return; FD = FD.filter(f => f.b !== b.dataset.fdrm); fdH.delete(b.dataset.fdrm); saveFD(); renderFD(); });
 $('#v-fd').addEventListener('change', e => { const t = e.target; if (!(t.id in DEF)) return; S[t.id] = t.type === 'checkbox' ? t.checked : Math.max(0, +t.value || 0); LS.set('set', S); renderFD(); renderAl(); });
 setInterval(() => { if (!$('#v-fd').hidden && document.visibilityState === 'visible') renderFD(); }, 2000);
