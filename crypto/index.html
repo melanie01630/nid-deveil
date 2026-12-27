@@ -6,6 +6,7 @@
 <title>Radar Crypto</title>
 <meta name="description" content="Radar Crypto surveille en direct 14 plateformes (Binance, Coinbase, Kraken, Bybit, OKX, KuCoin…) et les memecoins des DEX : nouveaux listings, fortes hausses soudaines et gros achats, avec une alarme qui fait sonner le téléphone.">
 <meta name="theme-color" content="#090d18">
+<meta name="color-scheme" content="dark">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -349,6 +350,7 @@ document.addEventListener('click', e => { if (e.target.closest('#al-edit')) $(S.
 
 /* ---------- Onglet Bitcoin ---------- */
 const BTCW = [1, 3, 5, 10, 30, 60, 180, 300, 600, 900, 1800, 3600];   // en secondes
+const calm = min => { const sec = min * 60; return sec <= 5 ? 0.002 : sec <= 30 ? 0.005 : sec < 300 ? 0.02 : 0.05; };   // en dessous : « Stable »
 const dur = min => { const sec = Math.round(min * 60); return sec < 60 ? sec + ' s' : sec % 60 ? Math.floor(sec / 60) + ' min ' + (sec % 60) + ' s' : sec === 3600 ? '1 h' : sec / 60 + ' min'; };
 const secInput = (id, min) => `<label class="chip" style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px">Sur mesure <input id="${id}" type="number" inputmode="numeric" min="1" max="3600" step="1" value="${Math.round(min * 60)}" style="width:72px;font:inherit;font-size:16px;font-weight:700;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 6px"> s</label>`;
 let btcH = [], btcSrc = '', btcKrT = 0, btcStart = Date.now(), btcSeeded = false, btcScale = false, btcSock = null;
@@ -359,13 +361,13 @@ function feedBTC(id, p, now) {
     btcScale = false; btcKrT = now;
   } else if (now - btcKrT < 15000) return;
   const last = btcH[btcH.length - 1];
-  if (last && now - last[0] < 1000) { last[1] = p; } else btcH.push([now, p]);
+  if (last && now - last[0] < 250) { last[1] = p; } else btcH.push([now, p]);
   while (btcH.length && now - btcH[0][0] > 65 * 60e3) btcH.shift();
   btcSrc = id;
 }
 async function seedBTC() {                  // l'historique de la dernière heure, minute par minute (Kraken, sinon Binance)
   if (btcSeeded) return; btcSeeded = true;
-  const add = rows => { const old = rows.filter(q => !btcH.length || q[0] < btcH[0][0]); btcH = [...old, ...btcH]; };
+  const add = rows => { const lim = Date.now() - 1000, old = rows.filter(q => q[0] <= lim && (!btcH.length || q[0] < btcH[0][0])); btcH = [...old, ...btcH]; };
   try {
     const j = await getJSON(['https://api.kraken.com/0/public/OHLC?pair=XBTUSD&interval=1']);
     const k = Object.values(j.result).find(Array.isArray).slice(-62);
@@ -379,14 +381,15 @@ async function seedBTC() {                  // l'historique de la dernière heur
 }
 const krPx = new Map();                        // prix Kraken en direct pour le Bitcoin et Mes cryptos
 const krSyms = () => [...new Set(['BTC', ...FAV.map(f => f.b), ...FD.map(f => f.b)])].map(b => KRSYM[b] || b + '/USD');
-function krSub() { if (btcSock && btcSock.readyState === 1) btcSock.send(JSON.stringify({ method: 'subscribe', params: { channel: 'ticker', symbol: krSyms() } })); }
+function krSub() { if (btcSock && btcSock.readyState === 1) btcSock.send(JSON.stringify({ method: 'subscribe', params: { channel: 'ticker', event_trigger: 'bbo', symbol: krSyms() } })); }
 function openBtcSock() {
   if (btcSock) return;
   try { btcSock = new WebSocket('wss://ws.kraken.com/v2'); } catch { btcSock = null; return; }
   const ws = btcSock; let ping = null;
   ws.onopen = () => { krSub(); ping = setInterval(() => { try { ws.send('{"method":"ping"}'); } catch {} }, 20000); };
   ws.onmessage = e => { let d; try { d = JSON.parse(e.data); } catch { return; } if (d.channel === 'ticker' && d.data) d.data.forEach(x => { const s0 = String(x.symbol).split('/')[0], b = KRREV[s0] || s0, now = Date.now();
-    krPx.set(b, { p: +x.last, d: +x.change_pct, t: now }); if (b === 'BTC') feedBTC('kraken', +x.last, now); feedFD(b, +x.last, now); }); };
+    const mid = x.bid > 0 && x.ask > 0 ? (+x.bid + +x.ask) / 2 : +x.last;   // prix au milieu entre achat et vente, mis à jour à chaque changement
+    krPx.set(b, { p: mid, d: +x.change_pct, t: now }); if (b === 'BTC') feedBTC('kraken', mid, now); feedFD(b, mid, now); }); };
   ws.onclose = () => { clearInterval(ping); if (btcSock === ws) btcSock = null; };
   ws.onerror = () => { try { ws.close(); } catch {} };
 }
@@ -401,7 +404,7 @@ function btcChange(min, now) {
   if (btcH.length < 2) return null;
   const last = btcH[btcH.length - 1]; let ref = at(btcH, min * 60e3, now);
   const partial = !ref; if (!ref) ref = btcH[0];
-  if (ref === last) return null;
+  if (ref === last) return { from: last[1], to: last[1], pc: 0, d: 0, partial: false, mins: min };
   return { from: ref[1], to: last[1], pc: pct(last[1], ref[1]), d: last[1] - ref[1], partial, mins: (now - ref[0]) / 60e3 };
 }
 const usd = n => (n < 0 ? '-' : '+') + Math.abs(n).toLocaleString('fr-FR', { maximumFractionDigits: 0 }) + ' $';
@@ -413,9 +416,9 @@ function renderBTC() {
   const c = btcChange(w, now);
   if (!c || !btcKrT && Date.now() - btcStart < 12000) { $('#btc-b').className = 'badge eq'; $('#btc-b').textContent = last ? 'Patiente…' : 'Connexion à Kraken…'; $('#btc-c').textContent = ''; $('#btc-x').textContent = 'Il faut quelques secondes de données.'; }
   else {
-    const k = Math.abs(c.pc) < 0.05 ? 'eq' : c.pc > 0 ? 'up' : 'dn';
+    const k = Math.abs(c.pc) < calm(w) ? 'eq' : c.pc > 0 ? 'up' : 'dn';
     $('#btc-b').className = 'badge ' + k; $('#btc-b').textContent = k === 'up' ? '▲ Monte' : k === 'dn' ? '▼ Descend' : '● Stable';
-    $('#btc-c').innerHTML = `<span class="${c.pc >= 0 ? 'up' : 'dn'}">${c.pc >= 0 ? '+' : ''}${c.pc.toFixed(2)} % (${usd(c.d)})</span>`;
+    $('#btc-c').innerHTML = `<span class="${c.pc >= 0 ? 'up' : 'dn'}">${c.pc >= 0 ? '+' : ''}${c.pc.toFixed(w < 1 ? 3 : 2)} % (${usd(c.d)})</span>`;
     $('#btc-x').textContent = `${c.partial ? `Depuis ${dur(c.mins)} seulement (pas encore ${dur(w)} de données)` : `En ${dur(w)}`} : de ${price(c.from)} à ${price(c.to)}. ${btcSrc === 'kraken' && Date.now() - btcKrT < 15000 ? 'Prix de Kraken, en direct.' : `Kraken ne répond pas : prix de ${EX[btcSrc] ? EX[btcSrc].n : 'Binance'} en attendant.`}`;
   }
   drawBTC(now, w);
@@ -455,7 +458,7 @@ function feedFD(b, p, now) {
   if (!(p > 0) || !FD.some(f => f.b === b)) return;
   let h = fdH.get(b); if (!h) { h = []; fdH.set(b, h); }
   const last = h[h.length - 1];
-  if (last && now - last[0] < 1000) last[1] = p; else h.push([now, p]);
+  if (last && now - last[0] < 250) last[1] = p; else h.push([now, p]);
   while (h.length && now - h[0][0] > 65 * 60e3) h.shift();
   checkFD(b, h, now);
 }
@@ -494,7 +497,7 @@ function renderFD() {
     .sort((a, b) => Math.abs(b.c ? b.c.pc : 0) - Math.abs(a.c ? a.c.pc : 0));
   const W = Math.max(200, ($('#fd-list').clientWidth || 340) - 30);
   $('#fd-list').innerHTML = rows.length ? rows.map(({ f, h, k, c, m1 }) => {
-    const kind = !c ? 'eq' : Math.abs(c.pc) < 0.05 ? 'eq' : c.pc > 0 ? 'up' : 'dn';
+    const kind = !c ? 'eq' : Math.abs(c.pc) < calm(w) ? 'eq' : c.pc > 0 ? 'up' : 'dn';
     const lab = !c ? (k ? 'Patiente…' : 'Connexion…') : kind === 'up' ? '▲ Monte' : kind === 'dn' ? '▼ Descend' : '● Stable';
     return `<div class="fdc">${avatar(esc(f.b))}<div><span class="nm">${esc(f.b)}</span>${FDNAME[f.b] ? `<span style="color:var(--mut);font-size:13px;margin-inline-start:6px">${FDNAME[f.b]}</span>` : ''}${FDX[f.b] ? `<span class="x">jusqu'à ×${FDX[f.b]}</span>` : ''}</div><div class="pr">${k ? price(k.p) : '…'}</div>
       <div class="ln"><span class="badge ${kind}">${lab}</span>${c ? `<span>${dur(c.partial ? c.mins : w)} ${sign(c.pc)}</span>` : ''}${m1 ? `<span>1 min ${sign(m1.pc)}</span>` : ''}${k ? `<span>24 h ${sign(k.d)}</span>` : ''}</div>
