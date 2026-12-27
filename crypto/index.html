@@ -5,100 +5,120 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Radar Crypto</title>
 <meta name="description" content="Radar Crypto surveille en direct 14 plateformes (Binance, Coinbase, Kraken, Bybit, OKX, KuCoin…) et les memecoins des DEX : nouveaux listings, fortes hausses soudaines et gros achats, avec une alarme qui fait sonner le téléphone.">
-<meta name="theme-color" content="#1d2bd8">
+<meta name="theme-color" content="#090d18">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Spectral:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#eceef8);--mut:light-dark(#5d6275,#9aa0b8);--line:light-dark(#e3e5ee,#262a40);--card:light-dark(#f3f4fa,#151729);--acc:#1d2bd8;--acc2:light-dark(#1d2bd8,#8b95ff);--up:light-dark(#08814a,#2fd27a);--dn:light-dark(#c62828,#ff6b6b)}
+:root{color-scheme:dark;--bg:#090d18;--s1:#111727;--s2:#182036;--line:#222b45;--ink:#eef2ff;--mut:#8c96b3;--acc:#4f7cff;--acc2:#7c9bff;--up:#22c55e;--dn:#f43f5e;--gold:#f5b942}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
-h1,h2{font-family:Spectral,Georgia,serif;line-height:1.05;margin:0}
-h2{font-size:26px;margin:22px 0 8px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Plus Jakarta Sans",Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:88px;-webkit-tap-highlight-color:transparent}
+h2{font-size:20px;font-weight:800;letter-spacing:-.01em;margin:26px 0 10px}
 a{color:var(--acc2)}
-button{font:inherit;cursor:pointer}
-button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8b95ff;outline-offset:2px}
-.wrap{max-width:900px;margin:0 auto;padding:0 16px}
-header{background:var(--acc);color:#fff;padding:18px 0 20px}
-header h1{font-size:38px}
-header p{margin:4px 0 14px;opacity:.85;font-size:15px}
-.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.go{flex:1 1 220px;min-height:56px;border:0;border-radius:16px;background:#fff;color:var(--acc);font-weight:800;font-size:18px}
-.go.on{background:#2fd27a;color:#05210f}
-.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.16)}
-.dot{width:9px;height:9px;border-radius:50%;background:#aaa;flex:none}
-.dot.ok{background:#2fd27a}.dot.ko{background:#ff6b6b}
-.src{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
-.note{background:var(--card);border-radius:14px;padding:12px 14px;font-size:14px;color:var(--mut);margin:14px 0}
+button{font:inherit;cursor:pointer;color:inherit}
+button:focus-visible,input:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--acc2);outline-offset:2px}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.sub{color:var(--mut);font-size:14px;margin:-4px 0 12px}
+header{background:radial-gradient(120% 140% at 0% 0%,#1b2a5c 0,#0d1430 45%,var(--bg) 100%);padding:14px 0 10px;border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.logo{display:flex;align-items:center;gap:10px;font-size:20px;font-weight:800;letter-spacing:-.02em}
+.logo svg{width:34px;height:34px;flex:none}
+.live{font-size:13px;font-weight:700;padding:5px 11px;border-radius:99px;background:var(--s2);color:var(--mut);display:inline-flex;align-items:center;gap:6px}
+.live i{width:8px;height:8px;border-radius:50%;background:var(--mut)}
+.live.on{color:#c9f7d8;background:rgba(34,197,94,.14)}.live.on i{background:var(--up);box-shadow:0 0 0 0 var(--up);animation:blink 1.4s infinite}
+@keyframes blink{70%{box-shadow:0 0 0 7px rgba(34,197,94,0)}}
+.go{width:100%;margin-top:14px;min-height:58px;border:0;border-radius:18px;background:linear-gradient(180deg,#5b86ff,#3d63f0);color:#fff;font-weight:800;font-size:17px;box-shadow:0 10px 30px -10px rgba(79,124,255,.7)}
+.go.on{background:var(--s2);color:var(--ink);box-shadow:none;border:1.5px solid var(--line)}
+.quick{display:flex;gap:8px;overflow-x:auto;margin-top:12px;scrollbar-width:none}
+.quick:empty{display:none}
+.quick a{flex:none;color:var(--ink);text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:12px;background:var(--s2);border:1px solid var(--line);min-height:42px;display:inline-flex;align-items:center;gap:6px}
+.srcbox{margin-top:10px}
+.srcbox summary{list-style:none;cursor:pointer;font-size:13px;color:var(--mut);display:flex;align-items:center;gap:8px;min-height:36px}
+.srcbox summary::-webkit-details-marker{display:none}
+.srcbox summary::after{content:"Détails ▾";margin-inline-start:auto;color:var(--acc2);font-weight:700}
+.srcbox[open] summary::after{content:"Fermer ▴"}
+.src{display:flex;gap:6px;flex-wrap:wrap;padding:4px 0 6px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:5px 10px;border-radius:10px;background:var(--s2)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--mut);flex:none}
+.dot.ok{background:var(--up)}.dot.ko{background:var(--dn)}
+.note{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:12px 14px;font-size:14px;color:var(--mut);margin:14px 0}
 .note b{color:var(--ink)}
-nav{position:fixed;inset:auto 0 0 0;background:var(--bg);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));z-index:5;padding-bottom:env(safe-area-inset-bottom)}
-nav button{border:0;background:none;color:var(--mut);padding:10px 2px 12px;font-size:13px;font-weight:600;min-height:60px}
-nav button b{display:block;font-size:20px;line-height:1.2}
-nav button.on{color:var(--acc2)}
-.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px}
-.chip{flex:none;border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:8px 14px;min-height:44px;font-weight:600;font-size:14px}
+#alsum{display:flex;justify-content:space-between;gap:10px;align-items:center}
+#lost{background:rgba(244,63,94,.15);border-color:rgba(244,63,94,.5);color:#ffd5dc;font-weight:600;cursor:pointer}
+nav{position:fixed;inset:auto 0 0 0;background:rgba(12,17,32,.94);backdrop-filter:blur(12px);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(5,minmax(0,1fr));z-index:5;padding-bottom:env(safe-area-inset-bottom)}
+nav button{border:0;background:none;color:var(--mut);padding:9px 2px 10px;font-size:11.5px;font-weight:700;min-height:62px;display:grid;justify-items:center;gap:3px}
+nav svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+nav button.on{color:var(--ink)}nav button.on svg{stroke:var(--acc2)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--s1);border-radius:12px;padding:8px 14px;min-height:42px;font-weight:700;font-size:14px;color:var(--mut)}
 .chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
 .chips.pick{flex-wrap:wrap;overflow:visible}
-.buy{display:grid;gap:8px;margin-top:14px}
-.buy a{display:grid;place-items:center;text-decoration:none;min-height:56px;font-size:18px}
-.quick{display:flex;gap:8px;overflow-x:auto;margin-top:12px}
-.quick a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:9px 14px;border-radius:99px;border:1.5px solid rgba(255,255,255,.6);min-height:44px;display:inline-flex;align-items:center}
-.fav .buyrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.fav .buyrow a{text-decoration:none;font-size:15px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}
-.add{display:flex;gap:8px}.add input{flex:1;font:inherit;font-size:16px;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);text-transform:uppercase}
-.fav{background:var(--card);border-radius:16px;padding:14px;margin-bottom:10px}
-.fav .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
-.fav .nm{font-size:22px;font-weight:800}.fav .pr{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
-.fav .ch{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;color:var(--mut);margin:4px 0 8px}
-.fav .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
-.fav .grid label{font-size:13px;color:var(--mut);display:grid;gap:3px}
-.fav .grid input{font:inherit;font-size:16px;padding:9px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
-.fav .rm{border:0;background:none;color:var(--dn);font-weight:700;padding:10px 0 0;min-height:44px}
-#alsum{display:flex;justify-content:space-between;gap:10px;align-items:center}
 .list{display:flex;flex-direction:column;gap:8px}
-.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;background:var(--card);border-radius:14px;padding:11px 14px;text-decoration:none;color:var(--ink)}
-.it .t{font-weight:700;overflow-wrap:anywhere}
-.it .s{font-size:13px;color:var(--mut)}
-.it .v{font-weight:800;text-align:end;font-variant-numeric:tabular-nums}
+.it{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:12px 14px;text-decoration:none;color:var(--ink)}
+.it:active{background:var(--s2)}
+.av{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:800;color:#fff;letter-spacing:-.02em}
+.it .t{font-weight:800;overflow-wrap:anywhere}
+.it .s{font-size:12.5px;color:var(--mut);line-height:1.4}
+.it .v{text-align:end;font-weight:800;font-variant-numeric:tabular-nums;display:grid;justify-items:end;gap:3px}
+.it .v .s{font-weight:600}
 .up{color:var(--up)}.dn{color:var(--dn)}
-.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;background:var(--line);margin-inline-end:4px}
-.empty{color:var(--mut);font-size:15px;padding:14px;border:1.5px dashed var(--line);border-radius:14px}
-.set{display:grid;gap:12px}
-.set label{display:grid;grid-template-columns:minmax(0,1fr) 110px;align-items:center;gap:10px;background:var(--card);border-radius:14px;padding:10px 14px;font-size:15px}
-.set label small{display:block;color:var(--mut);font-size:13px}
-.set input[type=number]{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
-.set input[type=checkbox]{width:28px;height:28px;justify-self:end;accent-color:var(--acc)}
-.btn{border:0;border-radius:14px;background:var(--acc);color:#fff;font-weight:700;padding:12px 18px;min-height:48px}
-.btn.alt{background:var(--card);color:var(--ink)}
+.it .v>.up,.it .v>.dn{padding:5px 10px;border-radius:10px;font-size:15px}
+.it .v>.up{background:rgba(34,197,94,.14)}.it .v>.dn{background:rgba(244,63,94,.14)}
+.tag{display:inline-block;font-size:11px;font-weight:700;padding:2px 7px;border-radius:7px;background:var(--s2);color:var(--mut);margin-inline-start:4px;vertical-align:2px}
+.empty{color:var(--mut);font-size:15px;padding:18px;border:1.5px dashed var(--line);border-radius:16px;text-align:center}
+.set{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.set label{display:grid;grid-template-columns:minmax(0,1fr) 104px;align-items:center;gap:10px;background:var(--s1);padding:12px 14px;font-size:15px;font-weight:600}
+.set label small{display:block;color:var(--mut);font-size:12.5px;font-weight:500}
+.set input[type=number]{font:inherit;font-size:16px;font-weight:700;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;text-align:end}
+.set input[type=checkbox]{appearance:none;width:50px;height:30px;border-radius:99px;background:var(--s2);border:1px solid var(--line);justify-self:end;position:relative;cursor:pointer;transition:background .15s}
+.set input[type=checkbox]::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#c3cae0;transition:transform .15s}
+.set input[type=checkbox]:checked{background:var(--acc);border-color:var(--acc)}.set input[type=checkbox]:checked::after{transform:translateX(20px);background:#fff}
+.btn{border:0;border-radius:14px;background:var(--acc);color:#fff;font-weight:800;padding:12px 18px;min-height:48px;text-decoration:none}
+.btn.alt{background:var(--s2);color:var(--ink);border:1px solid var(--line)}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .warn{font-size:13px;color:var(--mut);margin:24px 0}
-#alarm{position:fixed;inset:0;z-index:20;display:none;place-items:center;padding:20px;background:rgba(5,6,20,.86)}
+.add{display:flex;gap:8px}.add input{flex:1;font:inherit;font-size:16px;font-weight:700;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:var(--s1);color:var(--ink);text-transform:uppercase}
+.fav{background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:14px;margin-bottom:10px}
+.fav .top{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.fav .nm{font-size:20px;font-weight:800;display:flex;align-items:center;gap:10px}.fav .pr{font-size:22px;font-weight:800;font-variant-numeric:tabular-nums}
+.fav .ch{display:flex;gap:6px 14px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin:8px 0 10px}
+.fav .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.fav .grid label{font-size:12.5px;color:var(--mut);display:grid;gap:4px;font-weight:600}
+.fav .grid input{font:inherit;font-size:16px;font-weight:700;padding:9px 10px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.fav .rm{border:0;background:none;color:var(--dn);font-weight:700;padding:10px 0 0;min-height:44px}
+.buy{display:grid;gap:8px;margin-top:16px}
+.buy a{display:grid;place-items:center;text-decoration:none;min-height:58px;font-size:18px}
+.fav .buyrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.fav .buyrow a{font-size:15px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}
+#alarm{position:fixed;inset:0;z-index:20;display:none;place-items:center;padding:18px;background:rgba(3,6,14,.88);backdrop-filter:blur(6px)}
 #alarm.show{display:grid}
-#alarm .box{background:var(--bg);border-radius:24px;padding:22px;max-width:420px;width:100%;text-align:center;animation:pulse 1s infinite alternate}
-#alarm h3{font-family:Spectral,serif;font-size:32px;margin:6px 0}
-#alarm .big{font-size:44px;font-weight:800}
-#alarm .row{justify-content:center;margin-top:16px}
-@keyframes pulse{from{box-shadow:0 0 0 0 #2fd27a}to{box-shadow:0 0 0 16px rgba(47,210,122,.25)}}
-@media (prefers-reduced-motion:reduce){#alarm .box{animation:none}}
+#alarm .box{background:linear-gradient(180deg,#14203f,var(--s1));border:1px solid #2f4280;border-radius:26px;padding:24px 20px;max-width:420px;width:100%;text-align:center;animation:pulse 1s infinite alternate}
+#alarm h3{font-size:34px;font-weight:800;margin:10px 0 2px;letter-spacing:-.02em}
+#alarm .big{font-size:52px;font-weight:800;letter-spacing:-.03em}
+#alarm #a-k{font-size:13px;padding:5px 12px}
+#alarm .row{justify-content:center;margin-top:10px}
+@keyframes pulse{from{box-shadow:0 0 0 0 rgba(34,197,94,.6)}to{box-shadow:0 0 0 18px rgba(34,197,94,0)}}
+@media (prefers-reduced-motion:reduce){#alarm .box,.live.on i{animation:none}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <h1>Radar Crypto</h1>
-    <p>14 plateformes et les memecoins des DEX surveillés en direct, avec une alarme.</p>
-    <div class="row">
-      <button class="go" id="go">▶ Démarrer la surveillance</button>
+    <div class="bar">
+      <div class="logo"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#4f7cff"/><g fill="none" stroke="#fff" stroke-width="3" opacity=".85"><circle cx="32" cy="32" r="20"/><circle cx="32" cy="32" r="11" opacity=".6"/></g><polyline points="14,42 24,37 31,40 40,26 49,20" fill="none" stroke="#22c55e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="49" cy="20" r="4" fill="#22c55e"/></svg>Radar Crypto</div>
+      <span class="live" id="live"><i></i>À l'arrêt</span>
     </div>
+    <button class="go" id="go">Démarrer la surveillance</button>
     <div class="quick" id="quick"></div>
-    <div class="src" id="src"></div>
+    <details class="srcbox"><summary id="srcsum">Plateformes</summary><div class="src" id="src"></div></details>
   </div>
 </header>
 
 <main class="wrap">
   <section id="v-radar">
-    <div class="note" id="tip"><b>Important :</b> laisse Radar Crypto ouvert à l'écran pour que le téléphone sonne. Quand l'appli est fermée ou le téléphone verrouillé, le navigateur l'endort et elle ne peut plus surveiller. Avec « Garder l'écran allumé » (dans Réglages), ton écran reste allumé pendant la surveillance. Les plateformes marquées ⚡ envoient leurs prix en direct, chaque seconde.</div>
+    <div class="note" id="tip"><b>Pour que ça sonne :</b> garde Radar Crypto ouvert, écran allumé. Si le téléphone est verrouillé ou l'appli fermée, elle ne peut pas surveiller. ⚡ = prix en direct, chaque seconde.</div>
     <div class="note" id="lost" hidden style="background:#ff6b6b;color:#2a0606;font-weight:700"></div>
     <div class="note" id="alsum"></div>
     <h2>Ce qui bouge maintenant</h2>
@@ -114,21 +134,21 @@ nav button.on{color:var(--acc2)}
 
   <section id="v-new" hidden>
     <h2>Nouveaux sur les plateformes</h2>
-    <p class="s" style="color:var(--mut);font-size:14px;margin:0 0 10px">Les cryptos qui apparaissent sur l'une des plateformes surveillées depuis que tu utilises Radar Crypto.</p>
+    <p class="sub">Les cryptos qui apparaissent sur l'une des plateformes surveillées depuis que tu utilises Radar Crypto.</p>
     <div class="list" id="listings"></div>
     <h2>Nouveaux memecoins (DEX)</h2>
-    <p style="color:var(--mut);font-size:14px;margin:0 0 10px">Les pools les plus récents, toutes blockchains. Beaucoup sont des arnaques : regarde toujours la liquidité.</p>
+    <p class="sub">Les pools les plus récents, toutes blockchains. Beaucoup sont des arnaques : regarde toujours la liquidité.</p>
     <div class="list" id="dexnew"></div>
     <h2>Tendance sur les DEX</h2>
     <div class="list" id="dextrend"></div>
     <h2>Mis en avant sur DexScreener</h2>
-    <p style="color:var(--mut);font-size:14px;margin:0 0 10px">Ces tokens ont payé pour être mis en avant : c'est de la publicité, pas une recommandation.</p>
+    <p class="sub">Ces tokens ont payé pour être mis en avant : c'est de la publicité, pas une recommandation.</p>
     <div class="list" id="boosts"></div>
   </section>
 
   <section id="v-fav" hidden>
     <h2>Mes cryptos</h2>
-    <p style="color:var(--mut);font-size:14px;margin:0 0 10px">Suis les cryptos que tu veux et choisis tes propres alertes. Laisse une case vide pour ne pas l'utiliser. Ces alertes sonnent toujours, même pour une plateforme que tu n'as pas choisie.</p>
+    <p class="sub">Suis les cryptos que tu veux et choisis tes propres alertes. Laisse une case vide pour ne pas l'utiliser. Ces alertes sonnent toujours, même pour une plateforme que tu n'as pas choisie.</p>
     <form class="add" id="f-add"><input id="f-sym" list="f-list" placeholder="Ex. ETH, SOL, PEPE" autocomplete="off" aria-label="Nom de la crypto"><datalist id="f-list"></datalist><button class="btn" type="submit">Ajouter</button></form>
     <div id="favs" style="margin-top:14px"></div>
   </section>
@@ -141,14 +161,14 @@ nav button.on{color:var(--acc2)}
 
   <section id="v-set" hidden>
     <h2>Mes plateformes</h2>
-    <p style="color:var(--mut);font-size:14px;margin:0 0 10px">Touche celles où tu as un compte. Quand une alerte arrive, Radar Crypto te propose de l'acheter directement sur tes plateformes, même si la hausse a été vue ailleurs.</p>
+    <p class="sub">Touche celles où tu as un compte. Quand une alerte arrive, Radar Crypto te propose de l'acheter directement sur tes plateformes, même si la hausse a été vue ailleurs. Sur Android, le bouton ouvre l'appli de la plateforme si elle est installée. Si c'est le site qui s'ouvre : Paramètres du téléphone › Applis › (l'appli, par exemple Kraken) › Ouvrir par défaut › active « Ouvrir les liens compatibles ».</p>
     <div class="chips pick" id="mine"></div>
     <h2>Sur quelles plateformes sonner ?</h2>
-    <p style="color:var(--mut);font-size:14px;margin:0 0 10px">Touche une ou plusieurs plateformes. L'alarme ne sonne que pour celles en bleu.</p>
+    <p class="sub">Touche une ou plusieurs plateformes. L'alarme ne sonne que pour celles en bleu.</p>
     <div class="chips pick" id="alx"></div>
     <div class="row" style="margin-top:6px"><button class="btn alt" id="al-all">Toutes</button><button class="btn alt" id="al-none">Aucune</button></div>
     <h2>Quand sonner ?</h2>
-    <p style="color:var(--mut);font-size:14px;margin:0 0 10px">Choisis un mode en un geste, ou règle chaque chiffre toi-même en dessous.</p>
+    <p class="sub">Choisis un mode en un geste, ou règle chaque chiffre toi-même en dessous.</p>
     <div class="chips pick" id="presets">
       <button class="chip" data-pre="max">🎯 Ne rien rater</button>
       <button class="chip" data-pre="eq">⚖️ Équilibré</button>
@@ -156,6 +176,7 @@ nav button.on{color:var(--acc2)}
     </div>
     <p id="pre-x" style="color:var(--mut);font-size:14px;margin:4px 0 12px"></p>
     <div class="set">
+      <label for="rev">Retournement (%)<small>après une forte hausse, sonne quand ça redescend de tant depuis le sommet. 0 = jamais</small><input type="number" id="rev" min="0" step="0.5"></label>
       <label for="flash">Alerte éclair (%)<small>hausse en moins d'1 minute : la plus rapide</small><input type="number" id="flash" min="0.5" step="0.5"></label>
       <label for="pump">Forte hausse (%)<small>sur la durée ci-dessous</small><input type="number" id="pump" min="1" step="0.5"></label>
       <label for="win">Durée (minutes)<small>de 1 à 15 minutes</small><input type="number" id="win" min="1" max="15" step="1"></label>
@@ -202,11 +223,11 @@ nav button.on{color:var(--acc2)}
 </main>
 
 <nav id="nav">
-  <button class="on" data-v="radar"><b>📡</b>Radar</button>
-  <button data-v="new"><b>🆕</b>Nouveautés</button>
-  <button data-v="fav"><b>⭐</b>Mes cryptos</button>
-  <button data-v="alerts"><b>🔔</b>Alertes</button>
-  <button data-v="set"><b>⚙️</b>Réglages</button>
+  <button class="on" data-v="radar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4.5"/><path d="M12 12l6-6"/></svg>Radar</button>
+  <button data-v="new"><svg viewBox="0 0 24 24"><path d="M12 3l2.4 5.2 5.6.6-4.2 3.8 1.2 5.6L12 15.4 7 18.2l1.2-5.6L4 8.8l5.6-.6z"/></svg>Nouveautés</button>
+  <button data-v="fav"><svg viewBox="0 0 24 24"><path d="M4 19V9M10 19V5M16 19v-7M22 19H2"/></svg>Mes cryptos</button>
+  <button data-v="alerts"><svg viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 1 1 12 0v5l2 2H4z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg>Alertes</button>
+  <button data-v="set"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>Réglages</button>
 </nav>
 
 <div id="alarm" role="alertdialog" aria-modal="true" aria-labelledby="a-t">
@@ -232,7 +253,7 @@ const LS = {
 };
 
 /* ---------- Réglages ---------- */
-const DEF = { flash: 2, pump: 5, win: 3, spike: 5, minBuy: 50000, minVol: 200000, dexPump: 25, dexMinLiq: 20000, dump: false, listing: true,
+const DEF = { rev: 3, flash: 2, pump: 5, win: 3, spike: 5, minBuy: 50000, minVol: 200000, dexPump: 25, dexMinLiq: 20000, dump: false, listing: true,
   ex_binance: true, ex_bybit: true, ex_okx: true, ex_mexc: true, ex_coinbase: true, ex_kraken: true, ex_kucoin: true, ex_gate: true, ex_bitget: true, ex_htx: true, ex_cdc: true, ex_bitvavo: true, ex_bitfinex: true, ex_bitstamp: true, every: 15, dex: true, sound: true, vibe: true, notif: true, wake: true };
 const saved = LS.get('set', {});
 let S = Object.assign({}, DEF, saved);
@@ -275,17 +296,26 @@ document.addEventListener('click', e => { if (e.target.closest('#al-edit')) $('#
 /* ---------- Mes plateformes (où j'ai un compte) ---------- */
 S.mine = Array.isArray(S.mine) ? S.mine : [];
 const HOME = { binance: 'https://www.binance.com/fr', bybit: 'https://www.bybit.com/fr-FR/', okx: 'https://www.okx.com/fr', mexc: 'https://www.mexc.com/fr-FR',
-  coinbase: 'https://www.coinbase.com/fr', kraken: 'https://pro.kraken.com/app', kucoin: 'https://www.kucoin.com/fr', gate: 'https://www.gate.io/fr', bitget: 'https://www.bitget.com/fr',
+  coinbase: 'https://www.coinbase.com/fr', kraken: 'https://www.kraken.com', kucoin: 'https://www.kucoin.com/fr', gate: 'https://www.gate.io/fr', bitget: 'https://www.bitget.com/fr',
   htx: 'https://www.htx.com/fr-fr/', cdc: 'https://crypto.com/exchange', bitvavo: 'https://account.bitvavo.com', bitfinex: 'https://trading.bitfinex.com', bitstamp: 'https://www.bitstamp.net' };
+/* Sur Android, on ouvre directement l'appli de la plateforme (si elle est installée), sinon le site */
+const APP = { binance: 'com.binance.dev', coinbase: 'com.coinbase.android', kraken: 'com.kraken.invest.app', bybit: 'com.bybit.app', okx: 'com.okinc.okex.gp',
+  kucoin: 'com.kubi.kucoin', cdc: 'co.mona.android', bitget: 'com.bitget.exchange', mexc: 'com.mexcpro.client', gate: 'com.gateio.gateio' };
+const ANDROID = /Android/i.test(navigator.userAgent);
+function appUrl(id, web) {
+  if (!ANDROID || !APP[id]) return web;
+  try { const u = new URL(web); return `intent://${u.host}${u.pathname}${u.search}#Intent;scheme=https;package=${APP[id]};S.browser_fallback_url=${encodeURIComponent(web)};end`; } catch { return web; }
+}
+const tradeUrl = (id, b) => appUrl(id, EX[id].link(b));
 const has = (id, b) => ST[id].m.has(b) || ST[id].known.has(b);
 function buyLinks(b, src) {                 // d'abord mes plateformes qui ont cette crypto, sinon celle où la hausse a été vue
   const mine = S.mine.filter(id => EX[id] && has(id, b));
   const ids = mine.length ? mine : src && EX[src] ? [src] : [];
-  return ids.map(id => ({ id, url: EX[id].link(b) }));
+  return ids.map(id => ({ id, url: tradeUrl(id, b) }));
 }
 function renderMine() {
   $('#mine').innerHTML = Object.keys(EX).map(id => { const on = S.mine.includes(id); return `<button class="chip ${on ? 'on' : ''}" data-mine="${id}" aria-pressed="${on}">${on ? '✓ ' : ''}${esc(EX[id].n)}</button>`; }).join('');
-  $('#quick').innerHTML = S.mine.map(id => `<a href="${esc(HOME[id])}" target="_blank" rel="noopener">${esc(EX[id].n)} ↗</a>`).join('');
+  $('#quick').innerHTML = S.mine.map(id => `<a href="${esc(appUrl(id, HOME[id]))}" target="_blank" rel="noopener">Ouvrir ${esc(EX[id].n)} ↗</a>`).join('');
 }
 $('#mine').onclick = e => {
   const b = e.target.closest('[data-mine]'); if (!b) return; const id = b.dataset.mine;
@@ -296,9 +326,9 @@ $('#mine').onclick = e => {
 
 /* ---------- Modes en un geste ---------- */
 const PRE = {
-  max: { flash: 1, pump: 3, win: 3, spike: 3, minBuy: 20000, minVol: 50000, dexPump: 15, dexMinLiq: 10000, every: 10, dump: true, listing: true },
-  eq: { flash: 2, pump: 5, win: 3, spike: 5, minBuy: 50000, minVol: 200000, dexPump: 25, dexMinLiq: 20000, every: 15, dump: false, listing: true },
-  big: { flash: 4, pump: 10, win: 5, spike: 8, minBuy: 100000, minVol: 1000000, dexPump: 40, dexMinLiq: 50000, every: 20, dump: false, listing: true }
+  max: { rev: 2, flash: 1, pump: 3, win: 3, spike: 3, minBuy: 20000, minVol: 50000, dexPump: 15, dexMinLiq: 10000, every: 10, dump: true, listing: true },
+  eq: { rev: 3, flash: 2, pump: 5, win: 3, spike: 5, minBuy: 50000, minVol: 200000, dexPump: 25, dexMinLiq: 20000, every: 15, dump: false, listing: true },
+  big: { rev: 5, flash: 4, pump: 10, win: 5, spike: 8, minBuy: 100000, minVol: 1000000, dexPump: 40, dexMinLiq: 50000, every: 20, dump: false, listing: true }
 };
 const PRE_X = { max: "Toutes les plateformes, des seuils très bas et les baisses aussi : l'alarme sonnera souvent, parfois pour de petits mouvements.",
   eq: 'Les réglages de départ : un bon compromis.', big: 'Seulement les gros mouvements sur des cryptos très échangées : peu d\'alertes.' };
@@ -354,7 +384,7 @@ function checkFav(id, x) {
 }
 function renderFavList() {
   $('#favs').innerHTML = FAV.length ? FAV.map((f, i) => `<div class="fav" data-i="${i}">
-    <div class="top"><span class="nm">${esc(f.b)}</span><span class="pr" data-k="p">…</span></div>
+    <div class="top"><span class="nm">${avatar(esc(f.b))}${esc(f.b)}</span><span class="pr" data-k="p">…</span></div>
     <div class="ch" data-k="ch"></div>
     <div class="grid">
       <label>Sonner si ça monte de (%)<input type="number" inputmode="decimal" min="0" step="0.5" data-f="up" value="${esc(f.up)}"></label>
@@ -410,7 +440,7 @@ const EX = {
     parse: j => Object.entries(j.result || {}).filter(([k]) => /USD$/.test(k) && !/(USDT|USDC|ZUSD)USD$/.test(k) && !k.includes('.')).map(([k, x]) => {
       let b = k.replace(/Z?USD$/, ''); if (b.length === 4 && /^X/.test(b)) b = b.slice(1); if (b === 'XBT') b = 'BTC'; if (b === 'XDG') b = 'DOGE';
       return { b, p: +x.c[0], v: +x.v[1] * +x.p[1], d: pct(+x.c[0], +x.o) }; }),
-    link: b => `https://pro.kraken.com/app/trade/${b.toLowerCase()}-usd` },
+    link: b => `https://www.kraken.com/buy/${b.toLowerCase()}` },
   kucoin: { n: 'KuCoin', urls: ['https://api.kucoin.com/api/v1/market/allTickers'],
     parse: j => j.data.ticker.filter(x => x.symbol.endsWith('-USDT')).map(x => ({ b: x.symbol.slice(0, -5), p: +x.last, v: +x.volValue, d: +x.changeRate * 100 })),
     link: b => `https://www.kucoin.com/fr/trade/${b}-USDT` },
@@ -479,6 +509,16 @@ function analyse(id, x, now) {
     x.f = Math.max(0, x.v - a[2]) / Math.max(0.2, (now - a[0]) / 60e3);   // dollars échangés par minute, maintenant
     const o = h[0];
     if (a[0] - o[0] >= 90e3) { const base = Math.max(0, a[2] - o[2]) / ((a[0] - o[0]) / 60e3); if (base > 0) x.k = x.f / base; }
+  }
+  // Retournement : on retient le sommet après une forte hausse, et on sonne quand le prix en redescend
+  if (((x.w != null && x.w >= S.pump) || (x.m != null && x.m >= S.flash)) && now - (x.revT || 0) > 10 * 60e3) { if (!x.pk || now - x.pkT > 30 * 60e3) x.pkT = now; x.pk = Math.max(x.pk || 0, x.p); x.pkUp = Math.max(x.pkUp || 0, x.w || 0, x.m || 0); }
+  if (x.pk) {
+    x.pk = Math.max(x.pk, x.p); const fall = pct(x.p, x.pk);
+    if (now - x.pkT > 30 * 60e3) x.pk = null;
+    else if (S.rev > 0 && fall <= -S.rev && (x.v >= S.minVol || FAVSET.has(x.b))) {
+      fire('rev', id, x, `${fall.toFixed(1)} %`, `depuis son sommet à ${price(x.pk, EX[id].u)}, juste après une hausse de +${x.pkUp.toFixed(1)} % sur ${EX[id].n}. La hausse s'essouffle : vérifie ta position.`, true);
+      x.pk = null; x.pkUp = 0; x.revT = now;
+    }
   }
   if (FAVSET.has(x.b) && favSrc(x.b) === id) checkFav(id, x);
   if (!(x.v >= S.minVol)) return;
@@ -561,7 +601,7 @@ async function pollDex() {
 /* ---------- Alertes ---------- */
 let hist = LS.get('alerts', []), listings = LS.get('listings', []);
 const cool = new Map();
-const KIND = { fup: '⭐ Ma crypto monte', fdown: '⭐ Ma crypto baisse', above: '🎯 Prix atteint', below: '🎯 Prix en dessous', flash: '⚡ Hausse éclair', up: '🚀 Forte hausse', down: '📉 Forte baisse', buy: '💰 Gros achat', dex: '🔥 Memecoin qui s\'envole', list: '🆕 Nouveau listing' };
+const KIND = { rev: '🔻 Retournement', fup: '⭐ Ma crypto monte', fdown: '⭐ Ma crypto baisse', above: '🎯 Prix atteint', below: '🎯 Prix en dessous', flash: '⚡ Hausse éclair', up: '🚀 Forte hausse', down: '📉 Forte baisse', buy: '💰 Gros achat', dex: '🔥 Memecoin qui s\'envole', list: '🆕 Nouveau listing' };
 function newListing(id, r) {
   listings.unshift({ id, b: r.b, p: r.p, t: Date.now() }); listings = listings.slice(0, 200); LS.set('listings', listings);
   if (S.listing) fire('list', id, r, r.b, `vient d'apparaître sur ${EX[id].n}`, true);
@@ -598,8 +638,8 @@ function showAlarm(a) {
   if ($('#alarm').classList.contains('show')) { queue.push(a); $('#a-more').textContent = `+ ${queue.length} autre${queue.length > 1 ? 's' : ''} alerte${queue.length > 1 ? 's' : ''} juste après`; notify(a); return; }
   $('#a-more').textContent = '';
   $('#a-k').textContent = KIND[a.kind]; $('#a-t').textContent = a.b; $('#a-v').textContent = a.val; $('#a-x').textContent = a.txt;
-  $('#a-v').className = 'big ' + (a.kind === 'down' ? 'dn' : 'up');
-  const links = a.kind === 'dex' ? [{ url: a.url, t: 'Voir le memecoin' }] : buyLinks(a.b, a.id).map(l => ({ url: l.url, t: 'Acheter sur ' + EX[l.id].n }));
+  $('#a-v').className = 'big ' + (['down', 'rev', 'fdown', 'below'].includes(a.kind) ? 'dn' : 'up');
+  const links = a.kind === 'dex' ? [{ url: a.url, t: 'Voir le memecoin' }] : buyLinks(a.b, a.id).map(l => ({ url: l.url, t: (a.kind === 'rev' || a.kind === 'down' || a.kind === 'fdown' || a.kind === 'below' ? 'Ouvrir ' : 'Acheter sur ') + EX[l.id].n }));
   $('#a-buy').innerHTML = links.map((l, j) => `<a class="btn ${j ? 'alt' : ''}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.t)}</a>`).join('');
   $('#a-note').textContent = a.kind !== 'dex' && S.mine.length && !S.mine.some(id => EX[id] && has(id, a.b)) ? `${a.b} n'est sur aucune de tes plateformes : voici celle où la hausse a été vue.` : '';
   $('#alarm').classList.add('show');
@@ -655,15 +695,20 @@ $('#sort').onclick = e => { const c = e.target.closest('.chip'); if (!c) return;
 
 function renderGo() {
   const g = $('#go'); g.classList.toggle('on', running);
-  g.textContent = running ? '■ Surveillance en cours : toucher pour arrêter' : '▶ Démarrer la surveillance';
+  g.textContent = running ? 'Arrêter la surveillance' : 'Démarrer la surveillance';
+  $('#live').classList.toggle('on', running); $('#live').lastChild.textContent = running ? 'En direct' : "À l'arrêt";
 }
 function renderSrc() {
   const s = Object.keys(EX).filter(id => S['ex_' + id]).map(id => [EX[id].n + (ST[id].live ? ' ⚡' : ''), ST[id].ok]);
   if (S.dex) s.push(['DEX', DEXST.ok]);
-  $('#src').innerHTML = s.map(([n, ok]) => `<span class="pill"><span class="dot ${ok === true ? 'ok' : ok === false ? 'ko' : ''}"></span>${esc(n)}</span>`).join('') +
-    (running && Date.now() - startedAt < 30e3 ? `<span class="pill">Le radar se prépare (30 secondes)</span>` : '');
+  $('#src').innerHTML = s.map(([n, ok]) => `<span class="pill"><span class="dot ${ok === true ? 'ok' : ok === false ? 'ko' : ''}"></span>${esc(n)}</span>`).join('');
+  const live = Object.keys(EX).filter(id => S['ex_' + id] && ST[id].live).length, ok = s.filter(x => x[1] === true).length, ko = s.filter(x => x[1] === false).length;
+  $('#srcsum').innerHTML = !running ? `${s.length} sources prêtes` : Date.now() - startedAt < 30e3 ? 'Le radar se prépare (30 secondes)…'
+    : `<span class="dot ok"></span><span>${ok} sur ${s.length} connectées${live ? ` · ⚡ ${live} en direct` : ''}${ko ? ` · <span class="dn">${ko} indisponible${ko > 1 ? 's' : ''}</span>` : ''}</span>`;
 }
-function row(href, t, s, v) { return `<a class="it" href="${esc(href)}" target="_blank" rel="noopener"><div><div class="t">${t}</div><div class="s">${s}</div></div><div class="v">${v}</div></a>`; }
+const avatar = name => { const n = String(name).replace(/<[^>]*>/g, '').replace(/&[a-z#0-9]+;/gi, '').trim().split(/[\s/]/)[0] || '?'; let h = 0; for (const c of n) h = (h * 31 + c.charCodeAt(0)) % 360;
+  return `<span class="av" style="background:hsl(${h} 55% 38%)">${esc(n.slice(0, 4))}</span>`; };
+function row(href, t, s, v) { return `<a class="it" href="${esc(href)}" target="_blank" rel="noopener">${avatar(t)}<div><div class="t">${t}</div><div class="s">${s}</div></div><div class="v">${v}</div></a>`; }
 function renderMovers() {
   const el = $('#movers');
   if (sortBy === 'x') {
@@ -676,13 +721,13 @@ function renderMovers() {
   Object.keys(EX).filter(id => S['ex_' + id]).forEach(id => ST[id].m.forEach(r => { if (r.v >= S.minVol && r.p > 0) all.push([id, r]); }));
   const key = { w: r => r.w ?? -1e9, m: r => r.m ?? -1e9, f: r => r.k ?? -1e9, d: r => r.d }[sortBy];
   const list = all.sort((a, b) => key(b[1]) - key(a[1])).slice(0, 30);
-  el.innerHTML = list.length ? list.map(([id, r]) => row((buyLinks(r.b, id)[0] || { url: EX[id].link(r.b) }).url, `${esc(r.b)} <span class="tag">${EX[id].n}</span>`,
+  el.innerHTML = list.length ? list.map(([id, r]) => row((buyLinks(r.b, id)[0] || { url: tradeUrl(id, r.b) }).url, `${esc(r.b)} <span class="tag">${EX[id].n}</span>`,
       `${price(r.p, EX[id].u)} · 24 h ${sign(r.d)} · vol. ${money(r.v)}${r.f ? ' · ' + money(r.f) + '/min' : ''}`,
       sortBy === 'f' ? (r.k != null ? `× ${r.k.toFixed(1)}` : '…') : sortBy === 'd' ? sign(r.d) : sign(sortBy === 'm' ? r.m : r.w))).join('')
     : `<div class="empty">${running ? 'Connexion aux plateformes…' : 'Touche « Démarrer la surveillance » pour lancer le radar.'}</div>`;
 }
 function renderNew() {
-  $('#listings').innerHTML = listings.length ? listings.slice(0, 50).map(l => row(EX[l.id].link(l.b), `${esc(l.b)} <span class="tag">${EX[l.id].n}</span>`, `repéré ${ago(l.t)}`, price(l.p, EX[l.id].u))).join('')
+  $('#listings').innerHTML = listings.length ? listings.slice(0, 50).map(l => row(tradeUrl(l.id, l.b), `${esc(l.b)} <span class="tag">${EX[l.id].n}</span>`, `repéré ${ago(l.t)}`, price(l.p, EX[l.id].u))).join('')
     : `<div class="empty">Rien pour l'instant. Radar Crypto garde la liste des cryptos de chaque plateforme et te prévient dès qu'une nouvelle apparaît.</div>`;
   const dx = (list, emp) => list.length ? list.slice(0, 25).map(p => row(p.url, esc(p.name), `${esc(p.net)} · ${p.born ? 'créé ' + ago(p.born) + ' · ' : ''}liquidité ${money(p.liq)} · vol. 1 h ${money(p.vol)}`, `${sign(p.m5)}<div class="s">5 min</div>`)).join('') : `<div class="empty">${emp}</div>`;
   const emp = running ? 'Chargement…' : 'Démarre la surveillance pour voir cette liste.';
@@ -691,7 +736,7 @@ function renderNew() {
   $('#boosts').innerHTML = DEXST.boosts.length ? DEXST.boosts.map(b => row(b.url, esc(String(b.tokenAddress).slice(0, 6) + '…' + String(b.tokenAddress).slice(-4)) + ` <span class="tag">${esc(b.chainId)}</span>`, esc(String(b.description || '').slice(0, 110)), '')).join('') : `<div class="empty">${emp}</div>`;
 }
 function renderHist() {
-  $('#hist').innerHTML = hist.length ? hist.map(a => row(a.url, `${KIND[a.kind]} · ${esc(a.b)}`, `${esc(a.txt)} · ${ago(a.t)}`, `<span class="${a.kind === 'down' ? 'dn' : 'up'}">${esc(a.kind === 'list' ? '' : a.val)}</span>`)).join('')
+  $('#hist').innerHTML = hist.length ? hist.map(a => row(a.url, `${esc(a.b)} <span class="tag">${KIND[a.kind]}</span>`, `${esc(a.txt)} · ${ago(a.t)}`, `<span class="${['down', 'rev', 'fdown', 'below'].includes(a.kind) ? 'dn' : 'up'}">${esc(a.kind === 'list' ? '' : a.val)}</span>`)).join('')
     : `<div class="empty">Aucune alerte pour l'instant.</div>`;
 }
 $('#clear').onclick = () => { hist = []; LS.set('alerts', hist); renderHist(); };
