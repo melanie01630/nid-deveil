@@ -41,6 +41,12 @@ nav button.on{color:var(--acc2)}
 .chip{flex:none;border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:8px 14px;min-height:44px;font-weight:600;font-size:14px}
 .chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
 .chips.pick{flex-wrap:wrap;overflow:visible}
+.buy{display:grid;gap:8px;margin-top:14px}
+.buy a{display:grid;place-items:center;text-decoration:none;min-height:56px;font-size:18px}
+.quick{display:flex;gap:8px;overflow-x:auto;margin-top:12px}
+.quick a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:9px 14px;border-radius:99px;border:1.5px solid rgba(255,255,255,.6);min-height:44px;display:inline-flex;align-items:center}
+.fav .buyrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.fav .buyrow a{text-decoration:none;font-size:15px;padding:10px 14px;min-height:44px;display:inline-flex;align-items:center}
 .add{display:flex;gap:8px}.add input{flex:1;font:inherit;font-size:16px;padding:12px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);text-transform:uppercase}
 .fav{background:var(--card);border-radius:16px;padding:14px;margin-bottom:10px}
 .fav .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
@@ -85,6 +91,7 @@ nav button.on{color:var(--acc2)}
     <div class="row">
       <button class="go" id="go">▶ Démarrer la surveillance</button>
     </div>
+    <div class="quick" id="quick"></div>
     <div class="src" id="src"></div>
   </div>
 </header>
@@ -133,6 +140,9 @@ nav button.on{color:var(--acc2)}
   </section>
 
   <section id="v-set" hidden>
+    <h2>Mes plateformes</h2>
+    <p style="color:var(--mut);font-size:14px;margin:0 0 10px">Touche celles où tu as un compte. Quand une alerte arrive, Radar Crypto te propose de l'acheter directement sur tes plateformes, même si la hausse a été vue ailleurs.</p>
+    <div class="chips pick" id="mine"></div>
     <h2>Sur quelles plateformes sonner ?</h2>
     <p style="color:var(--mut);font-size:14px;margin:0 0 10px">Touche une ou plusieurs plateformes. L'alarme ne sonne que pour celles en bleu.</p>
     <div class="chips pick" id="alx"></div>
@@ -206,10 +216,9 @@ nav button.on{color:var(--acc2)}
     <div class="big" id="a-v"></div>
     <p id="a-x" style="color:var(--mut)"></p>
     <p id="a-more" style="font-weight:700;margin:0"></p>
-    <div class="row">
-      <a class="btn" id="a-open" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:inline-grid;place-items:center">Ouvrir pour trader</a>
-      <button class="btn alt" id="a-stop">J'ai vu, arrêter</button>
-    </div>
+    <div class="buy" id="a-buy"></div>
+    <p id="a-note" style="color:var(--mut);font-size:14px;margin:8px 0 0"></p>
+    <div class="row"><button class="btn alt" id="a-stop">J'ai vu, arrêter</button></div>
   </div>
 </div>
 
@@ -240,7 +249,7 @@ $('#v-set').addEventListener('change', e => {
   if (t.id === 'notif' && S.notif && 'Notification' in window && Notification.permission === 'default') Notification.requestPermission().catch(() => {});
   renderSort(); render();
 });
-$('#reset').onclick = () => { S = Object.assign({}, DEF, { al: {} }); LS.set('set', S); fillSet(); renderAl(); renderSort(); render(); };
+$('#reset').onclick = () => { S = Object.assign({}, DEF, { al: {}, mine: S.mine }); LS.set('set', S); fillSet(); renderAl(); renderSort(); render(); };
 
 /* ---------- Plateformes qui font sonner l'alarme ---------- */
 S.al = Object.assign({}, S.al || {});
@@ -262,6 +271,28 @@ $('#alx').onclick = e => {
 $('#al-all').onclick = () => { AL_IDS().forEach(id => { S.al[id] = true; S[id === 'dex' ? 'dex' : 'ex_' + id] = true; }); saveAl(); if (running) tick(); };
 $('#al-none').onclick = () => { AL_IDS().forEach(id => S.al[id] = false); saveAl(); };
 document.addEventListener('click', e => { if (e.target.closest('#al-edit')) $('#nav [data-v=set]').click(); });
+
+/* ---------- Mes plateformes (où j'ai un compte) ---------- */
+S.mine = Array.isArray(S.mine) ? S.mine : [];
+const HOME = { binance: 'https://www.binance.com/fr', bybit: 'https://www.bybit.com/fr-FR/', okx: 'https://www.okx.com/fr', mexc: 'https://www.mexc.com/fr-FR',
+  coinbase: 'https://www.coinbase.com/fr', kraken: 'https://pro.kraken.com/app', kucoin: 'https://www.kucoin.com/fr', gate: 'https://www.gate.io/fr', bitget: 'https://www.bitget.com/fr',
+  htx: 'https://www.htx.com/fr-fr/', cdc: 'https://crypto.com/exchange', bitvavo: 'https://account.bitvavo.com', bitfinex: 'https://trading.bitfinex.com', bitstamp: 'https://www.bitstamp.net' };
+const has = (id, b) => ST[id].m.has(b) || ST[id].known.has(b);
+function buyLinks(b, src) {                 // d'abord mes plateformes qui ont cette crypto, sinon celle où la hausse a été vue
+  const mine = S.mine.filter(id => EX[id] && has(id, b));
+  const ids = mine.length ? mine : src && EX[src] ? [src] : [];
+  return ids.map(id => ({ id, url: EX[id].link(b) }));
+}
+function renderMine() {
+  $('#mine').innerHTML = Object.keys(EX).map(id => { const on = S.mine.includes(id); return `<button class="chip ${on ? 'on' : ''}" data-mine="${id}" aria-pressed="${on}">${on ? '✓ ' : ''}${esc(EX[id].n)}</button>`; }).join('');
+  $('#quick').innerHTML = S.mine.map(id => `<a href="${esc(HOME[id])}" target="_blank" rel="noopener">${esc(EX[id].n)} ↗</a>`).join('');
+}
+$('#mine').onclick = e => {
+  const b = e.target.closest('[data-mine]'); if (!b) return; const id = b.dataset.mine;
+  S.mine = S.mine.includes(id) ? S.mine.filter(x => x !== id) : [...S.mine, id];
+  if (S.mine.includes(id) && !S['ex_' + id]) { S['ex_' + id] = true; fillSet(); if (running) tick(); }
+  LS.set('set', S); renderMine(); render();
+};
 
 /* ---------- Modes en un geste ---------- */
 const PRE = {
@@ -331,6 +362,7 @@ function renderFavList() {
       <label>Sonner au-dessus de ($)<input type="number" inputmode="decimal" min="0" step="any" data-f="above" value="${esc(f.above)}"></label>
       <label>Sonner en dessous de ($)<input type="number" inputmode="decimal" min="0" step="any" data-f="below" value="${esc(f.below)}"></label>
     </div>
+    <div class="buyrow" data-k="buy"></div>
     <button class="rm" data-rm="${i}">Retirer ${esc(f.b)}</button></div>`).join('')
     : `<div class="empty">Ajoute une crypto avec la case ci-dessus.</div>`;
   updateFav();
@@ -341,6 +373,7 @@ function updateFav() {
   $$('#favs .fav').forEach(el => {
     const f = FAV[+el.dataset.i]; if (!f) return; const id = favSrc(f.b), x = id && ST[id].m.get(f.b);
     const where = Object.keys(EX).filter(k => ST[k].m.has(f.b)).map(k => EX[k].n);
+    el.querySelector('[data-k=buy]').innerHTML = buyLinks(f.b, id).map((l, j) => `<a class="btn ${j ? 'alt' : ''}" href="${esc(l.url)}" target="_blank" rel="noopener">Acheter sur ${esc(EX[l.id].n)}</a>`).join('');
     el.querySelector('[data-k=p]').textContent = x ? price(x.p, EX[id].u) : '';
     el.querySelector('[data-k=ch]').innerHTML = x ? `<span>1 min ${sign(x.m)}</span><span>${S.win} min ${sign(x.w)}</span><span>24 h ${sign(x.d)}</span><span>prix de ${esc(EX[id].n)}${where.length > 1 ? ', aussi sur ' + esc(where.filter(n => n !== EX[id].n).join(', ')) : ''}</span>`
       : running ? 'Recherche du prix… Vérifie le nom (ex. BTC, ETH).' : 'Démarre la surveillance pour voir le prix en direct.';
@@ -535,7 +568,7 @@ function newListing(id, r) {
 }
 function fire(kind, id, r, val, txt, force) {
   if (!alOn(id) && !FAVK.has(kind)) return;
-  const key = (kind === 'flash' ? 'up' : kind) + id + r.b, now = Date.now();
+  const key = ({ flash: 'up', fup: 'up', fdown: 'down' }[kind] || kind) + id + r.b, now = Date.now();
   if (!force && now - (cool.get(key) || 0) < 10 * 60e3) return;
   cool.set(key, now);
   const url = r.url || EX[id]?.link(r.b) || '#';
@@ -566,7 +599,9 @@ function showAlarm(a) {
   $('#a-more').textContent = '';
   $('#a-k').textContent = KIND[a.kind]; $('#a-t').textContent = a.b; $('#a-v').textContent = a.val; $('#a-x').textContent = a.txt;
   $('#a-v').className = 'big ' + (a.kind === 'down' ? 'dn' : 'up');
-  $('#a-open').href = a.url; $('#a-open').textContent = a.kind === 'dex' ? 'Voir le memecoin' : 'Ouvrir ' + (EX[a.id]?.n || 'la plateforme');
+  const links = a.kind === 'dex' ? [{ url: a.url, t: 'Voir le memecoin' }] : buyLinks(a.b, a.id).map(l => ({ url: l.url, t: 'Acheter sur ' + EX[l.id].n }));
+  $('#a-buy').innerHTML = links.map((l, j) => `<a class="btn ${j ? 'alt' : ''}" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.t)}</a>`).join('');
+  $('#a-note').textContent = a.kind !== 'dex' && S.mine.length && !S.mine.some(id => EX[id] && has(id, a.b)) ? `${a.b} n'est sur aucune de tes plateformes : voici celle où la hausse a été vue.` : '';
   $('#alarm').classList.add('show');
   startSiren();
   notify(a);
@@ -580,7 +615,7 @@ function notify(a) {
     })).catch(() => {});
 }
 $('#a-stop').onclick = () => { stopSiren(); $('#alarm').classList.remove('show'); if (queue.length) showAlarm(queue.shift()); };
-$('#a-open').addEventListener('click', stopSiren);
+$('#a-buy').addEventListener('click', e => { if (e.target.closest('a')) stopSiren(); });
 $('#test').onclick = () => { unlockAudio(); if (S.notif && 'Notification' in window && Notification.permission === 'default') Notification.requestPermission().catch(() => {});
   showAlarm({ kind: 'up', id: 'binance', b: 'TEST', val: '+8.0 %', txt: "Ceci est un essai : c'est ce que tu entendras pour une vraie alerte.", url: 'https://www.binance.com/fr', t: Date.now() }); };
 
@@ -641,7 +676,7 @@ function renderMovers() {
   Object.keys(EX).filter(id => S['ex_' + id]).forEach(id => ST[id].m.forEach(r => { if (r.v >= S.minVol && r.p > 0) all.push([id, r]); }));
   const key = { w: r => r.w ?? -1e9, m: r => r.m ?? -1e9, f: r => r.k ?? -1e9, d: r => r.d }[sortBy];
   const list = all.sort((a, b) => key(b[1]) - key(a[1])).slice(0, 30);
-  el.innerHTML = list.length ? list.map(([id, r]) => row(EX[id].link(r.b), `${esc(r.b)} <span class="tag">${EX[id].n}</span>`,
+  el.innerHTML = list.length ? list.map(([id, r]) => row((buyLinks(r.b, id)[0] || { url: EX[id].link(r.b) }).url, `${esc(r.b)} <span class="tag">${EX[id].n}</span>`,
       `${price(r.p, EX[id].u)} · 24 h ${sign(r.d)} · vol. ${money(r.v)}${r.f ? ' · ' + money(r.f) + '/min' : ''}`,
       sortBy === 'f' ? (r.k != null ? `× ${r.k.toFixed(1)}` : '…') : sortBy === 'd' ? sign(r.d) : sign(sortBy === 'm' ? r.m : r.w))).join('')
     : `<div class="empty">${running ? 'Connexion aux plateformes…' : 'Touche « Démarrer la surveillance » pour lancer le radar.'}</div>`;
@@ -668,7 +703,7 @@ $('#nav').onclick = e => {
   scrollTo(0, 0); render();
 };
 setInterval(renderSrc, 30000);
-renderAl(); renderPre(); renderFavList(); renderSort(); renderGo(); render();
+renderMine(); renderAl(); renderPre(); renderFavList(); renderSort(); renderGo(); render();
 }
 </script>
 </body>
