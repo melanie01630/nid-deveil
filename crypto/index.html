@@ -80,11 +80,11 @@ nav button.on{color:var(--acc2)}
 
 <main class="wrap">
   <section id="v-radar">
-    <div class="note" id="tip"><b>Important :</b> laisse Radar Crypto ouvert à l'écran pour que le téléphone sonne. Quand l'appli est fermée ou le téléphone verrouillé, le navigateur l'endort et elle ne peut plus surveiller. Avec « Garder l'écran allumé » (dans Réglages), ton écran reste allumé pendant la surveillance.</div>
+    <div class="note" id="tip"><b>Important :</b> laisse Radar Crypto ouvert à l'écran pour que le téléphone sonne. Quand l'appli est fermée ou le téléphone verrouillé, le navigateur l'endort et elle ne peut plus surveiller. Avec « Garder l'écran allumé » (dans Réglages), ton écran reste allumé pendant la surveillance. Les plateformes marquées ⚡ envoient leurs prix en direct, chaque seconde.</div>
     <h2>Ce qui bouge maintenant</h2>
     <div class="chips" id="sort">
       <button class="chip on" data-s="w">Hausse sur 5 min</button>
-      <button class="chip" data-s="m">Hausse sur 1 min</button>
+      <button class="chip" data-s="m">Éclair (1 min)</button>
       <button class="chip" data-s="f">Gros achats</button>
       <button class="chip" data-s="d">Hausse sur 24 h</button>
       <button class="chip" data-s="x">Memecoins DEX</button>
@@ -115,8 +115,9 @@ nav button.on{color:var(--acc2)}
   <section id="v-set" hidden>
     <h2>Quand sonner ?</h2>
     <div class="set">
+      <label for="flash">Alerte éclair (%)<small>hausse en moins d'1 minute : la plus rapide</small><input type="number" id="flash" min="0.5" step="0.5"></label>
       <label for="pump">Forte hausse (%)<small>sur la durée ci-dessous</small><input type="number" id="pump" min="1" step="0.5"></label>
-      <label for="win">Durée (minutes)<small>de 2 à 15 minutes</small><input type="number" id="win" min="2" max="15" step="1"></label>
+      <label for="win">Durée (minutes)<small>de 1 à 15 minutes</small><input type="number" id="win" min="1" max="15" step="1"></label>
       <label for="spike">Gros achat : volume × combien ?<small>par rapport au rythme normal</small><input type="number" id="spike" min="2" step="1"></label>
       <label for="minBuy">Gros achat : montant mini ($ par minute)<input type="number" id="minBuy" min="1000" step="1000"></label>
       <label for="minVol">Volume mini sur 24 h ($)<small>pour ignorer les cryptos trop petites</small><input type="number" id="minVol" min="0" step="10000"></label>
@@ -141,7 +142,7 @@ nav button.on{color:var(--acc2)}
       <label for="ex_bitvavo">Bitvavo (en euros)<input type="checkbox" id="ex_bitvavo"></label>
       <label for="ex_bitfinex">Bitfinex<input type="checkbox" id="ex_bitfinex"></label>
       <label for="ex_bitstamp">Bitstamp<input type="checkbox" id="ex_bitstamp"></label>
-      <label for="every">Vérifier toutes les … secondes<small>plus c'est souvent, plus ça consomme d'internet : en 4G, mets 30 ou 60</small><input type="number" id="every" min="10" max="120" step="5"></label>
+      <label for="every">Autres plateformes : vérifier toutes les … secondes<small>Binance, Bybit, OKX et Kraken sont en direct (⚡). Pour les autres, plus c'est souvent, plus ça consomme d'internet</small><input type="number" id="every" min="5" max="120" step="5"></label>
       <label for="dex">Memecoins des DEX (GeckoTerminal)<input type="checkbox" id="dex"></label>
     </div>
     <h2>Comment sonner ?</h2>
@@ -172,8 +173,9 @@ nav button.on{color:var(--acc2)}
     <h3 id="a-t"></h3>
     <div class="big" id="a-v"></div>
     <p id="a-x" style="color:var(--mut)"></p>
+    <p id="a-more" style="font-weight:700;margin:0"></p>
     <div class="row">
-      <a class="btn" id="a-open" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:inline-grid;place-items:center">Voir sur la plateforme</a>
+      <a class="btn" id="a-open" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:inline-grid;place-items:center">Ouvrir pour trader</a>
       <button class="btn alt" id="a-stop">J'ai vu, arrêter</button>
     </div>
   </div>
@@ -189,16 +191,18 @@ const LS = {
 };
 
 /* ---------- Réglages ---------- */
-const DEF = { pump: 5, win: 5, spike: 5, minBuy: 50000, minVol: 200000, dexPump: 25, dexMinLiq: 20000, dump: false, listing: true,
-  ex_binance: true, ex_bybit: true, ex_okx: true, ex_mexc: true, ex_coinbase: true, ex_kraken: true, ex_kucoin: true, ex_gate: true, ex_bitget: true, ex_htx: true, ex_cdc: true, ex_bitvavo: true, ex_bitfinex: true, ex_bitstamp: true, every: 20, dex: true, sound: true, vibe: true, notif: true, wake: true };
-let S = Object.assign({}, DEF, LS.get('set', {}));
+const DEF = { flash: 2, pump: 5, win: 3, spike: 5, minBuy: 50000, minVol: 200000, dexPump: 25, dexMinLiq: 20000, dump: false, listing: true,
+  ex_binance: true, ex_bybit: true, ex_okx: true, ex_mexc: true, ex_coinbase: true, ex_kraken: true, ex_kucoin: true, ex_gate: true, ex_bitget: true, ex_htx: true, ex_cdc: true, ex_bitvavo: true, ex_bitfinex: true, ex_bitstamp: true, every: 15, dex: true, sound: true, vibe: true, notif: true, wake: true };
+const saved = LS.get('set', {});
+let S = Object.assign({}, DEF, saved);
+if (!('flash' in saved)) { S.win = DEF.win; S.every = DEF.every; }
 const fillSet = () => Object.keys(DEF).forEach(k => { const e = $('#' + k); if (!e) return; if (e.type === 'checkbox') e.checked = !!S[k]; else e.value = S[k]; });
 fillSet();
 $('#v-set').addEventListener('change', e => {
   const t = e.target; if (!(t.id in DEF)) return;
   S[t.id] = t.type === 'checkbox' ? t.checked : Math.max(0, +t.value || DEF[t.id]);
-  if (t.id === 'win') S.win = Math.min(15, Math.max(2, S.win));
-  if (t.id === 'every') { S.every = Math.min(120, Math.max(10, S.every)); if (running) { stop(); start(); } }
+  if (t.id === 'win') S.win = Math.min(15, Math.max(1, S.win));
+  if (t.id === 'every') { S.every = Math.min(120, Math.max(5, S.every)); if (running) { stop(); start(); } }
   LS.set('set', S);
   if (t.id === 'wake') wake();
   if (t.id === 'notif' && S.notif && 'Notification' in window && Notification.permission === 'default') Notification.requestPermission().catch(() => {});
@@ -256,7 +260,7 @@ const EX = {
     link: b => `https://www.bitstamp.net/markets/${b.toLowerCase()}/usd/` }
 };
 const ST = {};
-Object.keys(EX).forEach(id => ST[id] = { h: new Map(), rows: [], ok: null, err: '', t: 0, known: new Set(LS.get('known_' + id, [])) });
+Object.keys(EX).forEach(id => ST[id] = { m: new Map(), ok: null, live: false, err: '', t: 0, tr: 0, known: new Set(LS.get('known_' + id, [])) });
 const DEXST = { ok: null, t: 0, fresh: [], trend: [], boosts: [] };
 
 async function getJSON(urls) {
@@ -268,43 +272,89 @@ async function getJSON(urls) {
   throw err;
 }
 
-/* ---------- Analyse ---------- */
+/* ---------- Analyse (un point toutes les 3 secondes, avec le prix le plus bas de chaque point) ---------- */
+const STEP = 3000;
 const at = (h, ms, now) => { for (let i = h.length - 1; i >= 0; i--) if (now - h[i][0] >= ms) return h[i]; return null; };
-function analyse(id, r, h, now) {
-  const w = at(h, S.win * 60e3, now), m1 = at(h, 60e3, now);
-  r.w = w ? pct(r.p, w[1]) : null;
-  r.m = m1 ? pct(r.p, m1[1]) : null;
-  r.f = null; r.k = null;
-  if (m1) {
-    const mins = Math.max(0.25, (now - m1[0]) / 60e3);
-    r.f = Math.max(0, r.v - m1[2]) / mins;               // dollars échangés par minute, maintenant
-    const old = h[0];
-    if (old && m1[0] - old[0] >= 3 * 60e3) {
-      const base = Math.max(0, m1[2] - old[2]) / ((m1[0] - old[0]) / 60e3); // rythme normal
-      if (base > 0) r.k = r.f / base;
-    }
+let dirty = false;
+function ingest(id, rows, now) {
+  const st = ST[id], first = st.known.size === 0; let added = false;
+  for (const r of rows) {
+    if (!(r.p > 0)) continue;
+    if (!st.known.has(r.b)) { st.known.add(r.b); added = true; if (!first) newListing(id, r); }
+    let x = st.m.get(r.b); if (!x) { x = { b: r.b, h: [] }; st.m.set(r.b, x); }
+    x.p = r.p; if (r.v != null) x.v = r.v; if (r.d != null) x.d = r.d;
+    const h = x.h, last = h[h.length - 1];
+    if (!last || now - last[0] >= STEP) h.push([now, r.p, x.v, r.p]); else { last[1] = r.p; last[2] = x.v; last[3] = Math.min(last[3], r.p); }
+    while (h.length && now - h[0][0] > (S.win + 1) * 60e3) h.shift();
+    analyse(id, x, now);
   }
-  if (r.v < S.minVol || !(r.p > 0)) return;
-  if (r.w != null && r.w >= S.pump) fire('up', id, r, `+${r.w.toFixed(1)} %`, `en ${S.win} min sur ${EX[id].n}`);
-  else if (S.dump && r.w != null && r.w <= -S.pump) fire('down', id, r, `${r.w.toFixed(1)} %`, `en ${S.win} min sur ${EX[id].n}`);
-  else if (r.k != null && r.k >= S.spike && r.f >= S.minBuy && r.m > 0.3) fire('buy', id, r, `× ${r.k.toFixed(0)}`, `${money(r.f)} échangés par minute sur ${EX[id].n}, le prix monte`);
+  if (added) LS.set('known_' + id, [...st.known]);
+  st.ok = true; st.t = now; dirty = true;
+}
+function analyse(id, x, now) {
+  const h = x.h; x.w = x.m = x.f = x.k = null;
+  if (h.length < 2 || now - h[0][0] < 20e3) return;
+  let lo = Infinity, lo1 = Infinity, hi = 0;
+  for (const q of h) { if (now - q[0] <= S.win * 60e3) { lo = Math.min(lo, q[3]); hi = Math.max(hi, q[1]); } if (now - q[0] <= 60e3) lo1 = Math.min(lo1, q[3]); }
+  x.w = pct(x.p, lo); x.m = pct(x.p, lo1); const dn = pct(x.p, hi);
+  const a = at(h, 30e3, now);
+  if (a && x.v != null) {
+    x.f = Math.max(0, x.v - a[2]) / Math.max(0.2, (now - a[0]) / 60e3);   // dollars échangés par minute, maintenant
+    const o = h[0];
+    if (a[0] - o[0] >= 90e3) { const base = Math.max(0, a[2] - o[2]) / ((a[0] - o[0]) / 60e3); if (base > 0) x.k = x.f / base; }
+  }
+  if (!(x.v >= S.minVol)) return;
+  const n = EX[id].n;
+  if (x.m >= S.flash) fire('flash', id, x, `+${x.m.toFixed(1)} %`, `en moins d'1 minute sur ${n}`);
+  else if (x.w >= S.pump) fire('up', id, x, `+${x.w.toFixed(1)} %`, `en ${S.win} min sur ${n}`);
+  else if (S.dump && dn <= -S.pump) fire('down', id, x, `${dn.toFixed(1)} %`, `en ${S.win} min sur ${n}`);
+  else if (x.k != null && x.k >= S.spike && x.f >= S.minBuy && x.m > 0.3) fire('buy', id, x, `× ${x.k.toFixed(0)}`, `${money(x.f)} échangés par minute sur ${n}, le prix monte`);
+}
+async function pollEx(id) {
+  const st = ST[id];
+  if (st.live && Date.now() - st.tr < 60e3) return;          // en direct : la liste complète une fois par minute suffit
+  try { const rows = EX[id].parse(await getJSON(EX[id].urls)); st.tr = Date.now(); ingest(id, rows, st.tr); if (WS[id] && !sock[id]) openWS(id); }
+  catch (e) { if (!st.live) { st.ok = false; st.err = e.message || 'indisponible'; } }
 }
 
-async function pollEx(id) {
-  const st = ST[id], E = EX[id];
-  try {
-    const rows = E.parse(await getJSON(E.urls)), now = Date.now();
-    const first = st.known.size === 0; let added = false;
-    for (const r of rows) {
-      if (!st.known.has(r.b)) { st.known.add(r.b); added = true; if (!first) newListing(id, r); }
-      let h = st.h.get(r.b); if (!h) { h = []; st.h.set(r.b, h); }
-      h.push([now, r.p, r.v]); while (h.length && now - h[0][0] > 16 * 60e3) h.shift();
-      analyse(id, r, h, now);
-    }
-    if (added) LS.set('known_' + id, [...st.known]);
-    Object.assign(st, { rows, ok: true, err: '', t: now });
-  } catch (e) { st.ok = false; st.err = e.message || 'indisponible'; }
+/* ---------- Prix en direct (WebSocket) ---------- */
+const WS = {
+  binance: { urls: ['wss://data-stream.binance.vision/ws/!miniTicker@arr', 'wss://stream.binance.com:9443/ws/!miniTicker@arr'],
+    msg: d => Array.isArray(d) ? d.filter(x => x.s && x.s.endsWith('USDT')).map(x => ({ b: x.s.slice(0, -4), p: +x.c, v: +x.q, d: pct(+x.c, +x.o) })) : null },
+  okx: { urls: ['wss://ws.okx.com:8443/ws/v5/public'], ping: 'ping',
+    open: ws => ws.send(JSON.stringify({ op: 'subscribe', args: [{ channel: 'instruments', instType: 'SPOT' }] })),
+    msg: (d, ws) => {
+      if (d.arg && d.arg.channel === 'instruments' && d.data) {
+        const a = d.data.filter(x => x.instId.endsWith('-USDT') && x.state === 'live' && !ws._s.has(x.instId)).map(x => (ws._s.add(x.instId), { channel: 'tickers', instId: x.instId }));
+        for (let i = 0; i < a.length; i += 100) ws.send(JSON.stringify({ op: 'subscribe', args: a.slice(i, i + 100) }));
+        return null;
+      }
+      return d.arg && d.arg.channel === 'tickers' && d.data ? d.data.map(x => ({ b: x.instId.slice(0, -5), p: +x.last, v: +x.volCcy24h, d: pct(+x.last, +x.open24h) })) : null; } },
+  kraken: { urls: ['wss://ws.kraken.com/v2'], ping: '{"method":"ping"}',
+    open: ws => ws.send(JSON.stringify({ method: 'subscribe', params: { channel: 'instrument' } })),
+    msg: (d, ws) => {
+      if (d.channel === 'instrument' && d.data && d.data.pairs) {
+        const a = d.data.pairs.filter(x => /\/USD$/.test(x.symbol) && x.status === 'online' && !ws._s.has(x.symbol)).map(x => (ws._s.add(x.symbol), x.symbol));
+        for (let i = 0; i < a.length; i += 100) ws.send(JSON.stringify({ method: 'subscribe', params: { channel: 'ticker', symbol: a.slice(i, i + 100) } }));
+        return null;
+      }
+      return d.channel === 'ticker' && d.data ? d.data.map(x => ({ b: x.symbol.split('/')[0], p: +x.last, v: +x.volume * +x.vwap, d: +x.change_pct })) : null; } },
+  bybit: { urls: ['wss://stream.bybit.com/v5/public/spot'], ping: '{"op":"ping"}',
+    sub: ws => { const a = [...ST.bybit.m.keys()].map(b => 'tickers.' + b + 'USDT'); for (let i = 0; i < a.length; i += 10) ws.send(JSON.stringify({ op: 'subscribe', args: a.slice(i, i + 10) })); },
+    msg: d => d.topic && d.topic.startsWith('tickers.') && d.data ? [{ b: d.data.symbol.slice(0, -4), p: +d.data.lastPrice, v: +d.data.turnover24h, d: +d.data.price24hPcnt * 100 }] : null }
+};
+const sock = {};
+function openWS(id, k = 0) {
+  const W = WS[id]; if (!W || !running || !S['ex_' + id] || sock[id]) return;
+  if (W.sub && !ST[id].m.size) return;                          // il faut d'abord la liste des cryptos
+  let ws; try { ws = new WebSocket(W.urls[k % W.urls.length]); } catch { return; }
+  sock[id] = ws; ws._s = new Set(); let ping = null;
+  ws.onopen = () => { ST[id].live = true; ST[id].ok = true; if (W.open) W.open(ws); if (W.sub) W.sub(ws); if (W.ping) ping = setInterval(() => { try { ws.send(W.ping); } catch {} }, 20000); dirty = true; };
+  ws.onmessage = e => { if (e.data === 'pong') return; let d; try { d = JSON.parse(e.data); } catch { return; } const rows = W.msg(d, ws); if (rows && rows.length) ingest(id, rows, Date.now()); };
+  ws.onclose = () => { clearInterval(ping); ST[id].live = false; dirty = true; if (sock[id] === ws) { sock[id] = null; if (running) setTimeout(() => openWS(id, k + 1), 3000); } };
+  ws.onerror = () => { try { ws.close(); } catch {} };
 }
+function closeWS() { for (const id in sock) { const ws = sock[id]; sock[id] = null; if (ws) try { ws.close(); } catch {} ST[id].live = false; } }
 
 /* ---------- Memecoins DEX (GeckoTerminal + DexScreener) ---------- */
 function pools(j) {
@@ -333,13 +383,13 @@ async function pollDex() {
 /* ---------- Alertes ---------- */
 let hist = LS.get('alerts', []), listings = LS.get('listings', []);
 const cool = new Map();
-const KIND = { up: '🚀 Forte hausse', down: '📉 Forte baisse', buy: '💰 Gros achat', dex: '🔥 Memecoin qui s\'envole', list: '🆕 Nouveau listing' };
+const KIND = { flash: '⚡ Hausse éclair', up: '🚀 Forte hausse', down: '📉 Forte baisse', buy: '💰 Gros achat', dex: '🔥 Memecoin qui s\'envole', list: '🆕 Nouveau listing' };
 function newListing(id, r) {
   listings.unshift({ id, b: r.b, p: r.p, t: Date.now() }); listings = listings.slice(0, 200); LS.set('listings', listings);
   if (S.listing) fire('list', id, r, r.b, `vient d'apparaître sur ${EX[id].n}`, true);
 }
 function fire(kind, id, r, val, txt, force) {
-  const key = kind + id + r.b, now = Date.now();
+  const key = (kind === 'flash' ? 'up' : kind) + id + r.b, now = Date.now();
   if (!force && now - (cool.get(key) || 0) < 10 * 60e3) return;
   cool.set(key, now);
   const url = r.url || EX[id]?.link(r.b) || '#';
@@ -364,20 +414,26 @@ function stopSiren() {
   if (siren) { try { siren.o.stop(); siren.lfo.stop(); } catch {} siren = null; }
   if (navigator.vibrate) navigator.vibrate(0);
 }
+let queue = [];
 function showAlarm(a) {
+  if ($('#alarm').classList.contains('show')) { queue.push(a); $('#a-more').textContent = `+ ${queue.length} autre${queue.length > 1 ? 's' : ''} alerte${queue.length > 1 ? 's' : ''} juste après`; notify(a); return; }
+  $('#a-more').textContent = '';
   $('#a-k').textContent = KIND[a.kind]; $('#a-t').textContent = a.b; $('#a-v').textContent = a.val; $('#a-x').textContent = a.txt;
   $('#a-v').className = 'big ' + (a.kind === 'down' ? 'dn' : 'up');
-  $('#a-open').href = a.url; $('#a-open').textContent = a.kind === 'dex' ? 'Voir le memecoin' : 'Voir sur ' + (EX[a.id]?.n || 'la plateforme');
+  $('#a-open').href = a.url; $('#a-open').textContent = a.kind === 'dex' ? 'Voir le memecoin' : 'Ouvrir ' + (EX[a.id]?.n || 'la plateforme');
   $('#alarm').classList.add('show');
   startSiren();
+  notify(a);
+  render();
+}
+function notify(a) {
   if (S.vibe && navigator.vibrate) navigator.vibrate([600, 250, 600, 250, 600, 250, 1200]);
   if (S.notif && 'Notification' in window && Notification.permission === 'granted' && navigator.serviceWorker)
     navigator.serviceWorker.ready.then(reg => reg.showNotification(`${KIND[a.kind]} : ${a.b} ${a.kind === 'list' ? '' : a.val}`, {
       body: a.txt, tag: a.kind + a.b, renotify: true, requireInteraction: true, icon: 'icon-192.png', vibrate: [600, 250, 600, 250, 1200], data: { url: location.href }
     })).catch(() => {});
-  render();
 }
-$('#a-stop').onclick = () => { stopSiren(); $('#alarm').classList.remove('show'); };
+$('#a-stop').onclick = () => { stopSiren(); $('#alarm').classList.remove('show'); if (queue.length) showAlarm(queue.shift()); };
 $('#a-open').addEventListener('click', stopSiren);
 $('#test').onclick = () => { unlockAudio(); if (S.notif && 'Notification' in window && Notification.permission === 'default') Notification.requestPermission().catch(() => {});
   showAlarm({ kind: 'up', id: 'binance', b: 'TEST', val: '+8.0 %', txt: "Ceci est un essai : c'est ce que tu entendras pour une vraie alerte.", url: 'https://www.binance.com/fr', t: Date.now() }); };
@@ -395,15 +451,16 @@ document.addEventListener('visibilitychange', () => { if (document.visibilitySta
 /* ---------- Boucle ---------- */
 let running = false, timers = [], startedAt = 0;
 async function tick() { await Promise.all(Object.keys(EX).filter(id => S['ex_' + id]).map(pollEx)); render(); }
+$('#v-set').addEventListener('change', e => { if (running && e.target.id.startsWith('ex_')) { closeWS(); ['binance', 'okx', 'kraken'].forEach(id => openWS(id)); tick(); } });
 async function tickDex() { if (S.dex) { await pollDex(); render(); } }
 function start() {
   unlockAudio(); running = true; startedAt = Date.now();
   if (S.notif && 'Notification' in window && Notification.permission === 'default') Notification.requestPermission().catch(() => {});
   if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
-  tick(); tickDex(); timers = [setInterval(tick, S.every * 1000), setInterval(tickDex, 60000)];
+  ['binance', 'okx', 'kraken'].forEach(id => openWS(id)); tick(); tickDex(); timers = [setInterval(tick, S.every * 1000), setInterval(tickDex, 20000), setInterval(() => { if (dirty) { dirty = false; render(); } }, 2000)];
   wake(); renderGo(); LS.set('run', true);
 }
-function stop() { running = false; timers.forEach(clearInterval); timers = []; stopSiren(); wake(); renderGo(); LS.set('run', false); }
+function stop() { running = false; timers.forEach(clearInterval); timers = []; closeWS(); stopSiren(); wake(); renderGo(); LS.set('run', false); }
 $('#go').onclick = () => running ? stop() : start();
 
 /* ---------- Affichage ---------- */
@@ -420,10 +477,10 @@ function renderGo() {
   g.textContent = running ? '■ Surveillance en cours : toucher pour arrêter' : '▶ Démarrer la surveillance';
 }
 function renderSrc() {
-  const s = Object.keys(EX).filter(id => S['ex_' + id]).map(id => [EX[id].n, ST[id].ok]);
+  const s = Object.keys(EX).filter(id => S['ex_' + id]).map(id => [EX[id].n + (ST[id].live ? ' ⚡' : ''), ST[id].ok]);
   if (S.dex) s.push(['DEX', DEXST.ok]);
   $('#src').innerHTML = s.map(([n, ok]) => `<span class="pill"><span class="dot ${ok === true ? 'ok' : ok === false ? 'ko' : ''}"></span>${esc(n)}</span>`).join('') +
-    (running && Date.now() - startedAt < S.win * 60e3 ? `<span class="pill">Le radar se prépare : alertes de hausse dans ${Math.ceil((S.win * 60e3 - (Date.now() - startedAt)) / 60e3)} min</span>` : '');
+    (running && Date.now() - startedAt < 30e3 ? `<span class="pill">Le radar se prépare (30 secondes)</span>` : '');
 }
 function row(href, t, s, v) { return `<a class="it" href="${esc(href)}" target="_blank" rel="noopener"><div><div class="t">${t}</div><div class="s">${s}</div></div><div class="v">${v}</div></a>`; }
 function renderMovers() {
@@ -435,7 +492,7 @@ function renderMovers() {
     return;
   }
   const all = [];
-  Object.keys(EX).filter(id => S['ex_' + id]).forEach(id => ST[id].rows.forEach(r => { if (r.v >= S.minVol && r.p > 0) all.push([id, r]); }));
+  Object.keys(EX).filter(id => S['ex_' + id]).forEach(id => ST[id].m.forEach(r => { if (r.v >= S.minVol && r.p > 0) all.push([id, r]); }));
   const key = { w: r => r.w ?? -1e9, m: r => r.m ?? -1e9, f: r => r.k ?? -1e9, d: r => r.d }[sortBy];
   const list = all.sort((a, b) => key(b[1]) - key(a[1])).slice(0, 30);
   el.innerHTML = list.length ? list.map(([id, r]) => row(EX[id].link(r.b), `${esc(r.b)} <span class="tag">${EX[id].n}</span>`,
