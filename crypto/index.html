@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Radar Crypto</title>
+<meta name="description" content="Radar Crypto surveille en direct 14 plateformes (Binance, Coinbase, Kraken, Bybit, OKX, KuCoin…) et les memecoins des DEX : nouveaux listings, fortes hausses soudaines et gros achats, avec une alarme qui fait sonner le téléphone.">
+<meta name="theme-color" content="#1d2bd8">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Spectral:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#eceef8);--mut:light-dark(#5d6275,#9aa0b8);--line:light-dark(#e3e5ee,#262a40);--card:light-dark(#f3f4fa,#151729);--acc:#1d2bd8;--acc2:light-dark(#1d2bd8,#8b95ff);--up:light-dark(#08814a,#2fd27a);--dn:light-dark(#c62828,#ff6b6b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
+h1,h2{font-family:Spectral,Georgia,serif;line-height:1.05;margin:0}
+h2{font-size:26px;margin:22px 0 8px}
+a{color:var(--acc2)}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #8b95ff;outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto;padding:0 16px}
+header{background:var(--acc);color:#fff;padding:18px 0 20px}
+header h1{font-size:38px}
+header p{margin:4px 0 14px;opacity:.85;font-size:15px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.go{flex:1 1 220px;min-height:56px;border:0;border-radius:16px;background:#fff;color:var(--acc);font-weight:800;font-size:18px}
+.go.on{background:#2fd27a;color:#05210f}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.16)}
+.dot{width:9px;height:9px;border-radius:50%;background:#aaa;flex:none}
+.dot.ok{background:#2fd27a}.dot.ko{background:#ff6b6b}
+.src{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.note{background:var(--card);border-radius:14px;padding:12px 14px;font-size:14px;color:var(--mut);margin:14px 0}
+.note b{color:var(--ink)}
+nav{position:fixed;inset:auto 0 0 0;background:var(--bg);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));z-index:5;padding-bottom:env(safe-area-inset-bottom)}
+nav button{border:0;background:none;color:var(--mut);padding:10px 2px 12px;font-size:13px;font-weight:600;min-height:60px}
+nav button b{display:block;font-size:20px;line-height:1.2}
+nav button.on{color:var(--acc2)}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px}
+.chip{flex:none;border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:8px 14px;min-height:44px;font-weight:600;font-size:14px}
+.chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.list{display:flex;flex-direction:column;gap:8px}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;background:var(--card);border-radius:14px;padding:11px 14px;text-decoration:none;color:var(--ink)}
+.it .t{font-weight:700;overflow-wrap:anywhere}
+.it .s{font-size:13px;color:var(--mut)}
+.it .v{font-weight:800;text-align:end;font-variant-numeric:tabular-nums}
+.up{color:var(--up)}.dn{color:var(--dn)}
+.tag{display:inline-block;font-size:12px;font-weight:700;padding:1px 8px;border-radius:99px;background:var(--line);margin-inline-end:4px}
+.empty{color:var(--mut);font-size:15px;padding:14px;border:1.5px dashed var(--line);border-radius:14px}
+.set{display:grid;gap:12px}
+.set label{display:grid;grid-template-columns:minmax(0,1fr) 110px;align-items:center;gap:10px;background:var(--card);border-radius:14px;padding:10px 14px;font-size:15px}
+.set label small{display:block;color:var(--mut);font-size:13px}
+.set input[type=number]{font:inherit;font-size:16px;padding:10px;border-radius:10px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);width:100%}
+.set input[type=checkbox]{width:28px;height:28px;justify-self:end;accent-color:var(--acc)}
+.btn{border:0;border-radius:14px;background:var(--acc);color:#fff;font-weight:700;padding:12px 18px;min-height:48px}
+.btn.alt{background:var(--card);color:var(--ink)}
+.warn{font-size:13px;color:var(--mut);margin:24px 0}
+#alarm{position:fixed;inset:0;z-index:20;display:none;place-items:center;padding:20px;background:rgba(5,6,20,.86)}
+#alarm.show{display:grid}
+#alarm .box{background:var(--bg);border-radius:24px;padding:22px;max-width:420px;width:100%;text-align:center;animation:pulse 1s infinite alternate}
+#alarm h3{font-family:Spectral,serif;font-size:32px;margin:6px 0}
+#alarm .big{font-size:44px;font-weight:800}
+#alarm .row{justify-content:center;margin-top:16px}
+@keyframes pulse{from{box-shadow:0 0 0 0 #2fd27a}to{box-shadow:0 0 0 16px rgba(47,210,122,.25)}}
+@media (prefers-reduced-motion:reduce){#alarm .box{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Radar Crypto</h1>
+    <p>14 plateformes et les memecoins des DEX surveillés en direct, avec une alarme.</p>
+    <div class="row">
+      <button class="go" id="go">▶ Démarrer la surveillance</button>
+    </div>
+    <div class="src" id="src"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section id="v-radar">
+    <div class="note" id="tip"><b>Important :</b> laisse Radar Crypto ouvert à l'écran pour que le téléphone sonne. Quand l'appli est fermée ou le téléphone verrouillé, le navigateur l'endort et elle ne peut plus surveiller. Avec « Garder l'écran allumé » (dans Réglages), ton écran reste allumé pendant la surveillance.</div>
+    <h2>Ce qui bouge maintenant</h2>
+    <div class="chips" id="sort">
+      <button class="chip on" data-s="w">Hausse sur 5 min</button>
+      <button class="chip" data-s="m">Hausse sur 1 min</button>
+      <button class="chip" data-s="f">Gros achats</button>
+      <button class="chip" data-s="d">Hausse sur 24 h</button>
+      <button class="chip" data-s="x">Memecoins DEX</button>
+    </div>
+    <div class="list" id="movers"></div>
+  </section>
+
+  <section id="v-new" hidden>
+    <h2>Nouveaux sur les plateformes</h2>
+    <p class="s" style="color:var(--mut);font-size:14px;margin:0 0 10px">Les cryptos qui apparaissent sur l'une des plateformes surveillées depuis que tu utilises Radar Crypto.</p>
+    <div class="list" id="listings"></div>
+    <h2>Nouveaux memecoins (DEX)</h2>
+    <p style="color:var(--mut);font-size:14px;margin:0 0 10px">Les pools les plus récents, toutes blockchains. Beaucoup sont des arnaques : regarde toujours la liquidité.</p>
+    <div class="list" id="dexnew"></div>
+    <h2>Tendance sur les DEX</h2>
+    <div class="list" id="dextrend"></div>
+    <h2>Mis en avant sur DexScreener</h2>
+    <p style="color:var(--mut);font-size:14px;margin:0 0 10px">Ces tokens ont payé pour être mis en avant : c'est de la publicité, pas une recommandation.</p>
+    <div class="list" id="boosts"></div>
+  </section>
+
+  <section id="v-alerts" hidden>
+    <h2>Historique des alertes</h2>
+    <div class="list" id="hist"></div>
+    <div class="row" style="margin-top:12px"><button class="btn alt" id="clear">Effacer l'historique</button></div>
+  </section>
+
+  <section id="v-set" hidden>
+    <h2>Quand sonner ?</h2>
+    <div class="set">
+      <label for="pump">Forte hausse (%)<small>sur la durée ci-dessous</small><input type="number" id="pump" min="1" step="0.5"></label>
+      <label for="win">Durée (minutes)<small>de 2 à 15 minutes</small><input type="number" id="win" min="2" max="15" step="1"></label>
+      <label for="spike">Gros achat : volume × combien ?<small>par rapport au rythme normal</small><input type="number" id="spike" min="2" step="1"></label>
+      <label for="minBuy">Gros achat : montant mini ($ par minute)<input type="number" id="minBuy" min="1000" step="1000"></label>
+      <label for="minVol">Volume mini sur 24 h ($)<small>pour ignorer les cryptos trop petites</small><input type="number" id="minVol" min="0" step="10000"></label>
+      <label for="dexPump">Memecoin DEX : hausse sur 5 min (%)<input type="number" id="dexPump" min="5" step="5"></label>
+      <label for="dexMinLiq">Memecoin DEX : liquidité mini ($)<input type="number" id="dexMinLiq" min="0" step="5000"></label>
+      <label for="dump">Alerter aussi les fortes baisses<input type="checkbox" id="dump"></label>
+      <label for="listing">Alerter pour un nouveau listing<input type="checkbox" id="listing"></label>
+    </div>
+    <h2>Plateformes surveillées</h2>
+    <div class="set">
+      <label for="ex_binance">Binance<input type="checkbox" id="ex_binance"></label>
+      <label for="ex_bybit">Bybit<input type="checkbox" id="ex_bybit"></label>
+      <label for="ex_okx">OKX<input type="checkbox" id="ex_okx"></label>
+      <label for="ex_mexc">MEXC<input type="checkbox" id="ex_mexc"></label>
+      <label for="ex_coinbase">Coinbase<input type="checkbox" id="ex_coinbase"></label>
+      <label for="ex_kraken">Kraken<input type="checkbox" id="ex_kraken"></label>
+      <label for="ex_kucoin">KuCoin<input type="checkbox" id="ex_kucoin"></label>
+      <label for="ex_gate">Gate<input type="checkbox" id="ex_gate"></label>
+      <label for="ex_bitget">Bitget<input type="checkbox" id="ex_bitget"></label>
+      <label for="ex_htx">HTX<input type="checkbox" id="ex_htx"></label>
+      <label for="ex_cdc">Crypto.com<input type="checkbox" id="ex_cdc"></label>
+      <label for="ex_bitvavo">Bitvavo (en euros)<input type="checkbox" id="ex_bitvavo"></label>
+      <label for="ex_bitfinex">Bitfinex<input type="checkbox" id="ex_bitfinex"></label>
+      <label for="ex_bitstamp">Bitstamp<input type="checkbox" id="ex_bitstamp"></label>
+      <label for="every">Vérifier toutes les … secondes<small>plus c'est souvent, plus ça consomme d'internet : en 4G, mets 30 ou 60</small><input type="number" id="every" min="10" max="120" step="5"></label>
+      <label for="dex">Memecoins des DEX (GeckoTerminal)<input type="checkbox" id="dex"></label>
+    </div>
+    <h2>Comment sonner ?</h2>
+    <div class="set">
+      <label for="sound">Alarme sonore<input type="checkbox" id="sound"></label>
+      <label for="vibe">Vibration<input type="checkbox" id="vibe"></label>
+      <label for="notif">Notification<input type="checkbox" id="notif"></label>
+      <label for="wake">Garder l'écran allumé<small>pendant la surveillance</small><input type="checkbox" id="wake"></label>
+    </div>
+    <div class="row" style="margin-top:14px">
+      <button class="btn" id="test">🔔 Tester l'alarme</button>
+      <button class="btn alt" id="reset">Réglages par défaut</button>
+    </div>
+    <p class="warn"><b>Attention :</b> Radar Crypto ne donne aucun conseil d'investissement. Une forte hausse peut s'arrêter d'un coup, et beaucoup de memecoins sont des arnaques qui perdent presque toute leur valeur en quelques minutes. N'investis jamais plus que ce que tu peux te permettre de perdre.</p>
+  </section>
+</main>
+
+<nav id="nav">
+  <button class="on" data-v="radar"><b>📡</b>Radar</button>
+  <button data-v="new"><b>🆕</b>Nouveautés</button>
+  <button data-v="alerts"><b>🔔</b>Alertes</button>
+  <button data-v="set"><b>⚙️</b>Réglages</button>
+</nav>
+
+<div id="alarm" role="alertdialog" aria-modal="true" aria-labelledby="a-t">
+  <div class="box">
+    <div id="a-k" class="tag">Alerte</div>
+    <h3 id="a-t"></h3>
+    <div class="big" id="a-v"></div>
+    <p id="a-x" style="color:var(--mut)"></p>
+    <div class="row">
+      <a class="btn" id="a-open" href="#" target="_blank" rel="noopener" style="text-decoration:none;display:inline-grid;place-items:center">Voir sur la plateforme</a>
+      <button class="btn alt" id="a-stop">J'ai vu, arrêter</button>
+    </div>
+  </div>
+</div>
+
+<script>
+{
+const $ = s => document.querySelector(s), $$ = s => [...document.querySelectorAll(s)];
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const LS = {
+  get(k, d) { try { const v = localStorage.getItem('rc_' + k); return v ? JSON.parse(v) : d; } catch { return d; } },
+  set(k, v) { try { localStorage.setItem('rc_' + k, JSON.stringify(v)); } catch {} }
+};
+
+/* ---------- Réglages ---------- */
+const DEF = { pump: 5, win: 5, spike: 5, minBuy: 50000, minVol: 200000, dexPump: 25, dexMinLiq: 20000, dump: false, listing: true,
+  ex_binance: true, ex_bybit: true, ex_okx: true, ex_mexc: true, ex_coinbase: true, ex_kraken: true, ex_kucoin: true, ex_gate: true, ex_bitget: true, ex_htx: true, ex_cdc: true, ex_bitvavo: true, ex_bitfinex: true, ex_bitstamp: true, every: 20, dex: true, sound: true, vibe: true, notif: true, wake: true };
+let S = Object.assign({}, DEF, LS.get('set', {}));
+const fillSet = () => Object.keys(DEF).forEach(k => { const e = $('#' + k); if (!e) return; if (e.type === 'checkbox') e.checked = !!S[k]; else e.value = S[k]; });
+fillSet();
+$('#v-set').addEventListener('change', e => {
+  const t = e.target; if (!(t.id in DEF)) return;
+  S[t.id] = t.type === 'checkbox' ? t.checked : Math.max(0, +t.value || DEF[t.id]);
+  if (t.id === 'win') S.win = Math.min(15, Math.max(2, S.win));
+  if (t.id === 'every') { S.every = Math.min(120, Math.max(10, S.every)); if (running) { stop(); start(); } }
+  LS.set('set', S);
+  if (t.id === 'wake') wake();
+  if (t.id === 'notif' && S.notif && 'Notification' in window && Notification.permission === 'default') Notification.requestPermission().catch(() => {});
+  renderSort(); render();
+});
+$('#reset').onclick = () => { S = Object.assign({}, DEF); LS.set('set', S); fillSet(); renderSort(); render(); };
+
+/* ---------- Plateformes ---------- */
+const pct = (a, b) => b > 0 ? (a / b - 1) * 100 : 0;
+const EX = {
+  binance: { n: 'Binance', urls: ['https://data-api.binance.vision/api/v3/ticker/24hr?type=MINI', 'https://api.binance.com/api/v3/ticker/24hr?type=MINI'],
+    parse: j => j.filter(x => x.symbol.endsWith('USDT')).map(x => ({ b: x.symbol.slice(0, -4), p: +x.lastPrice, v: +x.quoteVolume, d: pct(+x.lastPrice, +x.openPrice) })),
+    link: b => `https://www.binance.com/fr/trade/${b}_USDT?type=spot` },
+  bybit: { n: 'Bybit', urls: ['https://api.bybit.com/v5/market/tickers?category=spot'],
+    parse: j => j.result.list.filter(x => x.symbol.endsWith('USDT')).map(x => ({ b: x.symbol.slice(0, -4), p: +x.lastPrice, v: +x.turnover24h, d: +x.price24hPcnt * 100 })),
+    link: b => `https://www.bybit.com/fr-FR/trade/spot/${b}/USDT` },
+  okx: { n: 'OKX', urls: ['https://www.okx.com/api/v5/market/tickers?instType=SPOT'],
+    parse: j => j.data.filter(x => x.instId.endsWith('-USDT')).map(x => ({ b: x.instId.slice(0, -5), p: +x.last, v: +x.volCcy24h, d: pct(+x.last, +x.open24h) })),
+    link: b => `https://www.okx.com/fr/trade-spot/${b.toLowerCase()}-usdt` },
+  mexc: { n: 'MEXC', urls: ['https://api.mexc.com/api/v3/ticker/24hr'],
+    parse: j => j.filter(x => x.symbol.endsWith('USDT')).map(x => ({ b: x.symbol.slice(0, -4), p: +x.lastPrice, v: +x.quoteVolume, d: pct(+x.lastPrice, +x.openPrice) })),
+    link: b => `https://www.mexc.com/fr-FR/exchange/${b}_USDT` },
+  coinbase: { n: 'Coinbase', urls: ['https://api.exchange.coinbase.com/products/stats'],
+    parse: j => Object.entries(j).filter(([k, x]) => k.endsWith('-USD') && x && x.stats_24hour).map(([k, x]) => { const t = x.stats_24hour;
+      return { b: k.slice(0, -4), p: +t.last, v: +t.volume * +t.last, d: pct(+t.last, +t.open) }; }),
+    link: b => `https://www.coinbase.com/advanced-trade/spot/${b}-USD` },
+  kraken: { n: 'Kraken', urls: ['https://api.kraken.com/0/public/Ticker'],
+    parse: j => Object.entries(j.result || {}).filter(([k]) => /USD$/.test(k) && !/(USDT|USDC|ZUSD)USD$/.test(k) && !k.includes('.')).map(([k, x]) => {
+      let b = k.replace(/Z?USD$/, ''); if (b.length === 4 && /^X/.test(b)) b = b.slice(1); if (b === 'XBT') b = 'BTC'; if (b === 'XDG') b = 'DOGE';
+      return { b, p: +x.c[0], v: +x.v[1] * +x.p[1], d: pct(+x.c[0], +x.o) }; }),
+    link: b => `https://pro.kraken.com/app/trade/${b.toLowerCase()}-usd` },
+  kucoin: { n: 'KuCoin', urls: ['https://api.kucoin.com/api/v1/market/allTickers'],
+    parse: j => j.data.ticker.filter(x => x.symbol.endsWith('-USDT')).map(x => ({ b: x.symbol.slice(0, -5), p: +x.last, v: +x.volValue, d: +x.changeRate * 100 })),
+    link: b => `https://www.kucoin.com/fr/trade/${b}-USDT` },
+  gate: { n: 'Gate', urls: ['https://api.gateio.ws/api/v4/spot/tickers'],
+    parse: j => j.filter(x => x.currency_pair.endsWith('_USDT')).map(x => ({ b: x.currency_pair.slice(0, -5), p: +x.last, v: +x.quote_volume, d: +x.change_percentage })),
+    link: b => `https://www.gate.io/fr/trade/${b}_USDT` },
+  bitget: { n: 'Bitget', urls: ['https://api.bitget.com/api/v2/spot/market/tickers'],
+    parse: j => j.data.filter(x => x.symbol.endsWith('USDT')).map(x => ({ b: x.symbol.slice(0, -4), p: +x.lastPr, v: +x.quoteVolume, d: +x.change24h * 100 })),
+    link: b => `https://www.bitget.com/fr/spot/${b}USDT` },
+  htx: { n: 'HTX', urls: ['https://api.huobi.pro/market/tickers'],
+    parse: j => j.data.filter(x => x.symbol.endsWith('usdt')).map(x => ({ b: x.symbol.slice(0, -4).toUpperCase(), p: +x.close, v: +x.vol, d: pct(+x.close, +x.open) })),
+    link: b => `https://www.htx.com/fr-fr/trade/${b.toLowerCase()}_usdt` },
+  cdc: { n: 'Crypto.com', urls: ['https://api.crypto.com/exchange/v1/public/get-tickers'],
+    parse: j => j.result.data.filter(x => /^[A-Z0-9]+_USD$/.test(x.i)).map(x => ({ b: x.i.split('_')[0], p: +x.a, v: +x.vv, d: +x.c * 100 })),
+    link: b => `https://crypto.com/exchange/trade/${b}_USD` },
+  bitvavo: { n: 'Bitvavo', u: '€', urls: ['https://api.bitvavo.com/v2/ticker/24h'],
+    parse: j => j.filter(x => x.market.endsWith('-EUR') && x.last).map(x => ({ b: x.market.slice(0, -4), p: +x.last, v: +x.volumeQuote, d: pct(+x.last, +x.open) })),
+    link: b => `https://account.bitvavo.com/markets/${b}-EUR` },
+  bitfinex: { n: 'Bitfinex', urls: ['https://api-pub.bitfinex.com/v2/tickers?symbols=ALL'],
+    parse: j => j.filter(x => /^t[A-Z0-9]+:?USD$/.test(x[0])).map(x => ({ b: x[0].slice(1).replace(/:?USD$/, ''), p: +x[7], v: +x[8] * +x[7], d: +x[6] * 100 })),
+    link: b => `https://trading.bitfinex.com/t/${b}:USD` },
+  bitstamp: { n: 'Bitstamp', urls: ['https://www.bitstamp.net/api/v2/ticker/'],
+    parse: j => j.filter(x => /\/USD$/.test(x.pair)).map(x => ({ b: x.pair.split('/')[0], p: +x.last, v: +x.volume * +x.last, d: pct(+x.last, +x.open_24) })),
+    link: b => `https://www.bitstamp.net/markets/${b.toLowerCase()}/usd/` }
+};
+const ST = {};
+Object.keys(EX).forEach(id => ST[id] = { h: new Map(), rows: [], ok: null, err: '', t: 0, known: new Set(LS.get('known_' + id, [])) });
+const DEXST = { ok: null, t: 0, fresh: [], trend: [], boosts: [] };
+
+async function getJSON(urls) {
+  let err;
+  for (const u of urls) {
+    try { const r = await fetch(u, { cache: 'no-store' }); if (!r.ok) throw new Error('erreur ' + r.status); return await r.json(); }
+    catch (e) { err = e; }
+  }
+  throw err;
+}
+
+/* ---------- Analyse ---------- */
+const at = (h, ms, now) => { for (let i = h.length - 1; i >= 0; i--) if (now - h[i][0] >= ms) return h[i]; return null; };
+function analyse(id, r, h, now) {
+  const w = at(h, S.win * 60e3, now), m1 = at(h, 60e3, now);
+  r.w = w ? pct(r.p, w[1]) : null;
+  r.m = m1 ? pct(r.p, m1[1]) : null;
+  r.f = null; r.k = null;
+  if (m1) {
+    const mins = Math.max(0.25, (now - m1[0]) / 60e3);
+    r.f = Math.max(0, r.v - m1[2]) / mins;               // dollars échangés par minute, maintenant
+    const old = h[0];
+    if (old && m1[0] - old[0] >= 3 * 60e3) {
+      const base = Math.max(0, m1[2] - old[2]) / ((m1[0] - old[0]) / 60e3); // rythme normal
+      if (base > 0) r.k = r.f / base;
+    }
+  }
+  if (r.v < S.minVol || !(r.p > 0)) return;
+  if (r.w != null && r.w >= S.pump) fire('up', id, r, `+${r.w.toFixed(1)} %`, `en ${S.win} min sur ${EX[id].n}`);
+  else if (S.dump && r.w != null && r.w <= -S.pump) fire('down', id, r, `${r.w.toFixed(1)} %`, `en ${S.win} min sur ${EX[id].n}`);
+  else if (r.k != null && r.k >= S.spike && r.f >= S.minBuy && r.m > 0.3) fire('buy', id, r, `× ${r.k.toFixed(0)}`, `${money(r.f)} échangés par minute sur ${EX[id].n}, le prix monte`);
+}
+
+async function pollEx(id) {
+  const st = ST[id], E = EX[id];
+  try {
+    const rows = E.parse(await getJSON(E.urls)), now = Date.now();
+    const first = st.known.size === 0; let added = false;
+    for (const r of rows) {
+      if (!st.known.has(r.b)) { st.known.add(r.b); added = true; if (!first) newListing(id, r); }
+      let h = st.h.get(r.b); if (!h) { h = []; st.h.set(r.b, h); }
+      h.push([now, r.p, r.v]); while (h.length && now - h[0][0] > 16 * 60e3) h.shift();
+      analyse(id, r, h, now);
+    }
+    if (added) LS.set('known_' + id, [...st.known]);
+    Object.assign(st, { rows, ok: true, err: '', t: now });
+  } catch (e) { st.ok = false; st.err = e.message || 'indisponible'; }
+}
+
+/* ---------- Memecoins DEX (GeckoTerminal + DexScreener) ---------- */
+function pools(j) {
+  return (j.data || []).map(p => {
+    const a = p.attributes || {}, net = p.relationships?.network?.data?.id || String(p.id).split('_')[0];
+    const tx = a.transactions?.m5 || {};
+    return { id: p.id, name: a.name, net, dex: p.relationships?.dex?.data?.id || '', addr: a.address,
+      price: +a.base_token_price_usd, liq: +a.reserve_in_usd || 0, vol: +(a.volume_usd?.h1) || 0, vol24: +(a.volume_usd?.h24) || 0,
+      m5: +(a.price_change_percentage?.m5) || 0, h1: +(a.price_change_percentage?.h1) || 0,
+      buys: +tx.buys || 0, sells: +tx.sells || 0, born: Date.parse(a.pool_created_at) || 0,
+      url: `https://www.geckoterminal.com/${net}/pools/${a.address}` };
+  });
+}
+async function pollDex() {
+  const base = 'https://api.geckoterminal.com/api/v2/networks/';
+  try {
+    const [n, t] = await Promise.all([getJSON([base + 'new_pools?include=network,dex']), getJSON([base + 'trending_pools?include=network,dex'])]);
+    DEXST.fresh = pools(n); DEXST.trend = pools(t); DEXST.ok = true; DEXST.t = Date.now();
+    for (const p of [...DEXST.trend, ...DEXST.fresh])
+      if (p.liq >= S.dexMinLiq && p.m5 >= S.dexPump && p.buys > p.sells * 1.3)
+        fire('dex', 'dex', { b: p.name, url: p.url, p: p.price }, `+${p.m5.toFixed(0)} %`, `en 5 min sur ${p.net} (${p.dex}), ${p.buys} achats pour ${p.sells} ventes`);
+  } catch (e) { DEXST.ok = false; }
+  try { DEXST.boosts = (await getJSON(['https://api.dexscreener.com/token-boosts/latest/v1'])).slice(0, 20); } catch {}
+}
+
+/* ---------- Alertes ---------- */
+let hist = LS.get('alerts', []), listings = LS.get('listings', []);
+const cool = new Map();
+const KIND = { up: '🚀 Forte hausse', down: '📉 Forte baisse', buy: '💰 Gros achat', dex: '🔥 Memecoin qui s\'envole', list: '🆕 Nouveau listing' };
+function newListing(id, r) {
+  listings.unshift({ id, b: r.b, p: r.p, t: Date.now() }); listings = listings.slice(0, 200); LS.set('listings', listings);
+  if (S.listing) fire('list', id, r, r.b, `vient d'apparaître sur ${EX[id].n}`, true);
+}
+function fire(kind, id, r, val, txt, force) {
+  const key = kind + id + r.b, now = Date.now();
+  if (!force && now - (cool.get(key) || 0) < 10 * 60e3) return;
+  cool.set(key, now);
+  const url = r.url || EX[id]?.link(r.b) || '#';
+  const a = { kind, id, b: r.b, val, txt, url, t: now };
+  hist.unshift(a); hist = hist.slice(0, 150); LS.set('alerts', hist);
+  showAlarm(a);
+}
+
+/* ---------- Son, vibration, notification ---------- */
+let ac = null, siren = null, sirenTimer = null;
+function unlockAudio() { try { ac = ac || new (window.AudioContext || window.webkitAudioContext)(); ac.resume(); } catch {} }
+function startSiren() {
+  if (!S.sound || !ac || siren) return;
+  const o = ac.createOscillator(), g = ac.createGain(), lfo = ac.createOscillator(), lg = ac.createGain();
+  o.type = 'square'; o.frequency.value = 880; lfo.frequency.value = 2.2; lg.gain.value = 380;
+  lfo.connect(lg); lg.connect(o.frequency); o.connect(g); g.connect(ac.destination); g.gain.value = 0.35;
+  o.start(); lfo.start(); siren = { o, lfo, g };
+  sirenTimer = setTimeout(stopSiren, 45000);
+}
+function stopSiren() {
+  clearTimeout(sirenTimer);
+  if (siren) { try { siren.o.stop(); siren.lfo.stop(); } catch {} siren = null; }
+  if (navigator.vibrate) navigator.vibrate(0);
+}
+function showAlarm(a) {
+  $('#a-k').textContent = KIND[a.kind]; $('#a-t').textContent = a.b; $('#a-v').textContent = a.val; $('#a-x').textContent = a.txt;
+  $('#a-v').className = 'big ' + (a.kind === 'down' ? 'dn' : 'up');
+  $('#a-open').href = a.url; $('#a-open').textContent = a.kind === 'dex' ? 'Voir le memecoin' : 'Voir sur ' + (EX[a.id]?.n || 'la plateforme');
+  $('#alarm').classList.add('show');
+  startSiren();
+  if (S.vibe && navigator.vibrate) navigator.vibrate([600, 250, 600, 250, 600, 250, 1200]);
+  if (S.notif && 'Notification' in window && Notification.permission === 'granted' && navigator.serviceWorker)
+    navigator.serviceWorker.ready.then(reg => reg.showNotification(`${KIND[a.kind]} : ${a.b} ${a.kind === 'list' ? '' : a.val}`, {
+      body: a.txt, tag: a.kind + a.b, renotify: true, requireInteraction: true, icon: 'icon-192.png', vibrate: [600, 250, 600, 250, 1200], data: { url: location.href }
+    })).catch(() => {});
+  render();
+}
+$('#a-stop').onclick = () => { stopSiren(); $('#alarm').classList.remove('show'); };
+$('#a-open').addEventListener('click', stopSiren);
+$('#test').onclick = () => { unlockAudio(); if (S.notif && 'Notification' in window && Notification.permission === 'default') Notification.requestPermission().catch(() => {});
+  showAlarm({ kind: 'up', id: 'binance', b: 'TEST', val: '+8.0 %', txt: "Ceci est un essai : c'est ce que tu entendras pour une vraie alerte.", url: 'https://www.binance.com/fr', t: Date.now() }); };
+
+/* ---------- Écran allumé ---------- */
+let lock = null;
+async function wake() {
+  try {
+    if (running && S.wake && 'wakeLock' in navigator) { if (!lock) { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => lock = null); } }
+    else if (lock) { await lock.release(); lock = null; }
+  } catch {}
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') { wake(); if (running) tick(); } });
+
+/* ---------- Boucle ---------- */
+let running = false, timers = [], startedAt = 0;
+async function tick() { await Promise.all(Object.keys(EX).filter(id => S['ex_' + id]).map(pollEx)); render(); }
+async function tickDex() { if (S.dex) { await pollDex(); render(); } }
+function start() {
+  unlockAudio(); running = true; startedAt = Date.now();
+  if (S.notif && 'Notification' in window && Notification.permission === 'default') Notification.requestPermission().catch(() => {});
+  if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+  tick(); tickDex(); timers = [setInterval(tick, S.every * 1000), setInterval(tickDex, 60000)];
+  wake(); renderGo(); LS.set('run', true);
+}
+function stop() { running = false; timers.forEach(clearInterval); timers = []; stopSiren(); wake(); renderGo(); LS.set('run', false); }
+$('#go').onclick = () => running ? stop() : start();
+
+/* ---------- Affichage ---------- */
+const money = n => n >= 1e9 ? (n / 1e9).toFixed(1) + ' Md$' : n >= 1e6 ? (n / 1e6).toFixed(1) + ' M$' : n >= 1e3 ? (n / 1e3).toFixed(0) + ' k$' : n.toFixed(0) + ' $';
+const price = (p, u = '$') => !(p > 0) ? '' : p >= 1 ? p.toLocaleString('fr-FR', { maximumFractionDigits: 2 }) + ' ' + u : p.toPrecision(3).replace('.', ',') + ' ' + u;
+const sign = n => n == null ? '…' : `<span class="${n >= 0 ? 'up' : 'dn'}">${n >= 0 ? '+' : ''}${n.toFixed(1)} %</span>`;
+const ago = t => { const m = Math.round((Date.now() - t) / 60e3); return m < 1 ? "à l'instant" : m < 60 ? `il y a ${m} min` : m < 1440 ? `il y a ${Math.round(m / 60)} h` : new Date(t).toLocaleDateString('fr-FR', { day: 'numeric', month: 'short' }); };
+let sortBy = 'w';
+function renderSort() { $$('#sort .chip').forEach(c => { c.classList.toggle('on', c.dataset.s === sortBy); if (c.dataset.s === 'w') c.textContent = `Hausse sur ${S.win} min`; }); }
+$('#sort').onclick = e => { const c = e.target.closest('.chip'); if (!c) return; sortBy = c.dataset.s; renderSort(); render(); };
+
+function renderGo() {
+  const g = $('#go'); g.classList.toggle('on', running);
+  g.textContent = running ? '■ Surveillance en cours : toucher pour arrêter' : '▶ Démarrer la surveillance';
+}
+function renderSrc() {
+  const s = Object.keys(EX).filter(id => S['ex_' + id]).map(id => [EX[id].n, ST[id].ok]);
+  if (S.dex) s.push(['DEX', DEXST.ok]);
+  $('#src').innerHTML = s.map(([n, ok]) => `<span class="pill"><span class="dot ${ok === true ? 'ok' : ok === false ? 'ko' : ''}"></span>${esc(n)}</span>`).join('') +
+    (running && Date.now() - startedAt < S.win * 60e3 ? `<span class="pill">Le radar se prépare : alertes de hausse dans ${Math.ceil((S.win * 60e3 - (Date.now() - startedAt)) / 60e3)} min</span>` : '');
+}
+function row(href, t, s, v) { return `<a class="it" href="${esc(href)}" target="_blank" rel="noopener"><div><div class="t">${t}</div><div class="s">${s}</div></div><div class="v">${v}</div></a>`; }
+function renderMovers() {
+  const el = $('#movers');
+  if (sortBy === 'x') {
+    const list = [...DEXST.trend].filter(p => p.liq >= S.dexMinLiq).sort((a, b) => b.m5 - a.m5).slice(0, 25);
+    el.innerHTML = list.length ? list.map(p => row(p.url, esc(p.name), `${esc(p.net)} · liquidité ${money(p.liq)} · ${p.buys} achats / ${p.sells} ventes en 5 min`, `${sign(p.m5)}<div class="s">1 h ${sign(p.h1)}</div>`)).join('')
+      : `<div class="empty">${running ? 'Chargement des memecoins…' : 'Touche « Démarrer la surveillance » pour voir les memecoins en direct.'}</div>`;
+    return;
+  }
+  const all = [];
+  Object.keys(EX).filter(id => S['ex_' + id]).forEach(id => ST[id].rows.forEach(r => { if (r.v >= S.minVol && r.p > 0) all.push([id, r]); }));
+  const key = { w: r => r.w ?? -1e9, m: r => r.m ?? -1e9, f: r => r.k ?? -1e9, d: r => r.d }[sortBy];
+  const list = all.sort((a, b) => key(b[1]) - key(a[1])).slice(0, 30);
+  el.innerHTML = list.length ? list.map(([id, r]) => row(EX[id].link(r.b), `${esc(r.b)} <span class="tag">${EX[id].n}</span>`,
+      `${price(r.p, EX[id].u)} · 24 h ${sign(r.d)} · vol. ${money(r.v)}${r.f ? ' · ' + money(r.f) + '/min' : ''}`,
+      sortBy === 'f' ? (r.k != null ? `× ${r.k.toFixed(1)}` : '…') : sortBy === 'd' ? sign(r.d) : sign(sortBy === 'm' ? r.m : r.w))).join('')
+    : `<div class="empty">${running ? 'Connexion aux plateformes…' : 'Touche « Démarrer la surveillance » pour lancer le radar.'}</div>`;
+}
+function renderNew() {
+  $('#listings').innerHTML = listings.length ? listings.slice(0, 50).map(l => row(EX[l.id].link(l.b), `${esc(l.b)} <span class="tag">${EX[l.id].n}</span>`, `repéré ${ago(l.t)}`, price(l.p, EX[l.id].u))).join('')
+    : `<div class="empty">Rien pour l'instant. Radar Crypto garde la liste des cryptos de chaque plateforme et te prévient dès qu'une nouvelle apparaît.</div>`;
+  const dx = (list, emp) => list.length ? list.slice(0, 25).map(p => row(p.url, esc(p.name), `${esc(p.net)} · ${p.born ? 'créé ' + ago(p.born) + ' · ' : ''}liquidité ${money(p.liq)} · vol. 1 h ${money(p.vol)}`, `${sign(p.m5)}<div class="s">5 min</div>`)).join('') : `<div class="empty">${emp}</div>`;
+  const emp = running ? 'Chargement…' : 'Démarre la surveillance pour voir cette liste.';
+  $('#dexnew').innerHTML = dx(DEXST.fresh, emp);
+  $('#dextrend').innerHTML = dx(DEXST.trend, emp);
+  $('#boosts').innerHTML = DEXST.boosts.length ? DEXST.boosts.map(b => row(b.url, esc(String(b.tokenAddress).slice(0, 6) + '…' + String(b.tokenAddress).slice(-4)) + ` <span class="tag">${esc(b.chainId)}</span>`, esc(String(b.description || '').slice(0, 110)), '')).join('') : `<div class="empty">${emp}</div>`;
+}
+function renderHist() {
+  $('#hist').innerHTML = hist.length ? hist.map(a => row(a.url, `${KIND[a.kind]} · ${esc(a.b)}`, `${esc(a.txt)} · ${ago(a.t)}`, `<span class="${a.kind === 'down' ? 'dn' : 'up'}">${esc(a.kind === 'list' ? '' : a.val)}</span>`)).join('')
+    : `<div class="empty">Aucune alerte pour l'instant.</div>`;
+}
+$('#clear').onclick = () => { hist = []; LS.set('alerts', hist); renderHist(); };
+function render() { renderSrc(); const v = $('main section:not([hidden])').id; if (v === 'v-radar') renderMovers(); if (v === 'v-new') renderNew(); if (v === 'v-alerts') renderHist(); }
+$('#nav').onclick = e => {
+  const b = e.target.closest('button'); if (!b) return;
+  $$('#nav button').forEach(x => x.classList.toggle('on', x === b));
+  $$('main section').forEach(s => s.hidden = s.id !== 'v-' + b.dataset.v);
+  scrollTo(0, 0); render();
+};
+setInterval(renderSrc, 30000);
+renderSort(); renderGo(); render();
+}
+</script>
+</body>
+</html>
