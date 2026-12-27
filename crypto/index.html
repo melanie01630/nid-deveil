@@ -243,6 +243,7 @@ nav button.on{color:var(--ink)}nav button.on svg{stroke:var(--acc2)}
       <button class="btn" id="test">🔔 Tester l'alarme</button>
       <button class="btn alt" id="reset">Réglages par défaut</button>
     </div>
+    <p class="warn">Version du 27 décembre 2026 (prix Kraken).</p>
     <p class="warn"><b>Attention :</b> Radar Crypto ne donne aucun conseil d'investissement. Une forte hausse peut s'arrêter d'un coup, et beaucoup de memecoins sont des arnaques qui perdent presque toute leur valeur en quelques minutes. N'investis jamais plus que ce que tu peux te permettre de perdre.</p>
   </section>
 </main>
@@ -321,7 +322,7 @@ document.addEventListener('click', e => { if (e.target.closest('#al-edit')) $('#
 
 /* ---------- Onglet Bitcoin ---------- */
 const BTCW = [1, 3, 5, 10, 15, 30, 60];
-let btcH = [], btcSrc = '', btcKrT = 0, btcSeeded = false, btcScale = false, btcSock = null;
+let btcH = [], btcSrc = '', btcKrT = 0, btcStart = Date.now(), btcSeeded = false, btcScale = false, btcSock = null;
 function feedBTC(id, p, now) {
   if (!(p > 0)) return;
   if (id === 'kraken') {                                   // Kraken en priorité, sinon une autre plateforme
@@ -363,6 +364,7 @@ function openBtcSock() {
 async function pollBTC() {
   openBtcSock();
   if (Date.now() - btcKrT < 15000) return;   // Kraken répond : rien d'autre à faire
+  if (Date.now() - btcStart < 12000) return;  // on laisse à Kraken le temps de se connecter avant d'aller voir ailleurs
   try { const j = await getJSON(EX.kraken.urls); const r = EX.kraken.parse(j).find(x => x.b === 'BTC'); if (r) { feedBTC('kraken', r.p, Date.now()); return; } } catch {}
   try { const j = await getJSON(['https://data-api.binance.vision/api/v3/ticker/price?symbol=BTCUSDT', 'https://api.binance.com/api/v3/ticker/price?symbol=BTCUSDT']); feedBTC('binance', +j.price, Date.now()); } catch {}
 }
@@ -380,7 +382,7 @@ function renderBTC() {
   const last = btcH[btcH.length - 1];
   $('#btc-p').textContent = last ? price(last[1]) : '…';
   const c = btcChange(w, now);
-  if (!c) { $('#btc-b').className = 'badge eq'; $('#btc-b').textContent = last ? 'Patiente…' : 'Chargement…'; $('#btc-c').textContent = ''; $('#btc-x').textContent = 'Il faut quelques secondes de données.'; }
+  if (!c || !btcKrT && Date.now() - btcStart < 12000) { $('#btc-b').className = 'badge eq'; $('#btc-b').textContent = last ? 'Patiente…' : 'Connexion à Kraken…'; $('#btc-c').textContent = ''; $('#btc-x').textContent = 'Il faut quelques secondes de données.'; }
   else {
     const k = Math.abs(c.pc) < 0.05 ? 'eq' : c.pc > 0 ? 'up' : 'dn';
     $('#btc-b').className = 'badge ' + k; $('#btc-b').textContent = k === 'up' ? '▲ Monte' : k === 'dn' ? '▼ Descend' : '● Stable';
