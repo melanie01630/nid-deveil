@@ -40,6 +40,8 @@ nav button.on{color:var(--acc2)}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 8px}
 .chip{flex:none;border:1.5px solid var(--line);background:none;color:var(--ink);border-radius:99px;padding:8px 14px;min-height:44px;font-weight:600;font-size:14px}
 .chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.chips.pick{flex-wrap:wrap;overflow:visible}
+#alsum{display:flex;justify-content:space-between;gap:10px;align-items:center}
 .list{display:flex;flex-direction:column;gap:8px}
 .it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;background:var(--card);border-radius:14px;padding:11px 14px;text-decoration:none;color:var(--ink)}
 .it .t{font-weight:700;overflow-wrap:anywhere}
@@ -81,6 +83,7 @@ nav button.on{color:var(--acc2)}
 <main class="wrap">
   <section id="v-radar">
     <div class="note" id="tip"><b>Important :</b> laisse Radar Crypto ouvert à l'écran pour que le téléphone sonne. Quand l'appli est fermée ou le téléphone verrouillé, le navigateur l'endort et elle ne peut plus surveiller. Avec « Garder l'écran allumé » (dans Réglages), ton écran reste allumé pendant la surveillance. Les plateformes marquées ⚡ envoient leurs prix en direct, chaque seconde.</div>
+    <div class="note" id="alsum"></div>
     <h2>Ce qui bouge maintenant</h2>
     <div class="chips" id="sort">
       <button class="chip on" data-s="w">Hausse sur 5 min</button>
@@ -113,6 +116,10 @@ nav button.on{color:var(--acc2)}
   </section>
 
   <section id="v-set" hidden>
+    <h2>Sur quelles plateformes sonner ?</h2>
+    <p style="color:var(--mut);font-size:14px;margin:0 0 10px">Touche une ou plusieurs plateformes. L'alarme ne sonne que pour celles en bleu.</p>
+    <div class="chips pick" id="alx"></div>
+    <div class="row" style="margin-top:6px"><button class="btn alt" id="al-all">Toutes</button><button class="btn alt" id="al-none">Aucune</button></div>
     <h2>Quand sonner ?</h2>
     <div class="set">
       <label for="flash">Alerte éclair (%)<small>hausse en moins d'1 minute : la plus rapide</small><input type="number" id="flash" min="0.5" step="0.5"></label>
@@ -208,7 +215,28 @@ $('#v-set').addEventListener('change', e => {
   if (t.id === 'notif' && S.notif && 'Notification' in window && Notification.permission === 'default') Notification.requestPermission().catch(() => {});
   renderSort(); render();
 });
-$('#reset').onclick = () => { S = Object.assign({}, DEF); LS.set('set', S); fillSet(); renderSort(); render(); };
+$('#reset').onclick = () => { S = Object.assign({}, DEF, { al: {} }); LS.set('set', S); fillSet(); renderAl(); renderSort(); render(); };
+
+/* ---------- Plateformes qui font sonner l'alarme ---------- */
+S.al = Object.assign({}, S.al || {});
+const AL_IDS = () => [...Object.keys(EX), 'dex'];
+const alName = id => id === 'dex' ? 'Memecoins DEX' : EX[id].n;
+const alOn = id => S.al[id] !== false;
+function renderAl() {
+  $('#alx').innerHTML = AL_IDS().map(id => `<button class="chip ${alOn(id) ? 'on' : ''}" data-al="${id}" aria-pressed="${alOn(id)}">${alOn(id) ? '🔔 ' : ''}${esc(alName(id))}</button>`).join('');
+  const on = AL_IDS().filter(alOn);
+  $('#alsum').innerHTML = `<span>🔔 <b>L'alarme sonne pour :</b> ${on.length === AL_IDS().length ? 'toutes les plateformes' : on.length ? esc(on.map(alName).join(', ')) : 'aucune plateforme'}</span><button class="btn alt" id="al-edit" style="flex:none">Choisir</button>`;
+}
+function saveAl() { LS.set('set', S); fillSet(); renderAl(); }
+$('#alx').onclick = e => {
+  const b = e.target.closest('[data-al]'); if (!b) return; const id = b.dataset.al;
+  S.al[id] = !alOn(id);
+  if (S.al[id]) { const k = id === 'dex' ? 'dex' : 'ex_' + id; if (!S[k]) { S[k] = true; if (running) tick(); } }
+  saveAl();
+};
+$('#al-all').onclick = () => { AL_IDS().forEach(id => { S.al[id] = true; S[id === 'dex' ? 'dex' : 'ex_' + id] = true; }); saveAl(); if (running) tick(); };
+$('#al-none').onclick = () => { AL_IDS().forEach(id => S.al[id] = false); saveAl(); };
+document.addEventListener('click', e => { if (e.target.closest('#al-edit')) $('#nav [data-v=set]').click(); });
 
 /* ---------- Plateformes ---------- */
 const pct = (a, b) => b > 0 ? (a / b - 1) * 100 : 0;
@@ -389,6 +417,7 @@ function newListing(id, r) {
   if (S.listing) fire('list', id, r, r.b, `vient d'apparaître sur ${EX[id].n}`, true);
 }
 function fire(kind, id, r, val, txt, force) {
+  if (!alOn(id)) return;
   const key = (kind === 'flash' ? 'up' : kind) + id + r.b, now = Date.now();
   if (!force && now - (cool.get(key) || 0) < 10 * 60e3) return;
   cool.set(key, now);
@@ -522,7 +551,7 @@ $('#nav').onclick = e => {
   scrollTo(0, 0); render();
 };
 setInterval(renderSrc, 30000);
-renderSort(); renderGo(); render();
+renderAl(); renderSort(); renderGo(); render();
 }
 </script>
 </body>
