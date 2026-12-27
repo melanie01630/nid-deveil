@@ -348,9 +348,9 @@ $('#al-none').onclick = () => { AL_IDS().forEach(id => S.al[id] = false); saveAl
 document.addEventListener('click', e => { if (e.target.closest('#al-edit')) $(S.fdOnly ? '#nav [data-v=fd]' : '#nav [data-v=set]').click(); });
 
 /* ---------- Onglet Bitcoin ---------- */
-const BTCW = [10, 30, 60, 180, 300, 600, 900, 1800, 3600];   // en secondes
+const BTCW = [1, 3, 5, 10, 30, 60, 180, 300, 600, 900, 1800, 3600];   // en secondes
 const dur = min => { const sec = Math.round(min * 60); return sec < 60 ? sec + ' s' : sec % 60 ? Math.floor(sec / 60) + ' min ' + (sec % 60) + ' s' : sec === 3600 ? '1 h' : sec / 60 + ' min'; };
-const secInput = (id, min) => `<label class="chip" style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px">Sur mesure <input id="${id}" type="number" inputmode="numeric" min="5" max="3600" step="1" value="${Math.round(min * 60)}" style="width:72px;font:inherit;font-size:16px;font-weight:700;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 6px"> s</label>`;
+const secInput = (id, min) => `<label class="chip" style="display:inline-flex;align-items:center;gap:6px;padding:4px 10px">Sur mesure <input id="${id}" type="number" inputmode="numeric" min="1" max="3600" step="1" value="${Math.round(min * 60)}" style="width:72px;font:inherit;font-size:16px;font-weight:700;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:4px 6px"> s</label>`;
 let btcH = [], btcSrc = '', btcKrT = 0, btcStart = Date.now(), btcSeeded = false, btcScale = false, btcSock = null;
 function feedBTC(id, p, now) {
   if (!(p > 0)) return;
@@ -438,8 +438,9 @@ function drawBTC(now, w) {
     <circle cx="${X(t1).toFixed(1)}" cy="${Y(ps[ps.length - 1]).toFixed(1)}" r="4.5" fill="${col}"/>`;
 }
 $('#btc-w').onclick = e => { const b = e.target.closest('[data-bw]'); if (!b) return; S.btcWin = +b.dataset.bw / 60; LS.set('set', S); renderBTC(); };
-$('#btc-w').addEventListener('change', e => { if (e.target.id !== 'btc-sec') return; S.btcWin = Math.min(3600, Math.max(5, +e.target.value || 300)) / 60; LS.set('set', S); e.target.blur(); renderBTC(); });
-setInterval(() => { if (!$('#v-btc').hidden && document.visibilityState === 'visible') { pollBTC(); renderBTC(); } }, 3000);
+$('#btc-w').addEventListener('change', e => { if (e.target.id !== 'btc-sec') return; S.btcWin = Math.min(3600, Math.max(1, +e.target.value || 300)) / 60; LS.set('set', S); e.target.blur(); renderBTC(); });
+let btcTick = 0;
+setInterval(() => { if (!$('#v-btc').hidden && document.visibilityState === 'visible') { if (btcTick++ % 3 === 0) pollBTC(); if (Date.now() - tapT > 900) renderBTC(); } }, 1000);
 $('#nav').addEventListener('click', e => { const b = e.target.closest('[data-v=btc]'); if (b) { seedBTC().then(() => { pollBTC(); renderBTC(); }); } });
 
 /* ---------- Kraken Funded ---------- */
@@ -486,7 +487,7 @@ function spark(h, now, min, W) {
 }
 function renderFD() {
   const now = Date.now(), w = S.fdWin;
-  if (document.activeElement?.id !== 'fd-sec') $('#fd-w').innerHTML = [10, 30, 60, 180, 300, 600, 900].map(sec => `<button class="chip ${Math.round(w * 60) === sec ? 'on' : ''}" data-fw="${sec}">${dur(sec / 60)}</button>`).join('') + secInput('fd-sec', w);
+  if (document.activeElement?.id !== 'fd-sec') $('#fd-w').innerHTML = [1, 3, 5, 10, 30, 60, 180, 300, 600, 900].map(sec => `<button class="chip ${Math.round(w * 60) === sec ? 'on' : ''}" data-fw="${sec}">${dur(sec / 60)}</button>`).join('') + secInput('fd-sec', w);
   $('#fd-note').innerHTML = (S.fdOnly ? '<b>Surveillance exclusive activée :</b> seules ces cryptos font sonner l\'alarme. ' : '') +
     (running ? 'Les prix viennent de Kraken, en direct.' : '<b>Touche « Démarrer la surveillance »</b> en haut pour que l\'alarme puisse sonner. Les prix s\'affichent déjà.');
   const rows = FD.map(f => { const h = fdH.get(f.b), k = krPx.get(f.b), c = fdChange(h, w, now); return { f, h, k, c, m1: fdChange(h, 1, now) }; })
@@ -502,13 +503,14 @@ function renderFD() {
     : '<div class="empty">Ajoute les cryptos de ton onglet Funded.</div>';
 }
 $('#fd-w').onclick = e => { const b = e.target.closest('[data-fw]'); if (!b) return; S.fdWin = +b.dataset.fw / 60; LS.set('set', S); renderFD(); };
-$('#fd-w').addEventListener('change', e => { if (e.target.id !== 'fd-sec') return; e.stopPropagation(); S.fdWin = Math.min(3600, Math.max(5, +e.target.value || 300)) / 60; LS.set('set', S); e.target.blur(); renderFD(); });
+$('#fd-w').addEventListener('change', e => { if (e.target.id !== 'fd-sec') return; e.stopPropagation(); S.fdWin = Math.min(3600, Math.max(1, +e.target.value || 300)) / 60; LS.set('set', S); e.target.blur(); renderFD(); });
 $('#fd-add').addEventListener('submit', e => { e.preventDefault();
   const names = $('#fd-sym').value.toUpperCase().split(/[\s,;+]+/).map(x => x.replace(/[^A-Z0-9]/g, '')).filter(Boolean);
   names.forEach(b => { if (!FD.some(f => f.b === b)) FD.push({ b }); }); if (names.length) saveFD(); $('#fd-sym').value = ''; renderFD(); });
 $('#fd-list').addEventListener('click', e => { const b = e.target.closest('[data-fdrm]'); if (!b) return; FD = FD.filter(f => f.b !== b.dataset.fdrm); fdH.delete(b.dataset.fdrm); saveFD(); renderFD(); });
 $('#v-fd').addEventListener('change', e => { const t = e.target; if (!(t.id in DEF)) return; S[t.id] = t.type === 'checkbox' ? t.checked : Math.max(0, +t.value || 0); LS.set('set', S); renderFD(); renderAl(); });
-setInterval(() => { if (!$('#v-fd').hidden && document.visibilityState === 'visible') renderFD(); }, 2000);
+let tapT = 0; document.addEventListener('pointerdown', () => tapT = Date.now(), true);   // ne pas redessiner pendant un toucher
+setInterval(() => { if (!$('#v-fd').hidden && document.visibilityState === 'visible' && Date.now() - tapT > 900) renderFD(); }, 1000);
 
 /* ---------- Mes plateformes (où j'ai un compte) ---------- */
 S.mine = Array.isArray(S.mine) ? S.mine : [];
