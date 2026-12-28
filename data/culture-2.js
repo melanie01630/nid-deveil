@@ -18,7 +18,8 @@ Object.assign(window.CULTURE, {
     "Quel pharaon est célèbre pour son tombeau découvert presque intact en 1922 ?|Toutânkhamon;Ramsès II;Khéops|Découvert par Howard Carter.",
     "En quelle année les frères Wright ont-ils réussi le premier vol en avion motorisé ?|1903;1869;1927|Le 17 décembre 1903, leur avion a volé 12 secondes aux États-Unis.",
     "En quelle année l'Empire romain d'Occident a-t-il disparu ?|476;1453;800|En 476, le dernier empereur d'Occident est déposé. Cette date marque souvent le début du Moyen Âge.",
-    "Que commémore-t-on en France le 8 mai ?|La victoire de 1945 en Europe;L'armistice de 1918;La prise de la Bastille|Le 8 mai 1945, l'Allemagne nazie capitule et la guerre se termine en Europe."
+    "Que commémore-t-on en France le 8 mai ?|La victoire de 1945 en Europe;L'armistice de 1918;La prise de la Bastille|Le 8 mai 1945, l'Allemagne nazie capitule et la guerre se termine en Europe.",
+    "Quelle ville était la capitale de l'Empire inca ?|Cuzco;Lima;Mexico|Cuzco, au Pérou, était le cœur de l'Empire inca avant l'arrivée des Espagnols au XVIe siècle."
   ],
   perso: [
     "Qui a proposé la théorie de l'évolution par la sélection naturelle ?|Charles Darwin;Gregor Mendel;Louis Pasteur|« L'Origine des espèces » paraît en 1859.",
@@ -33,7 +34,8 @@ Object.assign(window.CULTURE, {
     "Quelle chanteuse et résistante, d'origine américaine, est entrée au Panthéon en 2021 ?|Joséphine Baker;Édith Piaf;Nina Simone|Première femme noire au Panthéon.",
     "Quel peintre espagnol a cofondé le cubisme ?|Pablo Picasso;Salvador Dalí;Francisco Goya|Avec Georges Braque, vers 1907.",
     "Quel physicien britannique, atteint de la maladie de Charcot, est célèbre pour ses travaux sur les trous noirs ?|Stephen Hawking;Albert Einstein;Carl Sagan|Il a écrit « Une brève histoire du temps ».",
-    "Quel savant français a inventé à 19 ans la Pascaline, une des premières machines à calculer ?|Blaise Pascal;René Descartes;Voltaire|Blaise Pascal l'a créée vers 1642 pour aider son père à faire ses comptes."
+    "Quel savant français a inventé à 19 ans la Pascaline, une des premières machines à calculer ?|Blaise Pascal;René Descartes;Voltaire|Blaise Pascal l'a créée vers 1642 pour aider son père à faire ses comptes.",
+    "Quel savant anglais a énoncé la loi de la gravitation universelle au XVIIe siècle ?|Isaac Newton;Galilée;Albert Einstein|Selon une anecdote célèbre, Newton y aurait réfléchi en voyant tomber une pomme."
   ],
   geo: [
     "Quelle est la capitale de l'Allemagne ?|Berlin;Munich;Francfort|Berlin est redevenue capitale après la réunification de 1990.",
@@ -49,6 +51,7 @@ Object.assign(window.CULTURE, {
     "Quelle est la capitale du Sénégal ?|Dakar;Abidjan;Bamako|Abidjan est en Côte d'Ivoire, Bamako au Mali.",
     "Combien de pays composent l'Union européenne en 2026 ?|27;28;30|Depuis le départ du Royaume-Uni en 2020.",
     "Quel est le plus haut sommet d'Afrique ?|Le Kilimandjaro;Le mont Kenya;Le mont Toubkal|Ce volcan de Tanzanie culmine à environ 5 895 mètres.",
+    "Quelle chaîne de montagnes forme la frontière entre la France et l'Espagne ?|Les Pyrénées;Les Alpes;Le Jura|Les Pyrénées s'étendent de l'océan Atlantique à la mer Méditerranée."
   ],
   sci: [
     "Quelle particule porte une charge négative ?|L'électron;Le proton;Le neutron|Le proton est positif, le neutron neutre.",
@@ -77,7 +80,8 @@ Object.assign(window.CULTURE, {
     "Quel réalisateur a créé la saga « Star Wars » ?|George Lucas;Steven Spielberg;James Cameron|Le premier film, « La Guerre des étoiles », est sorti en 1977.",
     "Dans quelle ville se déroule chaque année en mai le plus célèbre festival de cinéma de France ?|Cannes;Deauville;Lyon|Le Festival de Cannes existe depuis 1946. Le meilleur film reçoit la Palme d'or.",
     "Qui a réalisé la trilogie « Le Seigneur des anneaux » ?|Peter Jackson;Steven Spielberg;Christopher Nolan|Ce réalisateur néo-zélandais a tourné les trois films dans son pays, au début des années 2000.",
-    "Dans « Kiki la petite sorcière » de Miyazaki, quel travail Kiki fait-elle ?|Elle livre des colis sur son balai;Elle est maîtresse d'école;Elle est pirate|Kiki s'installe dans une ville au bord de la mer et ouvre un service de livraison volante."
+    "Dans « Kiki la petite sorcière » de Miyazaki, quel travail Kiki fait-elle ?|Elle livre des colis sur son balai;Elle est maîtresse d'école;Elle est pirate|Kiki s'installe dans une ville au bord de la mer et ouvre un service de livraison volante.",
+    "Quelle série se déroule dans la petite ville d'Hawkins, où des enfants affrontent des créatures d'un monde parallèle ?|Stranger Things;Dark;Mercredi|La série de Netflix, lancée en 2016, se passe dans les années 1980."
   ],
   mus: [
     "Quel chanteur belge a chanté « Alors on danse » ?|Stromae;Angèle;Jacques Brel|Le titre est sorti en 2009.",
@@ -91,7 +95,8 @@ Object.assign(window.CULTURE, {
     "De quel instrument jouait le jazzman Louis Armstrong ?|La trompette;Le piano;La contrebasse|Louis Armstrong était trompettiste et chanteur.",
     "Quel chanteur britannique a sorti les albums « ÷ (Divide) » et « = (Equals) » ?|Ed Sheeran;Harry Styles;Sam Smith|Ed Sheeran donne des noms de symboles mathématiques à ses albums.",
     "Quel style de musique, né en Jamaïque, a été rendu célèbre par Bob Marley ?|Le reggae;Le rap;Le jazz|Le reggae est né à la fin des années 1960 en Jamaïque.",
-    "Quel groupe de rock irlandais a pour chanteur Bono ?|U2;Coldplay;Oasis|U2 est né à Dublin à la fin des années 1970."
+    "Quel groupe de rock irlandais a pour chanteur Bono ?|U2;Coldplay;Oasis|U2 est né à Dublin à la fin des années 1970.",
+    "De quel pays vient le groupe BTS ?|La Corée du Sud;Le Japon;La Chine|BTS est l'un des groupes de K-pop les plus connus au monde. Le K de K-pop veut dire Korea."
   ],
   sport: [
     "Quel athlète jamaïcain détient le record du monde du 100 m ?|Usain Bolt;Carl Lewis;Christian Coleman|9,58 secondes en 2009.",
@@ -105,7 +110,8 @@ Object.assign(window.CULTURE, {
     "En Grand Chelem, combien de sets un joueur doit-il gagner pour remporter un match masculin ?|3;2;4|Les matchs masculins de Grand Chelem se jouent au meilleur des cinq sets.",
     "Dans quel sport utilise-t-on une raquette et un volant ?|Le badminton;Le tennis de table;Le squash|Le volant est fait de plumes ou de plastique : c'est le projectile le plus rapide des sports de raquette.",
     "Quel sport d'hiver se joue sur la glace avec des pierres en granit et des balais ?|Le curling;Le bobsleigh;Le biathlon|Les joueurs balaient la glace devant la pierre pour l'aider à glisser plus loin.",
-    "Combien de joueurs par équipe sont dans l'eau au water-polo ?|7;6;5|Six joueurs et un gardien par équipe."
+    "Combien de joueurs par équipe sont dans l'eau au water-polo ?|7;6;5|Six joueurs et un gardien par équipe.",
+    "Dans quelle discipline la Française Marie-José Pérec a-t-elle été triple championne olympique ?|L'athlétisme;La natation;Le judo|Elle a gagné le 400 mètres en 1992, puis le 200 et le 400 mètres aux Jeux d'Atlanta en 1996."
   ],
   art: [
     "Qui a écrit « Roméo et Juliette » ?|William Shakespeare;Molière;Victor Hugo|Une tragédie de la fin du XVIe siècle.",
@@ -119,7 +125,8 @@ Object.assign(window.CULTURE, {
     "Quel écrivain russe a écrit « Guerre et Paix » ?|Léon Tolstoï;Fiodor Dostoïevski;Alexandre Pouchkine|Ce très long roman raconte la Russie au temps des guerres contre Napoléon.",
     "Quelle romancière anglaise a écrit « Orgueil et Préjugés », publié en 1813 ?|Jane Austen;Emily Brontë;Agatha Christie|Le roman raconte l'histoire d'Elizabeth Bennet et de M. Darcy. Il est souvent adapté au cinéma et en série.",
     "Quel poète a écrit « Le Dormeur du val » ?|Arthur Rimbaud;Paul Verlaine;Charles Baudelaire|Rimbaud a écrit ce sonnet en 1870, à seulement 16 ans.",
-    "Quelle romancière a créé le détective belge Hercule Poirot ?|Agatha Christie;Mary Shelley;Jane Austen|Agatha Christie a écrit plus de trente romans avec Hercule Poirot."
+    "Quelle romancière a créé le détective belge Hercule Poirot ?|Agatha Christie;Mary Shelley;Jane Austen|Agatha Christie a écrit plus de trente romans avec Hercule Poirot.",
+    "Qui a écrit la pièce de théâtre « Le Cid », en 1637 ?|Pierre Corneille;Molière;Jean Racine|« Le Cid » raconte le déchirement de Rodrigue entre l'amour et l'honneur de sa famille."
   ],
   nat: [
     "Quel est le mammifère marin le plus intelligent selon de nombreux chercheurs ?|Le dauphin;Le phoque;Le lamantin|Il utilise même des outils.",
@@ -133,7 +140,8 @@ Object.assign(window.CULTURE, {
     "Quel animal des montagnes change de pelage et devient blanc en hiver ?|L'hermine;Le blaireau;Le sanglier|En hiver, le pelage de l'hermine devient blanc, sauf le bout de la queue qui reste noir.",
     "Combien d'années un arbre peut-il mettre pour devenir un sapin de Noël de 2 mètres ?|Environ 7 à 10 ans;Environ 1 an;Environ 50 ans|Un sapin de Noël met environ 7 à 10 ans à pousser avant d'être coupé.",
     "Quel petit amphibien du Mexique peut faire repousser une patte perdue ?|L'axolotl;La grenouille verte;Le crapaud|L'axolotl peut régénérer ses membres et même une partie de certains organes : les scientifiques l'étudient beaucoup.",
-    "Combien de pattes a un homard ?|10;8;6|Le homard est un décapode : il a dix pattes, dont les deux grosses pinces."
+    "Combien de pattes a un homard ?|10;8;6|Le homard est un décapode : il a dix pattes, dont les deux grosses pinces.",
+    "Comment appelle-t-on un animal qui mange à la fois des plantes et de la viande ?|Un omnivore;Un herbivore;Un carnivore|L'ours, le cochon et l'être humain sont des omnivores."
   ],
   lang: [
     "Que signifie l'expression « avoir le compas dans l'œil » ?|Évaluer précisément à vue d'œil;Avoir mal aux yeux;Être distrait|Elle vient des métiers manuels.",
@@ -147,7 +155,8 @@ Object.assign(window.CULTURE, {
     "Que veut dire « mettre la main à la pâte » ?|Participer au travail;Faire un gâteau;Se salir les mains|L'expression veut dire aider, participer soi-même à une tâche.",
     "Que veut dire « avoir le cœur sur la main » ?|Être très généreux;Être amoureux;Avoir mal au cœur|On le dit de quelqu'un qui donne et aide facilement les autres.",
     "D'où vient le nom du mois de « janvier » ?|Du dieu romain Janus;Du mot latin pour la neige;D'un empereur romain|Janus, dieu des portes et des passages, avait deux visages : l'un tourné vers le passé, l'autre vers l'avenir.",
-    "De quelle langue vient le mot « kayak » ?|D'une langue des Inuits;Du japonais;Du russe|Les Inuits de l'Arctique utilisaient le kayak pour chasser en mer."
+    "De quelle langue vient le mot « kayak » ?|D'une langue des Inuits;Du japonais;Du russe|Les Inuits de l'Arctique utilisaient le kayak pour chasser en mer.",
+    "Que veut dire « être tiré à quatre épingles » ?|Être très bien habillé;Être couvert de piqûres;Être en retard|Autrefois, on attachait les vêtements avec des épingles : être tiré à quatre épingles, c'est être habillé avec grand soin."
   ],
   cuis: [
     "De quel pays vient le guacamole ?|Le Mexique;L'Inde;La Grèce|C'est une purée d'avocat avec du citron vert, de l'oignon et de la coriandre.",
@@ -161,7 +170,8 @@ Object.assign(window.CULTURE, {
     "Quelle céréale utilise-t-on pour faire un risotto ?|Le riz;Le blé;L'orge|Le risotto est un plat italien de riz cuit lentement dans du bouillon.",
     "Quel fromage italien utilise-t-on dans le tiramisu ?|Le mascarpone;La mozzarella;Le parmesan|Le mascarpone est un fromage très crémeux qu'on mélange avec des œufs et du sucre.",
     "Quel fruit est l'ingrédient principal de la tarte Tatin ?|La pomme;La poire;La prune|C'est une tarte renversée : les pommes caramélisées cuisent sous la pâte, puis on retourne la tarte.",
-    "Avec quelle céréale prépare-t-on la polenta ?|Le maïs;Le riz;L'avoine|La polenta, plat du nord de l'Italie, est faite avec de la semoule de maïs."
+    "Avec quelle céréale prépare-t-on la polenta ?|Le maïs;Le riz;L'avoine|La polenta, plat du nord de l'Italie, est faite avec de la semoule de maïs.",
+    "Quelle sauce italienne est faite de basilic, de pignons de pin, de parmesan et d'huile d'olive ?|Le pesto;La carbonara;La bolognaise|Le pesto vient de Gênes, en Italie. On l'écrase traditionnellement au mortier."
   ],
   star: [
     "Quel acteur joue Paul Atréides dans les films « Dune » ?|Timothée Chalamet;Tom Holland;Robert Pattinson|Timothée Chalamet joue Paul Atréides depuis le premier film, sorti en 2021.",
@@ -174,7 +184,9 @@ Object.assign(window.CULTURE, {
     "Quel club Kylian Mbappé a-t-il rejoint à l'été 2024, après le PSG ?|Le Real Madrid;Le FC Barcelone;Manchester City|Il a signé au Real Madrid, le club dont il rêvait depuis l'enfance.",
     "Quelle actrice a joué Hermione Granger dans les huit films Harry Potter ?|Emma Watson;Emma Stone;Keira Knightley|Elle a joué ce rôle de 2001 à 2011, avec Daniel Radcliffe et Rupert Grint.",
     "Quel artiste belge a sorti l'album « Multitude » en 2022 ?|Stromae;Angèle;Damso|Multitude est le troisième album de Stromae, sorti en mars 2022.",
-    "Quelle chanteuse française a fini deuxième de l'Eurovision 2021 avec « Voilà » ?|Barbara Pravi;Louane;Zaz|Barbara Pravi a offert à la France sa meilleure place depuis des années."
+    "Quelle chanteuse française a fini deuxième de l'Eurovision 2021 avec « Voilà » ?|Barbara Pravi;Louane;Zaz|Barbara Pravi a offert à la France sa meilleure place depuis des années.",
+    "Quelle chanteuse a sorti le tube « Flowers » en 2023 ?|Miley Cyrus;Dua Lipa;Billie Eilish|« Flowers » a été l'une des chansons les plus écoutées dans le monde en 2023.",
+    "Quel joueur de tennis espagnol a remporté Roland-Garros 14 fois ?|Rafael Nadal;Carlos Alcaraz;Novak Djokovic|Surnommé le roi de la terre battue, Rafael Nadal a gagné son premier Roland-Garros en 2005 et son dernier en 2022."
   ]
 },
 adultes: {
@@ -199,7 +211,9 @@ adultes: {
     "Quel traité, signé en 1992, a créé l'Union européenne ?|Le traité de Maastricht;Le traité de Rome;Le traité de Lisbonne|Signé le 7 février 1992 aux Pays-Bas, il a aussi préparé la monnaie unique.",
     "En quelle année la Sécurité sociale a-t-elle été créée en France ?|1945;1936;1968|Elle est créée par les ordonnances d'octobre 1945, après la Libération.",
     "Quelle ville a accueilli les premiers Jeux olympiques modernes, en 1896 ?|Athènes;Paris;Londres|Ils ont été relancés à l'initiative de Pierre de Coubertin. Paris a accueilli les suivants, en 1900.",
-    "En quelle année le tunnel sous la Manche a-t-il été inauguré ?|1994;1984;2004|Il a été inauguré le 6 mai 1994 par la reine Élisabeth II et François Mitterrand."
+    "En quelle année le tunnel sous la Manche a-t-il été inauguré ?|1994;1984;2004|Il a été inauguré le 6 mai 1994 par la reine Élisabeth II et François Mitterrand.",
+    "En quelle année François Ier remporte-t-il la bataille de Marignan ?|1515;1415;1610|La victoire de Marignan, en Italie, a lieu les 13 et 14 septembre 1515, au début du règne de François Ier.",
+    "Quel empereur romain a fait construire un long mur dans le nord de l'actuelle Angleterre ?|Hadrien;Néron;Auguste|Le mur d'Hadrien, commencé vers 122, protégeait la province de Bretagne romaine. Il est classé au patrimoine mondial."
   ],
   perso: [
     "Qui a découvert la pénicilline en 1928 ?|Alexander Fleming;Louis Pasteur;Robert Koch|Le premier antibiotique.",
@@ -222,7 +236,9 @@ adultes: {
     "Quel naturaliste britannique a publié « L'Origine des espèces » en 1859 ?|Charles Darwin;Gregor Mendel;Jean-Baptiste Lamarck|Darwin y explique l'évolution des espèces par la sélection naturelle.",
     "Quelle femme est la première à être entrée au Panthéon pour ses propres mérites, en 1995 ?|Marie Curie;Simone Veil;Joséphine Baker|Elle y a été transférée avec son mari Pierre en 1995. Simone Veil y est entrée en 2018, Joséphine Baker en 2021.",
     "Quel inventeur français a réalisé l'une des plus anciennes photographies connues, vers 1827 ?|Nicéphore Niépce;Louis Daguerre;Louis Lumière|Sa vue depuis une fenêtre de sa maison de Saint-Loup-de-Varennes a demandé des heures de pose.",
-    "Quel médecin anglais a mis au point le premier vaccin, contre la variole, en 1796 ?|Edward Jenner;Louis Pasteur;Robert Koch|Jenner a utilisé la vaccine des vaches, d'où le mot vaccin."
+    "Quel médecin anglais a mis au point le premier vaccin, contre la variole, en 1796 ?|Edward Jenner;Louis Pasteur;Robert Koch|Jenner a utilisé la vaccine des vaches, d'où le mot vaccin.",
+    "Qui a fondé la Croix-Rouge ?|Henri Dunant;Florence Nightingale;Louis Pasteur|Bouleversé par la bataille de Solférino en 1859, le Suisse Henri Dunant a reçu le premier prix Nobel de la paix en 1901.",
+    "Quelle Française a été la première femme au monde à obtenir un brevet de pilote d'avion, en 1910 ?|Raymonde de Laroche;Hélène Boucher;Adrienne Bolland|Elle a obtenu son brevet le 8 mars 1910, une date devenue un symbole pour les femmes aviatrices."
   ],
   geo: [
     "Quelle est la capitale de la Nouvelle-Zélande ?|Wellington;Auckland;Christchurch|Auckland est la plus grande ville.",
@@ -244,7 +260,9 @@ adultes: {
     "Quelle est la capitale de la Norvège ?|Oslo;Bergen;Stockholm|Stockholm est la capitale de la Suède. Bergen est la deuxième ville de Norvège.",
     "Quelle rivière se jette dans le Rhône à Lyon ?|La Saône;La Loire;L'Isère|Le Rhône et la Saône se rejoignent au sud de Lyon, au quartier du Confluent.",
     "Quelle est la capitale de la Finlande ?|Helsinki;Tallinn;Turku|Helsinki est au bord de la mer Baltique, face à Tallinn, la capitale de l'Estonie.",
-    "Quelle île française est surnommée « l'île de Beauté » ?|La Corse;La Sardaigne;Belle-Île|La Corse doit ce surnom à ses montagnes, ses plages et ses villages."
+    "Quelle île française est surnommée « l'île de Beauté » ?|La Corse;La Sardaigne;Belle-Île|La Corse doit ce surnom à ses montagnes, ses plages et ses villages.",
+    "De quel pays Oslo est-elle la capitale ?|La Norvège;La Suède;Le Danemark|Oslo est au fond d'un long fjord. C'est là qu'est remis chaque année le prix Nobel de la paix.",
+    "Dans quelle mer, très salée, flotte-t-on presque sans effort ?|La mer Morte;La mer Rouge;La mer Noire|La mer Morte, entre Israël, la Cisjordanie et la Jordanie, est environ dix fois plus salée que l'océan."
   ],
   sci: [
     "Quel est l'élément chimique le plus abondant dans l'univers ?|L'hydrogène;L'oxygène;Le carbone|Les étoiles sont surtout faites d'hydrogène.",
@@ -266,7 +284,9 @@ adultes: {
     "Quel est l'os le plus long du corps humain ?|Le fémur;Le tibia;L'humérus|Le fémur, l'os de la cuisse, mesure environ un quart de la taille d'une personne.",
     "Quel métal est liquide à température ambiante ?|Le mercure;Le plomb;L'étain|On l'utilisait autrefois dans les thermomètres, aujourd'hui interdits car il est toxique.",
     "Quelle unité mesure la quantité de matière en chimie ?|La mole;Le kelvin;Le candela|La mole fait partie des sept unités de base du système international.",
-    "Quel est le symbole chimique du sodium ?|Na;So;Sd|Na vient de son nom latin, natrium."
+    "Quel est le symbole chimique du sodium ?|Na;So;Sd|Na vient de son nom latin, natrium.",
+    "Quel métal conduit le mieux l'électricité ?|L'argent;Le cuivre;L'or|L'argent est le meilleur conducteur, mais le cuivre, presque aussi bon et bien moins cher, est utilisé dans les câbles.",
+    "À combien de degrés Fahrenheit correspond 0 °C ?|32 °F;0 °F;100 °F|L'eau gèle à 32 °F et bout à 212 °F. Cette échelle est surtout utilisée aux États-Unis."
   ],
   cine: [
     "Quel film a remporté 11 Oscars, comme « Titanic » et « Ben-Hur » ?|Le Seigneur des anneaux : Le Retour du roi;Avatar;Forrest Gump|Trois films détiennent ce record.",
@@ -289,6 +309,8 @@ adultes: {
     "Quel film de Jacques Audiard a reçu le Prix du jury au Festival de Cannes en 2024 ?|Emilia Pérez;Un prophète;De rouille et d'os|Ses quatre actrices ont aussi reçu ensemble le prix d'interprétation féminine.",
     "Quel réalisateur a tourné « Les Parapluies de Cherbourg » ?|Jacques Demy;François Truffaut;Claude Lelouch|Ce film entièrement chanté, avec Catherine Deneuve, a reçu la Palme d'or en 1964.",
     "Quel cinéaste a créé le personnage de monsieur Hulot ?|Jacques Tati;Louis de Funès;Pierre Étaix|On le découvre dans « Les Vacances de monsieur Hulot », sorti en 1953.",
+    "Dans quel film Louis de Funès joue-t-il un critique gastronomique face à Coluche ?|L'Aile ou la Cuisse;La Grande Vadrouille;Le Corniaud|Dans ce film de Claude Zidi sorti en 1976, il dirige un célèbre guide des restaurants.",
+    "Qui joue aux côtés de Dany Boon dans « Bienvenue chez les Ch'tis » ?|Kad Merad;Gad Elmaleh;Franck Dubosc|Sorti en 2008, le film a attiré plus de 20 millions de spectateurs en France."
   ],
   mus: [
     "Quelle chanteuse québécoise a chanté « My Heart Will Go On » ?|Céline Dion;Lara Fabian;Mylène Farmer|La chanson du film « Titanic ».",
@@ -310,7 +332,9 @@ adultes: {
     "Quelle chanteuse a rendu célèbre « Non, je ne regrette rien » en 1960 ?|Édith Piaf;Barbara;Dalida|La chanson a été écrite par Michel Vaucaire et composée par Charles Dumont.",
     "De quel instrument jouait le musicien de jazz manouche Django Reinhardt ?|La guitare;Le violon;Le piano|Il jouait de façon virtuose alors que deux doigts de sa main gauche avaient été abîmés dans un incendie.",
     "De quel instrument jouait le jazzman Miles Davis ?|La trompette;Le saxophone;Le piano|Miles Davis est l'un des grands trompettistes de jazz, avec l'album Kind of Blue en 1959.",
-    "Quel chanteur a sorti « Foule sentimentale » en 1993 ?|Alain Souchon;Francis Cabrel;Renaud|La chanson d'Alain Souchon parle de notre envie d'idéal face à la société de consommation."
+    "Quel chanteur a sorti « Foule sentimentale » en 1993 ?|Alain Souchon;Francis Cabrel;Renaud|La chanson d'Alain Souchon parle de notre envie d'idéal face à la société de consommation.",
+    "Quel duo français a sorti « Get Lucky » en 2013 ?|Daft Punk;Justice;Air|Le titre, chanté avec Pharrell Williams, figure sur l'album « Random Access Memories ».",
+    "Quel chanteur a écrit et chanté « Les Copains d'abord » ?|Georges Brassens;Jacques Brel;Renaud|Cette chanson de 1964 a été écrite pour le film « Les Copains » d'Yves Robert."
   ],
   star: [
     "Quel footballeur argentin a remporté la Coupe du monde 2022 en tant que capitaine ?|Lionel Messi;Diego Maradona;Ángel Di María|L'Argentine a battu la France en finale aux tirs au but.",
@@ -332,7 +356,9 @@ adultes: {
     "Quel acteur joue Assane Diop dans la série « Lupin » sur Netflix ?|Omar Sy;Vincent Cassel;Jean Dujardin|Son personnage s'inspire du gentleman cambrioleur imaginé par Maurice Leblanc.",
     "Quelle chanteuse a interprété « L'Hymne à l'amour » sur la tour Eiffel à la fin de la cérémonie d'ouverture des JO de Paris 2024 ?|Céline Dion;Lady Gaga;Aya Nakamura|C'était l'un de ses grands retours sur scène, chanté en hommage à Édith Piaf.",
     "Quelle actrice a reçu l'Oscar du second rôle pour son rôle de Fantine dans « Les Misérables » (2012) ?|Anne Hathaway;Amanda Seyfried;Helena Bonham Carter|Anne Hathaway a reçu cet Oscar en 2013.",
-    "Quelle actrice a reçu l'Oscar de la meilleure actrice en 2024 pour « Pauvres Créatures » ?|Emma Stone;Margot Robbie;Lily Gladstone|C'est le deuxième Oscar d'Emma Stone, après La La Land."
+    "Quelle actrice a reçu l'Oscar de la meilleure actrice en 2024 pour « Pauvres Créatures » ?|Emma Stone;Margot Robbie;Lily Gladstone|C'est le deuxième Oscar d'Emma Stone, après La La Land.",
+    "Quel animateur a présenté « Questions pour un champion » de 1988 à 2016 ?|Julien Lepers;Jean-Pierre Foucault;Nagui|Pendant 28 ans, il a animé ce jeu de culture générale sur France 3.",
+    "Quelle animatrice a présenté « Le Maillon faible » sur TF1 ?|Laurence Boccolini;Évelyne Dhéliat;Sophie Davant|Elle y était connue pour sa phrase « Vous êtes le maillon faible, au revoir ! »."
   ],
   sport: [
     "Quel pays a remporté le plus de Coupes du monde de football masculine ?|Le Brésil;L'Allemagne;L'Italie|Cinq titres.",
@@ -354,7 +380,8 @@ adultes: {
     "Quel biathlète français a remporté sept fois de suite le classement général de la Coupe du monde ?|Martin Fourcade;Quentin Fillon Maillet;Simon Fourcade|Il a gagné le gros globe de cristal chaque hiver de 2012 à 2018.",
     "Dans quelle ville se court la célèbre course automobile des 24 Heures ?|Le Mans;Monaco;Magny-Cours|Elle a lieu chaque année depuis 1923 sur le circuit de la Sarthe.",
     "Dans quel sport parle-t-on de « birdie » et d'« eagle » ?|Le golf;Le badminton;Le tennis|Un birdie, c'est finir un trou avec un coup de moins que le par, un eagle avec deux coups de moins.",
-    "Combien de joueurs compte une équipe de cricket sur le terrain ?|11;9;15|Une équipe de cricket aligne onze joueurs."
+    "Combien de joueurs compte une équipe de cricket sur le terrain ?|11;9;15|Une équipe de cricket aligne onze joueurs.",
+    "Quel nageur français a remporté quatre médailles d'or individuelles aux Jeux de Paris 2024 ?|Léon Marchand;Florent Manaudou;Maxime Grousset|Il a gagné le 200 m papillon, le 200 m brasse, le 200 m et le 400 m quatre nages."
   ],
   art: [
     "Qui a écrit « À la recherche du temps perdu » ?|Marcel Proust;Gustave Flaubert;Émile Zola|La célèbre madeleine se trouve dans le premier tome.",
@@ -376,7 +403,8 @@ adultes: {
     "Quel écrivain a créé le gentleman cambrioleur Arsène Lupin ?|Maurice Leblanc;Gaston Leroux;Georges Simenon|Le personnage apparaît pour la première fois en 1905.",
     "Quel musée parisien est installé dans une ancienne gare ?|Le musée d'Orsay;Le musée du Louvre;Le Centre Pompidou|La gare d'Orsay a été construite pour l'Exposition universelle de 1900. Le musée a ouvert en 1986.",
     "Quel peintre a réalisé « Le Déjeuner des canotiers » ?|Auguste Renoir;Claude Monet;Edgar Degas|Renoir a peint ce joyeux repas au bord de la Seine en 1880 et 1881.",
-    "Qui a écrit « Le Rouge et le Noir » ?|Stendhal;Honoré de Balzac;Émile Zola|Ce roman de 1830 raconte l'ascension de Julien Sorel."
+    "Qui a écrit « Le Rouge et le Noir » ?|Stendhal;Honoré de Balzac;Émile Zola|Ce roman de 1830 raconte l'ascension de Julien Sorel.",
+    "Quelle romancière a publié « Bonjour tristesse » à 18 ans, en 1954 ?|Françoise Sagan;Simone de Beauvoir;Marguerite Duras|Ce premier roman a été un énorme succès et l'a rendue célèbre du jour au lendemain."
   ],
   nat: [
     "Quel est l'oiseau le plus rapide en piqué ?|Le faucon pèlerin;L'aigle royal;Le martinet|Il peut dépasser 300 km/h.",
@@ -397,7 +425,9 @@ adultes: {
     "Quel oiseau fait la plus longue migration du monde, d'un pôle à l'autre ?|La sterne arctique;La cigogne blanche;L'hirondelle rustique|Elle part de l'Arctique pour passer l'été austral en Antarctique, et parcourt des dizaines de milliers de kilomètres par an.",
     "Combien d'yeux possède une abeille ?|5;2;8|Deux grands yeux composés sur les côtés et trois petits yeux simples, les ocelles, sur le dessus de la tête.",
     "Quel est le plus grand poisson du monde ?|Le requin-baleine;Le grand requin blanc;Le thon rouge|Le requin-baleine peut dépasser 12 mètres, et il se nourrit surtout de plancton.",
-    "Quel arbre donne les châtaignes que l'on fait griller en hiver ?|Le châtaignier;Le marronnier;Le noisetier|Attention, les marrons d'Inde du marronnier ne se mangent pas."
+    "Quel arbre donne les châtaignes que l'on fait griller en hiver ?|Le châtaignier;Le marronnier;Le noisetier|Attention, les marrons d'Inde du marronnier ne se mangent pas.",
+    "Quel animal vertébré détient le record de longévité connu, avec probablement plus de 250 ans ?|Le requin du Groenland;La tortue géante des Galápagos;La baleine boréale|En 2016, des chercheurs ont estimé l'âge d'une femelle à environ 400 ans, avec une large marge d'incertitude.",
+    "Quel arbre fournit le liège qui sert à faire les bouchons ?|Le chêne-liège;Le bouleau;L'érable|On retire son écorce environ tous les 9 ans, sans abattre l'arbre. Il pousse surtout au Portugal et en Espagne."
   ],
   cuis: [
     "De quelle ville vient la bouillabaisse ?|Marseille;Nice;Bordeaux|Une soupe de poissons de roche.",
@@ -419,7 +449,8 @@ adultes: {
     "Quel est l'ingrédient principal de la tapenade ?|Les olives;Les tomates séchées;Les poivrons|Cette pâte provençale mélange olives, câpres, anchois et huile d'olive. Son nom vient de « tapena », la câpre en provençal.",
     "Quelle volaille de l'Ain a une appellation d'origine, avec des pattes bleues, des plumes blanches et une crête rouge ?|La volaille de Bresse;Le poulet de Loué;La poularde du Mans|Ses couleurs rappellent le drapeau français. Elle est élevée en plein air dans la Bresse.",
     "Quel légume est la base du baba ganoush ?|L'aubergine;La courgette;Le poivron|Ce caviar d'aubergine fumée du Proche-Orient se mélange avec du tahini.",
-    "Quelle ville du Nord est célèbre pour ses bêtises, des bonbons à la menthe ?|Cambrai;Lille;Arras|Selon la légende, les bêtises de Cambrai sont nées d'une erreur d'un apprenti confiseur."
+    "Quelle ville du Nord est célèbre pour ses bêtises, des bonbons à la menthe ?|Cambrai;Lille;Arras|Selon la légende, les bêtises de Cambrai sont nées d'une erreur d'un apprenti confiseur.",
+    "De quel pays vient la moussaka, un gratin d'aubergines et de viande hachée ?|La Grèce;La Suède;Le Mexique|En Grèce, la moussaka est recouverte d'une sauce béchamel dorée au four."
   ],
   lang: [
     "Que signifie « tirer les marrons du feu » ?|Profiter du travail d'un autre (ou prendre des risques pour un autre);Faire griller des châtaignes;Éteindre un incendie|L'expression vient d'une fable de La Fontaine.",
@@ -441,7 +472,8 @@ adultes: {
     "D'où vient le mot « réveillon » ?|Du verbe réveiller : on reste éveillé tard pour ce repas;Du nom d'un saint;Du mot rêve|Le réveillon est un repas pris tard dans la nuit, le 24 ou le 31 décembre.",
     "Que signifie « prendre ses cliques et ses claques » ?|Partir en emportant toutes ses affaires;Se mettre en colère;Applaudir très fort|On s'en va rapidement, avec tout ce qu'on possède.",
     "Que signifie l'expression « faire chou blanc » ?|Échouer, ne rien obtenir;Réussir du premier coup;Manger léger|Faire chou blanc, c'est revenir bredouille.",
-    "Que veut dire « avoir le bras long » ?|Avoir de l'influence;Être très grand;Être pickpocket|Celui qui a le bras long connaît du monde et peut obtenir des faveurs."
+    "Que veut dire « avoir le bras long » ?|Avoir de l'influence;Être très grand;Être pickpocket|Celui qui a le bras long connaît du monde et peut obtenir des faveurs.",
+    "Que veut dire « tirer les vers du nez à quelqu'un » ?|Le faire parler pour obtenir un secret;Le soigner;L'emmener à la pêche|On pose des questions habiles pour qu'une personne révèle ce qu'elle voulait cacher."
   ],
 },
 });

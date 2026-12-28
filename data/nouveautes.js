@@ -1,10 +1,12 @@
-/* Nouveautés films et séries (France), relevées le 21/12/2026.
+/* Nouveautés films et séries (France), relevées le 28/12/2026.
    ou : Cinéma | Netflix | Prime Video | Disney+ | Apple TV | HBO Max
    pub : famille | ado (vérifie l'âge) | adulte (visible seulement après le code adulte)
    Les dates changent parfois : vérifie toujours sur la plateforme ou au cinéma.
    Pour mettre à jour : ajoute une ligne, change la date de relevé dans NOUV_DATE. */
-window.NOUV_DATE = '21/12/2026';
+window.NOUV_DATE = '28/12/2026';
 window.NOUV_SOURCES = [
+  ['Gameblog : Disney+ en janvier 2027', 'https://www.gameblog.fr/geek/ed/news/disney-plus-toutes-sorties-confirmees-janvier-2027-728975'],
+  ['Gameblog : HBO Max en janvier 2027', 'https://www.gameblog.fr/geek/ed/news/hbo-max-janvier-2027-calendrier-nouveautes-729109'],
   ['Cinebel : sorties du 27 janvier 2027', 'https://cinebel.dhnet.be/sorties-de-la-semaine/27-01-2027'],
   ['Sortiraparis : films de février 2027', 'https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/guides/197471-which-movies-to-see-in-theaters-in-february-2027'],
   ['Sortiraparis : Netflix en janvier 2027', 'https://www.sortiraparis.com/en/what-to-do-in-paris/cinema-series/guides/239428-netflix-in-january-2027-the-lineup-of-films-and-series-is-revealed'],
@@ -36,9 +38,6 @@ window.NOUV_SOURCES = [
 ];
 window.NOUV = [
   /* ---------- AU CINÉMA ---------- */
-  { t: "Billie, à la croisée des mondes", d: '2026-11-25', ou: 'Cinéma', k: 'Film d\'animation Disney', pub: 'famille', x: "Un nouveau film d'animation Disney qui mêle aventure et fantastique." },
-  { t: "Le Noël d'Ernest et Célestine", d: '2026-11-25', ou: 'Cinéma', k: 'Film d\'animation', pub: 'famille', x: "Les héros de la littérature jeunesse reviennent pour Noël, dès 3 ans." },
-  { t: "Mon beau-père, ma belle-fille et moi", d: '2026-11-25', ou: 'Cinéma', k: 'Comédie', pub: 'ado', x: "La famille Focker revient avec Robert De Niro, Ben Stiller et Ariana Grande, pour une comédie de John Hamburg." },
   { t: "Astérix : Le Royaume de Nubie", d: '2026-12-02', ou: 'Cinéma', k: 'Film d\'animation', pub: 'famille', x: "Une nouvelle aventure des Gaulois, réalisée par Alexandre Heboyan." },
   { t: "Fatherland", d: '2026-12-02', ou: 'Cinéma', k: 'Drame historique', pub: 'adulte', x: "En 1949, l'écrivain Thomas Mann revient en Allemagne avec sa fille Erika. Film de Pawel Pawlikowski avec Sandra Hüller." },
   { t: "Behemoth!", d: '2026-12-02', ou: 'Cinéma', k: 'Drame musical', pub: 'adulte', x: "Un violoncelliste rentre à Los Angeles après vingt ans de tournées. Film de Tony Gilroy avec Pedro Pascal." },
@@ -72,8 +71,6 @@ window.NOUV = [
   { t: "Bunker", d: '2027-01-27', ou: 'Cinéma', k: 'Drame', pub: 'adulte', x: "Un architecte accepte de construire un bunker pour un milliardaire, et ce projet met à l'épreuve ses idées et son couple. Film de Florian Zeller avec Javier Bardem et Penélope Cruz." },
   { t: "Artificial", d: '2027-01-27', ou: 'Cinéma', k: 'Film biographique', pub: 'adulte', x: "Luca Guadagnino raconte la crise à la tête de l'entreprise OpenAI, avec Andrew Garfield dans le rôle de son patron Sam Altman." },
   /* ---------- NETFLIX ---------- */
-  { t: "The Mosquito Bowl", d: '2026-11-25', ou: 'Netflix', k: 'Film de guerre', pub: 'adulte', x: "Un film sur la Seconde Guerre mondiale vu sous un angle inattendu." },
-  { t: "Quasimodo, l'âme de Paris", d: '2026-11-27', ou: 'Netflix', k: 'Film français', pub: 'ado', x: "Un film avec Vincent Cassel." },
   { t: "Trinity", d: '2026-12-01', ou: 'Netflix', k: 'Série thriller', pub: 'adulte', x: "Un thriller politique de Jed Mercurio, avec Richard Madden en ministre de la Défense." },
   { t: "Un Noël sans fin", d: '2026-12-02', ou: 'Netflix', k: 'Comédie romantique de Noël', pub: 'ado', x: "Une comédie de Noël avec Maddie Ziegler et Rob Lowe, pour se mettre dans l'ambiance des fêtes." },
   { t: "Orgueil et préjugés", d: '2026-12-03', ou: 'Netflix', k: 'Mini-série romantique', pub: 'ado', x: "Une nouvelle adaptation du roman de Jane Austen en six épisodes, avec Emma Corrin, Jack Lowden et Olivia Colman." },
@@ -109,7 +106,6 @@ window.NOUV = [
   { t: "Capitaine Superslip", d: '2027-01-17', ou: 'Netflix', k: "Film d'animation", pub: 'famille', x: "Deux copains farceurs hypnotisent leur directeur, qui se prend pour un super-héros en slip. Très drôle pour les 6-10 ans." },
   { t: "Chien 51", d: '2027-01-21', ou: 'Netflix', k: 'Science-fiction', pub: 'adulte', x: "Dans un Paris du futur coupé en zones, deux policiers que tout oppose enquêtent sur un meurtre. Film de Cédric Jimenez avec Gilles Lellouche et Adèle Exarchopoulos." },
   /* ---------- PRIME VIDEO ---------- */
-  { t: "Blade Runner 2099", d: '2026-11-25', ou: 'Prime Video', k: 'Série de science-fiction', pub: 'adulte', x: "La nouvelle série de l'univers Blade Runner." },
   { t: "L'Homme à la Hotte", d: '2026-12-02', ou: 'Prime Video', k: 'Comédie de Noël', pub: 'famille', x: "Arnold Schwarzenegger en Père Noël qui doit récupérer sa hotte volée par une elfe rancunière. Vérifie l'âge conseillé." },
   { t: "Maxton Hall, saison 3", d: '2026-12-09', ou: 'Prime Video', k: 'Série romantique', pub: 'ado', x: "La dernière saison de la romance allemande, deux épisodes chaque mercredi." },
   { t: "À contre-sens 3 : Londres", d: '2027-01-22', ou: 'Prime Video', k: "Film romantique", pub: 'ado', x: "La suite de la romance espagnole, cette fois à Londres." },
@@ -131,4 +127,16 @@ window.NOUV = [
   { t: "The Wanted Man", d: '2027-01-06', ou: 'Apple TV', k: "Série policière", pub: 'adulte', x: "Hugh Laurie joue un grand criminel en prison, dans une série du créateur de Hijack." },
   { t: "She's Fine", d: '2027-01-27', ou: 'Apple TV', k: "Série comédie", pub: 'adulte', x: "Elizabeth Banks joue une maman tout juste divorcée qui doit gérer les bêtises de son père (Ted Danson) dans sa résidence pour retraités." },
   { t: "Neuromancien", d: '2027-01-22', ou: 'Apple TV', k: "Série de science-fiction", pub: 'adulte', x: "L'adaptation du célèbre roman de William Gibson, avec Callum Turner." },
+  { t: "L'Âge de glace : le réveil du volcan", d: '2027-02-03', ou: 'Cinéma', k: "Film d'animation", pub: 'famille', x: "Manny le mammouth, Sid le paresseux, Diego le tigre et l'écureuil Scrat reviennent pour une grande aventure près d'un volcan qui se réveille." },
+  { t: "Muyi, la légende du village des femmes", d: '2027-02-03', ou: 'Cinéma', k: "Film d'animation", pub: 'famille', x: "Une adolescente part avec une troupe d'opéra et découvre les secrets d'un village chinois. Un dessin animé français plein d'aventure, plutôt dès 8 ans." },
+  { t: "Blaise", d: '2027-02-03', ou: 'Cinéma', k: "Comédie d'animation", pub: 'ado', x: "Un adolescent beaucoup trop poli ne supporte plus sa famille. Une comédie animée tirée de la bande dessinée de Dimitri Planchon, avec les voix de Léa Drucker et Jacques Gamblin." },
+  { t: "Peau d'Homme", d: '2027-01-27', ou: 'Cinéma', k: 'Comédie', pub: 'adulte', x: "Une comédie de Léa Domenach avec la chanteuse Pomme et Catherine Deneuve." },
+  { t: "Pokémon : Détective Pikachu", d: '2027-01-02', ou: 'HBO Max', k: 'Film d\'aventure', pub: 'famille', x: "Un jeune homme fait équipe avec un Pikachu qui parle pour retrouver son père, dans une ville où humains et Pokémon vivent ensemble. Plutôt dès 7 ans." },
+  { t: "Sunny Dancer", d: '2027-01-01', ou: 'HBO Max', k: 'Comédie dramatique', pub: 'ado', x: "Bella Ramsey et Neil Patrick Harris dans une colonie d'été pour des jeunes qui ont eu un cancer. Drôle et émouvant." },
+  { t: "The Pitt, saison 3", d: '2027-01-08', ou: 'HBO Max', k: 'Série médicale', pub: 'adulte', x: "Le retour de la série d'urgences très réaliste : une journée de garde à l'hôpital de Pittsburgh, heure par heure." },
+  { t: "Votre fidèle serviteur Spider-Man, saison 2", d: '2027-01-13', ou: 'Disney+', k: 'Série animée de super-héros', pub: 'famille', x: "Le jeune Peter Parker continue d'apprendre son métier de super-héros dans cette série animée. Plutôt dès 8 ans." },
+  { t: "Happy Feet 1 et 2", d: '2027-01-16', ou: 'HBO Max', k: "Films d'animation", pub: 'famille', x: "Les aventures de Mumble, le petit manchot qui ne sait pas chanter mais qui danse les claquettes comme personne." },
+  { t: "Comme chiens et chats 1 et 2", d: '2027-01-20', ou: 'HBO Max', k: 'Comédie familiale', pub: 'famille', x: "Les chiens et les chats de la maison sont en fait des espions secrets qui se font la guerre. Rigolo pour les enfants." },
+  { t: "Papa ou maman 1 et 2", d: '2027-01-21', ou: 'HBO Max', k: 'Comédie', pub: 'adulte', x: "Laurent Lafitte et Marina Foïs en parents qui divorcent et font tout pour ne pas avoir la garde des enfants." },
+  { t: "Le Diable s'habille en Prada 2", d: '2027-01-29', ou: 'Disney+', k: 'Comédie', pub: 'ado', x: "Meryl Streep et Anne Hathaway se retrouvent dans le monde de la mode, vingt ans après le premier film." },
 ];

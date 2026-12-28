@@ -4,7 +4,7 @@
    Pour mettre à jour : modifie cette liste, puis la date VERIFIE_LE.
    plateformes (on) : netflix, disney, prime, canal, apple, max, francetv, paramount
    age : âge minimum conseillé (indicatif). L'âge officiel reste celui indiqué par la plateforme. */
-window.VERIFIE_LE = '21/12/2026';
+window.VERIFIE_LE = '28/12/2026';
 
 window.PLATEFORMES = [
   { id: 'netflix',  nom: 'Netflix',     couleur: '#E50914' },
@@ -70,6 +70,9 @@ window.FILMS = [
   { titre: "Fraggle Rock : Un cadeau pour les fêtes", an: '2026', type: 'film', age: 3, on: ['apple'], genre: "Musique, Noël", note: "Un spectacle de Noël en chansons avec les Fraggle. Dès le 4 décembre 2026." },
   /* ----- Max ----- */
   { titre: "Harry Potter à l'école des sorciers, la série", an: '2026', type: 'serie', age: 9, on: ['max'], genre: "Fantastique", note: "La nouvelle série adapte le premier livre en huit épisodes, avec Dominic McLaughlin en Harry. Dès le 25 décembre 2026 sur HBO Max." },
+  { titre: "Happy Feet 1 et 2", an: '2006', type: 'film', age: 5, on: ['max'], genre: "Animation, musique", note: "Mumble, le petit manchot qui danse les claquettes au lieu de chanter. Les deux films arrivent le 16 janvier 2027." },
+  { titre: "Pokémon : Détective Pikachu", an: '2019', type: 'film', age: 7, on: ['max'], genre: "Aventure, enquête", note: "Un jeune homme et un Pikachu qui parle mènent l'enquête. Dès le 2 janvier 2027." },
+  { titre: "Comme chiens et chats 1 et 2", an: '2001', type: 'film', age: 6, on: ['max'], genre: "Comédie, espions", note: "Les chiens et les chats sont des espions secrets en guerre. Dès le 20 janvier 2027." },
   /* ----- Au cinéma ----- */
   { titre: "Le Chat chapeauté", type: 'cinema', age: 6, on: [], genre: "Animation Warner Bros.", note: "Un chat au grand chapeau vient aider deux enfants en difficulté. En salles le 9 décembre 2026." },
   { titre: "Billie, à la croisée des mondes", type: 'cinema', age: 7, on: [], genre: "Animation Disney, fantastique", note: "En salles le 25 novembre 2026." },
@@ -80,7 +83,9 @@ window.FILMS = [
   { titre: "Carmen l'oiseau rebelle", type: 'cinema', age: 5, on: [], genre: "Animation", note: "En salles le 16 décembre 2026." },
   { titre: "Angry Birds 3 : La grande envolée", type: 'cinema', age: 5, on: [], genre: "Animation, comédie", note: "Les oiseaux en colère reviennent pour les vacances. En salles le 23 décembre 2026." },
   { titre: "Jumanji : Bienvenue dans notre monde", type: 'cinema', age: 8, on: [], genre: "Aventure, comédie", note: "Le jeu magique déborde dans le monde réel. Quelques scènes d'action. En salles le 23 décembre 2026." },
-  { titre: "Avis de tempête", type: 'cinema', age: 8, on: [], genre: "Comédie", note: "Christian Clavier joue André Malraux, ministre qui doit retrouver la Joconde disparue. D'après une BD. En salles le 30 décembre 2026." }
+  { titre: "Avis de tempête", type: 'cinema', age: 8, on: [], genre: "Comédie", note: "Christian Clavier joue André Malraux, ministre qui doit retrouver la Joconde disparue. D'après une BD. En salles le 30 décembre 2026." },
+  { titre: "L'Âge de glace : le réveil du volcan", type: 'cinema', age: 5, on: [], genre: "Animation, aventure", note: "Manny, Sid, Diego et Scrat reviennent face à un volcan qui se réveille. En salles le 3 février 2027." },
+  { titre: "Lovebirds", type: 'cinema', age: 5, on: [], genre: "Animation", note: "Deux oiseaux en route pour New York. En salles le 27 janvier 2027." },
 ];
 
 /* Idées de classiques à chercher sur ta plateforme (sans garantie de disponibilité), des plus récents aux plus anciens */

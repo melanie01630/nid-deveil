@@ -16,6 +16,7 @@ window.ECOLE_CYCLES = {
       "Que fait-on avec ses mains pour suivre le rythme ?|On frappe dans les mains 👏;On dort;On mange|Taper dans les mains aide à sentir le rythme.",
       "Quel instrument fait « ding ding ding » à Noël ? 🎄|Les clochettes 🔔;Le tambour 🥁;La trompette 🎺|Les clochettes tintent quand on les secoue : on les entend souvent dans les chansons de Noël.",
       "Que donne un peu de blanc mélangé à du rouge ?|Du rose 🩷;Du vert 💚;Du noir 🖤|Avec du blanc, le rouge devient plus clair : on obtient du rose.",
+      "Quel instrument secoue-t-on pour faire « tchic tchic » ?|Les maracas 🪇;Le piano 🎹;La trompette 🎺|Les maracas sont remplies de petites graines qui font du bruit quand on les secoue."
     ],
   },
   arts2: {
@@ -71,7 +72,8 @@ window.ECOLE_CYCLES = {
       "Que fait-on avant de traverser la rue ?|On s'arrête et on regarde à gauche et à droite;On court très vite;On regarde son téléphone|On s'arrête au bord du trottoir et on vérifie qu'aucune voiture n'arrive.",
       "Un camarade est tombé dans la cour et s'est fait mal. Que fais-tu ?|Je préviens un adulte;Je me moque de lui;Je continue à jouer|On aide et on prévient vite un adulte : c'est être solidaire.",
       "Que dit-on à ses proches le 1er janvier ?|Bonne année;Bon anniversaire;Bonne nuit|Le 1er janvier, on souhaite une bonne année à sa famille et à ses amis.",
-      "Que peut-on faire d'un jouet en bon état dont on ne se sert plus ?|Le donner à une association ou à un autre enfant;Le jeter dans la rue;Le casser|Donner un jouet fait plaisir à un autre enfant et évite de gaspiller."
+      "Que peut-on faire d'un jouet en bon état dont on ne se sert plus ?|Le donner à une association ou à un autre enfant;Le jeter dans la rue;Le casser|Donner un jouet fait plaisir à un autre enfant et évite de gaspiller.",
+      "Pourquoi lève-t-on le doigt en classe ?|Pour demander la parole;Pour dire au revoir;Pour s'étirer|On lève le doigt et on attend son tour pour parler : comme ça, tout le monde peut être écouté."
     ],
   },
   emc2: {
@@ -138,7 +140,8 @@ window.ECOLE_CYCLES = {
       "Au rugby, combien de points vaut un essai ?|5;3;7|Un essai vaut 5 points, et la transformation réussie en ajoute 2.",
       "Au badminton, comment s'appelle l'objet que l'on frappe avec la raquette ?|Le volant;La balle;Le palet|Au badminton, on joue avec un volant en plumes ou en plastique.",
       "Au volley-ball, combien de joueurs par équipe sont sur le terrain ?|6;5;11|Une équipe de volley-ball joue avec 6 joueurs sur le terrain.",
-      "En natation, quelle nage se fait allongé sur le dos ?|Le dos crawlé;La brasse;Le papillon|Le dos crawlé est la seule nage de compétition qui se fait sur le dos."
+      "En natation, quelle nage se fait allongé sur le dos ?|Le dos crawlé;La brasse;Le papillon|Le dos crawlé est la seule nage de compétition qui se fait sur le dos.",
+      "En athlétisme, comment s'appelle la course où l'on passe un bâton à son coéquipier ?|Le relais;Le sprint;Le marathon|Dans un relais, les coureurs se passent un bâton appelé le témoin."
     ],
   },
   tech: {
@@ -182,7 +185,8 @@ window.ECOLE_CYCLES = {
       "Comment dit-on « les Rois mages » en espagnol ?|Los Reyes Magos;Los Reyes Altos;Las Reinas Magas|En Espagne, beaucoup d'enfants reçoivent leurs cadeaux le 6 janvier, le jour des Rois mages.",
       "Comment dit-on « le cadeau » en espagnol ?|el regalo;la regla;el queso|El regalo = le cadeau, la regla = la règle, el queso = le fromage.",
       "Comment dit-on « bonne année » en espagnol ?|Feliz año nuevo;Feliz cumpleaños;Buenas noches|En Espagne, on mange 12 grains de raisin aux 12 coups de minuit avant de se souhaiter une bonne année.",
-      "Comment dit-on « l'hiver » en espagnol ?|El invierno;El verano;La primavera|El invierno veut dire l'hiver. El verano, c'est l'été."
+      "Comment dit-on « l'hiver » en espagnol ?|El invierno;El verano;La primavera|El invierno veut dire l'hiver. El verano, c'est l'été.",
+      "Comment dit-on « le roi » en espagnol ?|El rey;El rojo;El río|En Espagne, on fête los Reyes Magos, les rois mages, le 6 janvier."
     ],
   },
   de: {
@@ -202,7 +206,8 @@ window.ECOLE_CYCLES = {
       "Comment dit-on « le sapin » en allemand ?|der Tannenbaum;der Schneemann;das Geschenk|« Der Tannenbaum » est le sapin. Le sapin de Noël se dit aussi « der Weihnachtsbaum ».",
       "Comment dit-on « le bonhomme de neige » en allemand ?|der Schneemann;die Schneeflocke;der Winter|Schnee = la neige, Mann = l'homme : der Schneemann. Die Schneeflocke = le flocon.",
       "Comment dit-on « bonne année » en allemand ?|Frohes neues Jahr;Gute Nacht;Alles Gute zum Geburtstag|Le soir du 31 décembre, on dit aussi « Guten Rutsch », c'est-à-dire bon passage dans la nouvelle année.",
-      "Comment dit-on « l'hiver » en allemand ?|Der Winter;Der Sommer;Der Frühling|Der Winter veut dire l'hiver. Der Sommer, c'est l'été."
+      "Comment dit-on « l'hiver » en allemand ?|Der Winter;Der Sommer;Der Frühling|Der Winter veut dire l'hiver. Der Sommer, c'est l'été.",
+      "Comment dit-on « le roi » en allemand ?|der König;der Kuchen;der Koch|König veut dire roi, Kuchen veut dire gâteau et Koch veut dire cuisinier."
     ],
   },
 };

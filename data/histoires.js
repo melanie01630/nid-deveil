@@ -350,5 +350,30 @@ window.HISTOIRES = [
     "Mamie Odile se redressa, très fière. « Bien sûr, toute seule. J'ai une excellente professeure. » Elle fit un clin d'œil à Samira, qui sentit ses joues chauffer.",
     "Deux semaines plus tard, une enveloppe arriva de Bretagne, avec l'écriture ronde de Léonie et un phare dessiné dans la marge. Samira la lut trois fois. Puis elle alla chercher une boîte à chaussures vide et la posa tout en haut de son étagère."
   ],
-  q: "Qu'est-ce que Samira a changé dans sa façon d'expliquer, et pourquoi est-ce que ça a marché ? Et toi, qu'est-ce que tu pourrais apprendre à un grand-parent, et qu'est-ce qu'il pourrait t'apprendre ?" }
+  q: "Qu'est-ce que Samira a changé dans sa façon d'expliquer, et pourquoi est-ce que ça a marché ? Et toi, qu'est-ce que tu pourrais apprendre à un grand-parent, et qu'est-ce qu'il pourrait t'apprendre ?" },
+  { t: "La moufle rouge d'Ayo", a: '4-6', e: '🧤', m: 3, d: "Le jour de la rentrée de janvier, Ayo perd une de ses moufles rouges dans la neige. Qui va la retrouver ?",
+  p: [
+    "C'est le premier jour d'école après les vacances. Dehors, tout est blanc. Ayo met son bonnet, son écharpe et ses moufles rouges toutes douces. « Prêt ! » dit-il à Papa.",
+    "Sur le chemin, Ayo fait des boules de neige. Il saute dans les petits tas blancs. Pouf ! Pouf ! Pouf ! Il rit si fort qu'il ne remarque rien.",
+    "Mais devant la grille de l'école, Ayo regarde ses mains. Une moufle rouge à gauche… et à droite, rien du tout ! Sa main est toute froide. « Ma moufle ! Elle est partie ! »",
+    "Toute la matinée, Ayo pense à sa moufle perdue. Est-ce qu'elle a froid, toute seule dans la neige ?",
+    "À la récréation, une petite fille s'approche. Elle s'appelle Capucine. Elle tient quelque chose dans sa main. « C'est à toi ? Je l'ai trouvée dans la neige, près de la boulangerie. » C'est la moufle rouge ! Ayo fait trois tours sur lui-même tellement il est content.",
+    "Mais Capucine a l'air triste. « Moi aussi, j'ai perdu une moufle. Une bleue. » Ayo réfléchit très fort. Puis il a une idée. Il enlève une de ses moufles rouges et la tend à Capucine. « Tiens ! On partage ! »",
+    "Capucine met la moufle rouge sur sa main nue. Ayo cache ses mains dans ses poches, bien au chaud.",
+    "Le soir, la maman de Capucine retrouve la moufle bleue au fond du cartable. Le lendemain matin, Capucine rend la moufle rouge à Ayo. « Merci, tu m'as gardé les doigts au chaud ! » Et depuis ce jour, chaque matin, Ayo et Capucine se disent bonjour en tapant leurs moufles l'une contre l'autre : une rouge, une bleue. Pouf !"
+  ],
+  q: "Comment Ayo a-t-il aidé Capucine ? Et toi, qu'est-ce que tu pourrais partager avec un copain qui a un souci ?" },
+  { t: "Le guide de Jade", a: '8-11', e: '❄️', m: 5, d: "En janvier, un nouvel élève arrive du Québec dans la classe de Jade, la fille la plus timide de l'école, qui doit lui servir de guide.",
+  p: [
+    "Le lundi de la rentrée de janvier, la maîtresse, Mme Kaya, entra en classe avec un garçon que personne ne connaissait. Il avait un bonnet à pompon enfoncé jusqu'aux yeux et une doudoune rouge un peu trop grande. « Je vous présente Elias. Il arrive de Montréal, au Québec. Il sera avec nous jusqu'à la fin de l'année. »",
+    "Puis elle ajouta, en se tournant vers le fond de la classe : « Jade, tu veux bien être sa guide cette semaine ? Tu lui montreras la cantine, la bibliothèque, la cour… » Jade sentit son cœur cogner. Elle, la guide ? Elle qui rougissait quand on lui demandait l'heure ? Elle hocha la tête sans un mot.",
+    "La matinée fut un peu étrange. À la récréation, Elias dit qu'il avait « hâte de dîner », alors qu'il n'était que dix heures. Toute la classe éclata de rire. Jade, elle, ne rit pas. Elle avait remarqué ses oreilles devenir rouges. À midi, à la cantine, elle comprit : au Québec, le repas de midi s'appelle le dîner, et celui du soir le souper. Elias n'avait pas fait d'erreur. Il parlait simplement le français de chez lui.",
+    "Les jours suivants, Elias parla de moins en moins. Il disait « bonjour » à Jade le matin, puis restait près du mur pendant les récréations, les mains dans les poches. Jade connaissait bien ce mur. Elle y avait passé des heures, l'année d'avant, quand elle n'osait aller vers personne.",
+    "Le jeudi, en rangeant ses affaires, Jade prit son courage à deux mains. « Tu sais, dit-elle tout bas, moi aussi, je n'aime pas quand tout le monde me regarde. » Elias la fixa, surpris. Puis il sourit pour la première fois depuis lundi. « Chez nous, on dit qu'on est gêné. » « Ici aussi », répondit Jade. Et ils rirent tous les deux, doucement.",
+    "Le vendredi matin, la ville se réveilla sous trente centimètres de neige. Du jamais vu depuis des années. Dans la cour, les élèves ne savaient pas trop quoi faire : certains glissaient, d'autres lançaient des boules molles qui s'écrasaient en poudre. Elias, lui, s'était accroupi dans un coin. Il tassait la neige avec ses gants, la découpait en blocs avec une règle en plastique, les empilait en cercle.",
+    "« Qu'est-ce que tu fais ? » demanda Jade. « Un fort. Chez nous, on en fait à chaque tempête. » Elle s'agenouilla à côté de lui et l'aida à tasser. Au bout de dix minutes, Hugo, le plus bavard de la classe, s'approcha. Puis Lisa et Mamadou. Puis presque toute la classe. Elias montrait comment presser la neige pour qu'elle colle, comment décaler les blocs pour que le mur tienne. Jade répétait ses explications à ceux qui arrivaient. Sa voix ne tremblait pas.",
+    "Quand la cloche sonna, il y avait au milieu de la cour un vrai fort blanc, avec une porte et deux petites fenêtres. Mme Kaya le prit en photo pour le journal de l'école. « Qui a eu l'idée ? » demanda-t-elle. Elias montra Jade. Jade montra Elias. Toute la classe rit, mais cette fois, c'était un rire qui réchauffait.",
+    "Le lundi suivant, la maîtresse demanda à Jade si elle voulait arrêter d'être guide. « Non, dit Jade. Enfin… je crois qu'il n'en a plus besoin. Mais moi, j'aime bien. » Au fond de la classe, Elias lui fit un clin d'œil. Sur le tableau des responsabilités, à côté du mot « accueil », Mme Kaya écrivit deux prénoms au lieu d'un."
+  ],
+  q: "Pourquoi Jade a-t-elle compris ce que ressentait Elias ? Est-ce que tu as déjà été nouveau quelque part ? Qu'est-ce qui t'a aidé à te sentir mieux ?" }
 ];

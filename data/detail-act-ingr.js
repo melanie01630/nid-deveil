@@ -26,6 +26,7 @@ window.ACT_DETAIL = window.ACT_DETAIL || {};
     "Le sapin de fruits": { p: "4 enfants", q: ["3 kiwis", "1 petite grappe de raisin (environ 150 g)", "2 clémentines", "1 banane", "1 fraise ou 1 tranche de pomme pour l'étoile"] },
     "Les bâtonnets de chocolat chaud": { p: "12 bâtonnets environ", q: ["200 g de chocolat noir ou au lait", "12 bâtonnets en bois ou petites cuillères", "1 poignée de mini-guimauves ou de vermicelles (facultatif)", "Pour déguster : 25 cl de lait par tasse"] },
     "Les brochettes bonhomme de neige": { p: "6 brochettes (3 à 4 enfants)", q: ["2 bananes", "6 grains de raisin noir", "3 fraises (ou 6 framboises)", "1 clémentine", "1 cuillère à soupe de pépites de chocolat ou de raisins secs", "6 piques en bois à bout rond"] },
+    "Les mini-galettes des rois": { p: "8 à 10 mini-galettes", q: ["2 pâtes feuilletées rondes", "100 g de poudre d'amande", "70 g de sucre", "60 g de beurre mou", "1 œuf pour la frangipane", "1 jaune d'œuf pour dorer", "1 fève"] },
     "Le sapin feuilleté au chocolat": { p: "6 à 8 personnes", q: ["2 pâtes feuilletées rondes", "150 g de pâte à tartiner (ou 100 g de chocolat fondu)", "1 jaune d'œuf", "1 cuillère à soupe de lait", "1 cuillère à soupe de sucre glace"] }
   };
   Object.keys(ING).forEach(k => { window.ACT_DETAIL[k] = Object.assign({}, window.ACT_DETAIL[k] || {}, ING[k]); });

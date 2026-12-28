@@ -3,8 +3,13 @@
    On ne garantit pas la plateforme : cherche le titre dans ton abonnement ou à la médiathèque.
    Vérifie toujours l'interdiction d'âge avant de regarder. */
 window.ADULTES = [
-  /* ===================== NOUVEAUTÉS ET AU CINÉMA (relevées le 21/12/2026) =====================
+  /* ===================== NOUVEAUTÉS ET AU CINÉMA (relevées le 28/12/2026) =====================
      ou : où le voir (Au cinéma, Netflix...) ; d : date de sortie AAAA-MM-JJ. À mettre à jour chaque semaine. */
+  { type: 'film', g: 'Rire et se détendre', titre: "Peau d'Homme", an: '2027', d: '2027-01-27', ou: 'Au cinéma', note: "Une comédie de Léa Domenach, avec la chanteuse Pomme et Catherine Deneuve." },
+  { type: 'serie', g: 'Suspense', titre: "The Pitt, saison 3", an: '2025', d: '2027-01-08', ou: 'HBO Max', note: "Une journée de garde aux urgences de Pittsburgh, heure par heure, avec Noah Wyle. Très réaliste, avec des scènes médicales parfois dures." },
+  { type: 'film', g: 'Émotion', titre: "Sunny Dancer", an: '2026', d: '2027-01-01', ou: 'HBO Max', note: "Bella Ramsey et Neil Patrick Harris dans une colonie d'été pour des jeunes qui ont eu un cancer. Drôle et émouvant à la fois." },
+  { type: 'film', g: 'Rire et se détendre', titre: "Papa ou maman", an: '2015', d: '2027-01-21', ou: 'HBO Max', note: "Laurent Lafitte et Marina Foïs divorcent et se battent pour ne pas avoir la garde des enfants. Le film et sa suite arrivent ensemble. Grinçant et très drôle." },
+  { type: 'film', g: 'Rire et se détendre', titre: "Le Diable s'habille en Prada 2", an: '2026', d: '2027-01-29', ou: 'Disney+', note: "Meryl Streep, Anne Hathaway et Emily Blunt se retrouvent dans le monde de la mode, vingt ans après le premier film." },
   { type: 'film', g: 'Romance', titre: "Les Cœurs affamés", an: '2026', d: '2026-12-30', ou: 'Au cinéma', note: "Le nouveau film de Nanni Moretti, une histoire d'amour avec Louis Garrel et Jasmine Trinca." },
   { type: 'film', g: 'Émotion', titre: "Tabloïd", an: '2026', d: '2027-01-06', ou: 'Au cinéma', note: "Danny Boyle raconte comment Rupert Murdoch a racheté le journal The Sun et l'a transformé. Avec Guy Pearce, Jack O'Connell et Claire Foy." },
   { type: 'film', g: 'Suspense', titre: "Le Joueur", an: '2026', d: '2027-01-06', ou: 'Au cinéma', note: "Un metteur en scène de théâtre joue au poker en cachette et met sa pièce en danger. Film d'Élie Wajeman avec Pio Marmaï et William Lebghil." },
@@ -38,10 +43,10 @@ window.ADULTES = [
   { type: 'film', g: 'Suspense', titre: "Paper Tiger", an: '2026', d: '2026-11-25', ou: 'Au cinéma', note: "Deux frères du Queens se retrouvent pris dans une affaire de la mafia russe. Film de James Gray avec Adam Driver, Miles Teller et Scarlett Johansson." },
   { type: 'film', g: 'Émotion', titre: "Un bon petit soldat", an: '2026', d: '2026-11-25', ou: 'Au cinéma', note: "Un responsable des ressources humaines se heurte à un management toxique. Film de Stéphane Brizé avec Vincent Lindon." },
   { type: 'film', g: 'Émotion', titre: "Demain je tombe amoureux", an: '2026', d: '2026-11-25', ou: 'Au cinéma', note: "Fabrice Luchini joue un professeur de lettres de Dieppe qui part à la retraite. Film de Martin Provost." },
-  { type: 'film', g: 'Grand spectacle', titre: "Hunger Games : Lever de soleil sur la moisson", an: '2026', d: '2026-11-18', ou: 'Au cinéma', note: "Le préquel qui raconte les Jeux de Haymitch Abernathy à 16 ans. Plus sombre que les premiers films." },
-  { type: 'film', g: 'Suspense', titre: "Jupiter", an: '2026', d: '2026-11-18', ou: 'Au cinéma', note: "Un président de la République se retrouve enfermé dans le bunker de l'Élysée face à un ultimatum nucléaire. Avec Denis Ménochet, André Dussollier et Reda Kateb." },
-  { type: 'film', g: 'Rire et se détendre', titre: "Camembert", an: '2026', d: '2026-11-18', ou: 'Au cinéma', note: "Un jeu de société déclenche une guerre de famille. Comédie avec Kristin Scott Thomas et Guillermo Guiz." },
-  { type: 'film', g: 'Émotion', titre: "Les Braves", an: '2026', d: '2026-11-18', ou: 'Au cinéma', note: "Un jeune soldat sur le front pendant la Première Guerre mondiale. Film de Lukas Dhont. Scènes de guerre." },
+  { type: 'film', g: 'Grand spectacle', titre: "Hunger Games : Lever de soleil sur la moisson", an: '2026', note: "Le préquel qui raconte les Jeux de Haymitch Abernathy à 16 ans. Plus sombre que les premiers films." },
+  { type: 'film', g: 'Suspense', titre: "Jupiter", an: '2026', note: "Un président de la République se retrouve enfermé dans le bunker de l'Élysée face à un ultimatum nucléaire. Avec Denis Ménochet, André Dussollier et Reda Kateb." },
+  { type: 'film', g: 'Rire et se détendre', titre: "Camembert", an: '2026', note: "Un jeu de société déclenche une guerre de famille. Comédie avec Kristin Scott Thomas et Guillermo Guiz." },
+  { type: 'film', g: 'Émotion', titre: "Les Braves", an: '2026', note: "Un jeune soldat sur le front pendant la Première Guerre mondiale. Film de Lukas Dhont. Scènes de guerre." },
   { type: 'film', g: 'Rire et se détendre', titre: "Il faut brûler Maman", an: '2026', note: "Le nouveau Dupontel : trois frères et sœurs d'une famille de pompes funèbres doivent organiser l'enterrement de leur mère en pleine grève. Avec Artus." },
   { type: 'film', g: 'Grand spectacle', titre: "Comment braquer une banque", an: '2026', note: "Une bande devient célèbre en diffusant ses braquages en direct. Film d'action de David Leitch avec Nicholas Hoult et Zoë Kravitz." },
   { type: 'film', g: 'Suspense', titre: "Scrooge", an: '2026', note: "Le conte de Noël de Dickens transformé en histoire de fantômes, avec Johnny Depp. Plutôt sombre, pas pour les petits." },

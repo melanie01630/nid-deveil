@@ -150,6 +150,14 @@ window.BLAGUES = [
   { a: 'f', q: "Mon téléphone m'a proposé une mise à jour « pour améliorer mon expérience ».", r: "Depuis, mon expérience, c'est de chercher où sont passées mes applis." },
   { a: 'f', q: "Comment appelle-t-on un chien qui fait des tours de magie ?", r: "Un labracadabrador." },
   { a: 'f', q: "Avec mon mari, on ne se dispute jamais pour la télécommande.", r: "On se dispute pour savoir qui l'a perdue." },
+  { a: 'p', q: "Que dit un flocon de neige quand il atterrit sur ton nez ?", r: "Coucou, je suis tombé pour toi !" },
+  { a: 'm', q: "Pourquoi la fève n'aime pas jouer à cache-cache ?", r: "Parce qu'à la fin, il y a toujours quelqu'un qui tombe dessus !" },
+  { a: 'g', q: "Que dit un thermomètre à un autre thermomètre en janvier ?", r: "Toi aussi, tu as le moral à zéro ?" },
+  { a: 'f', q: "Mon appli de sport m'a envoyé une notification : « Vous nous manquez ! »", r: "Moi aussi, je me manque. Surtout celle d'avant les fêtes." },
+  { a: 'f', q: "Au bureau, on a tiré les rois.", r: "Le stagiaire a eu la fève. Depuis, il demande qu'on l'appelle « Monsieur le Directeur »." },
+  { a: 'f', q: "Pour le Dry January, j'ai décidé de ne plus rien boire de fort.", r: "J'ai tenu jusqu'à 8 h 02. Personne ne m'avait dit que le café ne comptait pas." },
+  { a: 'f', q: "Pourquoi le GPS ne prend jamais de bonnes résolutions ?", r: "Parce qu'il passe son temps à recalculer." },
+  { a: 'f', q: "J'ai rangé le sapin, les guirlandes et toutes les boules en dix minutes.", r: "Mon secret : j'ai tout laissé dans le salon et j'ai fermé la porte." },
 ];
 
 window.DEVINETTES = [
@@ -194,6 +202,9 @@ window.DEVINETTES = [
   { a: 'p', q: "Je suis ronde et orange, on m'épluche facilement et je sens bon Noël. Qui suis-je ?", r: "La clémentine" },
   { a: 'm', q: "On me déchire avec joie le matin de Noël, et pourtant j'ai passé des heures à tout cacher. Qui suis-je ?", r: "Le papier cadeau" },
   { a: 'g', q: "Je commence à 10, je finis à 0, et quand j'arrive au bout, tout le monde crie et s'embrasse. Qui suis-je ?", r: "Le compte à rebours du Nouvel An" },
+  { a: 'p', q: "Je suis dorée, je suis en carton et on me pose sur la tête le jour de la galette. Qui suis-je ?", r: "La couronne des rois" },
+  { a: 'm', q: "J'ai une lame mais je ne coupe pas le pain, et je t'aide à glisser sur la glace. Qui suis-je ?", r: "Le patin à glace" },
+  { a: 'g', q: "On me tourne chaque mois, on m'accroche au mur et on me remplace au bout d'un an. Qui suis-je ?", r: "Le calendrier" },
 ];
 
 window.ENIGMES = [
@@ -224,6 +235,8 @@ window.ENIGMES = [
   { a: 'g', q: "Comment couper une galette des rois en 8 parts égales avec seulement 3 coups de couteau ?", r: "Deux coups en croix pour faire 4 parts, puis un coup à plat, dans l'épaisseur de la galette, pour couper chaque part en deux : 4 × 2 = 8." },
   { a: 'm', q: "Dans le sapin, il y a 4 guirlandes de 15 boules chacune. Le chat fait tomber 9 boules. Combien en reste-t-il dans le sapin ?", r: "51 boules : 4 × 15 = 60, et 60 - 9 = 51." },
   { a: 'g', q: "Le 31 décembre à minuit, il pleut. Peut-on espérer un grand soleil 72 heures plus tard ?", r: "Non : 72 heures, c'est exactement 3 jours, donc il sera de nouveau minuit, en pleine nuit !" },
+  { a: 'm', q: "Autour de la galette, il y a 6 enfants et 2 adultes. Chacun a une part, et 2 fèves sont cachées dans la galette. Combien de personnes n'auront pas de fève ?", r: "6 personnes : 8 personnes en tout, moins les 2 qui trouvent une fève." },
+  { a: 'g', q: "Le 1er janvier 2027 est un vendredi. Quel jour de la semaine sera le 1er février 2027 ?", r: "Un lundi : janvier a 31 jours, soit 4 semaines et 3 jours. Vendredi + 3 jours = lundi." },
 ];
 
 window.QUIZ = [
@@ -282,4 +295,7 @@ window.QUIZ = [
   { a: 'p', q: "Que se souhaite-t-on le 1er janvier ?", o: ["Bonne année", "Joyeux anniversaire", "Bonne nuit"], r: 0 },
   { a: 'm', q: "Combien y a-t-il de mois dans une année ?", o: ["10", "12", "14"], r: 1 },
   { a: 'g', q: "En 2026, quels pays ont organisé ensemble la Coupe du monde de football ?", o: ["Les États-Unis, le Canada et le Mexique", "Le Brésil, l'Argentine et le Chili", "L'Espagne, le Portugal et le Maroc"], r: 0 },
+  { a: 'p', q: "De quelle couleur est la neige ?", o: ["Blanche", "Verte", "Rouge"], r: 0 },
+  { a: 'm', q: "Quel animal dort presque tout l'hiver dans son terrier ?", o: ["La marmotte", "Le pigeon", "Le lapin"], r: 0 },
+  { a: 'g', q: "Selon la tradition, comment s'appellent les trois rois mages fêtés à l'Épiphanie ?", o: ["Gaspard, Melchior et Balthazar", "Louis, Henri et François", "Arthur, Merlin et Lancelot"], r: 0 },
 ];

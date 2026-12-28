@@ -5,20 +5,20 @@
    k possibles : 'Activité', 'Recette', 'Blague', 'Devinette', 'Énigme', 'Astuce', 'Film' (FILMS), 'Nouveauté' (NOUV),
                  'Adulte' (ADULTES, visible seulement dans l'espace adultes), 'Vidéos', 'Bon plan', 'Info' (texte libre dans x) */
 window.SEMAINE = {
-  date: '21/12/2026',
+  date: '28/12/2026',
   items: [
-    { k: 'Activité', t: "Le tableau des envies pour 2027", x: "La tendance du Nouvel An en version enfants : on colle ses rêves pour l'année qui arrive" },
-    { k: 'Recette', t: "Mini-quiches lorraines", x: "Parfaites pour l'apéritif du 31, et les enfants les garnissent eux-mêmes" },
-    { k: 'Activité', t: "Le squishy en papier", x: "Le jouet tout doux à la mode, fabriqué avec une feuille et du scotch" },
-    { k: 'Activité', t: "Les brochettes bonhomme de neige", x: "Un goûter tout en fruits qui fait rire, après les gros repas de fêtes" },
-    { k: 'Activité', t: "Les cartes de remerciement de Noël", x: "Un moment calme pendant les vacances pour dire merci aux mamies et aux tontons" },
-    { k: 'Recette', t: "Crumble pommes-poires", x: "Le dessert doudou de l'hiver, les enfants sablent la pâte avec les doigts" },
-    { k: 'Blague', t: "Pourquoi les pingouins ne partent jamais en vacances au soleil ?", x: "La blague de la semaine" },
-    { k: 'Nouveauté', t: "Soul", x: "Le très beau film Pixar arrive sur Netflix le 1er janvier" },
-    { k: 'Nouveauté', t: "Lovebirds", x: "Deux oiseaux en route pour New York, au cinéma le 27 janvier" },
-    { k: 'Vidéos', t: "Mon année en 12 petites vidéos", x: "La tendance de fin d'année : un souvenir par mois, à faire avec les photos du téléphone" },
-    { k: 'Info', t: "Nouveaux exercices, histoires et coloriages", x: "Cette semaine : 36 nouveaux exercices d'école, 60 nouvelles questions de culture G, 2 coloriages (« L'ours polaire » et « La luge et le cadeau ») et un coloriage magique (« Le flocon de neige »), 2 nouvelles histoires (« Minou cherche un coin chaud » et « Le bouton vert de Mamie Odile ») et 5 nouvelles blagues pour les adultes." },
-    { k: 'Adulte', t: "Beaux-parents", x: "Josiane Balasko et Didier Bourdon en beaux-parents inséparables, sur Netflix le 1er janvier" },
-    { k: 'Adulte', t: "Chien 51", x: "Le polar futuriste de Cédric Jimenez, sur Netflix le 21 janvier" }
+    { k: 'Activité', t: "Les mini-galettes des rois", x: "Chaque enfant fait sa petite galette pour l'Épiphanie, et une seule cache la fève" },
+    { k: 'Recette', t: "Galette des rois aux pommes", x: "Une galette plus légère que la frangipane, les enfants disposent les pommes en rosace" },
+    { k: 'Activité', t: "La chasse à la fève", x: "Un jeu de piste express : celui qui trouve la fève devient roi ou reine du jour" },
+    { k: 'Activité', t: "Les médaillons de glace", x: "Des trésors de nature pris dans la glace, à accrocher aux branches les jours de gel" },
+    { k: 'Activité', t: "Le tableau du matin pour la rentrée", x: "Pour une reprise du lundi plus douce : les étapes du matin en images" },
+    { k: 'Recette', t: "Soupe poireaux-pommes de terre", x: "La soupe douce qui fait du bien après les repas de fêtes" },
+    { k: 'Blague', t: "Que dit un flocon de neige quand il atterrit sur ton nez ?", x: "La blague de la semaine" },
+    { k: 'Nouveauté', t: "L'Âge de glace : le réveil du volcan", x: "Manny, Sid, Diego et Scrat reviennent au cinéma le 3 février" },
+    { k: 'Nouveauté', t: "Happy Feet 1 et 2", x: "Le petit manchot danseur arrive sur HBO Max le 16 janvier" },
+    { k: 'Vidéos', t: "Le grand reset de janvier", x: "La tendance d'après les fêtes : on range, on trie et on repart léger" },
+    { k: 'Info', t: "Nouveaux exercices, histoires et coloriages", x: "Cette semaine : 39 nouveaux exercices d'école, 60 nouvelles questions de culture G, 2 coloriages (« La couronne des rois » et « Le rouge-gorge sur la branche »), 2 nouvelles histoires (« La moufle rouge d'Ayo » et « Le guide de Jade ») et 5 nouvelles blagues pour les adultes." },
+    { k: 'Adulte', t: "The Pitt, saison 3", x: "Le retour de la série d'urgences la plus réaliste, sur HBO Max le 8 janvier" },
+    { k: 'Adulte', t: "Papa ou maman", x: "Le duo Laurent Lafitte et Marina Foïs, film et suite sur HBO Max le 21 janvier" }
   ]
 };

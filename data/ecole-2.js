@@ -20,7 +20,8 @@ Object.assign(window.ECOLE, {
     "Quel est le passé composé de « ils descendent l'escalier » ?|ils ont descendu l'escalier;ils sont descendus l'escalier;ils ont descendus l'escalier|Avec un COD, descendre se conjugue avec avoir.",
     "Quelle est la nature du mot « rapidement » ?|Un adverbe;Un adjectif;Un verbe|Beaucoup de mots en -ment formés à partir d'un adjectif sont des adverbes.",
     "Quel est le sujet dans « Au loin brillent les étoiles » ?|les étoiles;au loin;brillent|Le sujet est placé après le verbe. Qui est-ce qui brille ? Les étoiles.",
-    "À quel temps est le verbe dans « il marcha longtemps » ?|Le passé simple;L'imparfait;Le futur|Marcha est le passé simple de marcher. À l'imparfait, on dirait il marchait."
+    "À quel temps est le verbe dans « il marcha longtemps » ?|Le passé simple;L'imparfait;Le futur|Marcha est le passé simple de marcher. À l'imparfait, on dirait il marchait.",
+    "Quel est le passé simple de « ils font » ?|ils firent;ils faisirent;ils fondirent|Faire au passé simple : je fis, il fit, nous fîmes, ils firent."
   ],
   ma: [
     "Quelle est la somme des angles d'un triangle ?|180°;360°;90°|Dans tout triangle, les trois angles font 180°.",
@@ -35,7 +36,8 @@ Object.assign(window.ECOLE, {
     "Combien font 3/4 de 20 ?|15;12;5|On divise 20 par 4 (cela fait 5), puis on multiplie par 3 : 15.",
     "Quel est le périmètre d'un rectangle de 6 cm sur 4 cm ?|20 cm;24 cm;10 cm|Périmètre du rectangle = (longueur + largeur) × 2 = (6 + 4) × 2 = 20 cm.",
     "Combien font 3,2 × 10 ?|32;3,20;320|Multiplier par 10, c'est décaler chaque chiffre d'un rang vers la gauche : 3,2 devient 32.",
-    "Combien valent les 2/3 de 30 ?|20;10;15|30 divisé par 3 = 10, puis 10 × 2 = 20."
+    "Combien valent les 2/3 de 30 ?|20;10;15|30 divisé par 3 = 10, puis 10 × 2 = 20.",
+    "Quelle est l'aire d'un rectangle de 7 cm sur 3 cm ?|21 cm²;20 cm²;10 cm²|Aire = longueur × largeur = 7 × 3 = 21 cm². 20 cm, c'est son périmètre."
   ],
   sci: [
     "Quelle est l'unité de base du vivant ?|La cellule;L'atome;L'organe|Tous les êtres vivants sont faits de cellules.",
@@ -49,6 +51,7 @@ Object.assign(window.ECOLE, {
     "Les êtres vivants sont classés selon…|les caractères qu'ils partagent;leur couleur;leur taille|On regroupe ceux qui ont des attributs communs (vertèbres, poils…).",
     "Quel est le rôle des racines ?|Puiser l'eau et les sels minéraux;Faire des fleurs;Capter la lumière|Les racines fixent la plante et puisent l'eau.",
     "Comment appelle-t-on un animal qui mange des végétaux et des animaux ?|Un omnivore;Un herbivore;Un carnivore|L'omnivore a un régime varié, comme le sanglier ou l'être humain.",
+    "Comment s'appelle le passage de l'état solide à l'état liquide ?|La fusion;La solidification;La condensation|Quand la glace fond et devient de l'eau liquide, c'est la fusion."
   ],
   hg: [
     "Dans quelle région du monde sont apparues les premières écritures ?|En Mésopotamie;En Amérique;En Australie|Vers 3300 avant J.-C., en Mésopotamie (l'Irak actuel).",
@@ -138,7 +141,8 @@ Object.assign(window.ECOLE, {
     "Qu'est-ce que la transition énergétique ?|Passer à des énergies moins polluantes;Augmenter le pétrole;Fermer les écoles|Elle vise à réduire les énergies fossiles.",
     "Quel empire avait pour capitale Constantinople ?|L'Empire byzantin;L'Empire romain d'Occident;L'Empire aztèque|Constantinople est l'actuelle Istanbul.",
     "Quel roi de France signe l'édit de Nantes en 1598 ?|Henri IV;Louis XIV;François Ier|L'édit de Nantes accorde aux protestants la liberté de culte, avec des limites.",
-    "Quel savant italien a observé les lunes de Jupiter avec une lunette vers 1610 ?|Galilée;Newton;Pasteur|Galilée a tourné sa lunette vers le ciel et découvert quatre lunes autour de Jupiter."
+    "Quel savant italien a observé les lunes de Jupiter avec une lunette vers 1610 ?|Galilée;Newton;Pasteur|Galilée a tourné sa lunette vers le ciel et découvert quatre lunes autour de Jupiter.",
+    "Quel roi de France a lancé la construction du château de Chambord en 1519 ?|François Ier;Louis XIV;Henri IV|Chambord est l'un des grands châteaux de la Renaissance, voulu par François Ier."
   ],
   en: [
     "Complète : Yesterday, she ___ to the cinema.|went;goes;go|Prétérit de go : went.",
@@ -151,6 +155,7 @@ Object.assign(window.ECOLE, {
     "Que veut dire « How much is it? » ?|Combien ça coûte ?;Combien y en a-t-il ?;Quelle heure est-il ?|How much = combien (prix).",
     "Complète : There aren't ___ apples left.|any;some;a|Dans une phrase négative : any.",
     "Que veut dire « He used to play rugby » ?|Il jouait au rugby autrefois;Il utilise le rugby;Il va jouer au rugby|Used to = une habitude passée.",
+    "What is the past tense of « swim » ?|swam;swimmed;swum|Swim est irrégulier : swim, swam, swum."
   ],
 },
 '4e': {
@@ -169,7 +174,8 @@ Object.assign(window.ECOLE, {
     "Accorde : « Les efforts qu'il a ……… » (fournir)|fournis;fourni;fournies|Le COD « qu' » (les efforts) est avant avoir : masculin pluriel.",
     "Qu'est-ce qu'un argument ?|Une idée qui soutient une thèse;Un personnage;Une rime|L'argument justifie une opinion, souvent avec un exemple.",
     "Conjugue « mourir » au passé composé avec « il ».|il est mort;il a mouru;il a mort|Mourir se conjugue avec être.",
-    "À quel mode est le verbe dans « Il faut que tu viennes » ?|Le subjonctif;L'indicatif;L'impératif|Après « il faut que », on emploie le subjonctif."
+    "À quel mode est le verbe dans « Il faut que tu viennes » ?|Le subjonctif;L'indicatif;L'impératif|Après « il faut que », on emploie le subjonctif.",
+    "Dans « Si j'avais le temps, je lirais », à quel temps est « je lirais » ?|Le conditionnel présent;Le futur simple;L'imparfait|Après « si » suivi de l'imparfait, on emploie le conditionnel présent."
   ],
   ma: [
     "Combien vaut (-4) × (-3) ?|12;-12;-7|Moins par moins donne plus.",
@@ -184,6 +190,7 @@ Object.assign(window.ECOLE, {
     "Combien vaut 10 puissance 0 ?|1;0;10|Tout nombre non nul à la puissance 0 vaut 1.",
     "Combien vaut 2³ ?|8;6;9|2³ = 2 × 2 × 2 = 8. Attention, ce n'est pas 2 × 3.",
     "Combien vaut 2 puissance 5 ?|32;10;25|2 puissance 5, c'est 2 × 2 × 2 × 2 × 2 = 32.",
+    "Quelle est l'écriture décimale de 10 puissance -2 ?|0,01;0,1;-100|10 puissance -2, c'est 1 divisé par 100, soit 0,01."
   ],
   sci: [
     "Quel est le symbole chimique de l'oxygène ?|O;Ox;Og|O pour oxygène, H pour hydrogène, C pour carbone.",
@@ -269,7 +276,8 @@ Object.assign(window.ECOLE, {
     "Que dit le principe de l'énergie ?|Elle ne se crée pas, elle se transforme;Elle disparaît;Elle est infinie|L'énergie se convertit d'une forme à une autre.",
     "Quelle couche de l'atmosphère filtre une partie des rayons ultraviolets du Soleil ?|La couche d'ozone;La croûte terrestre;Le noyau|La couche d'ozone, située dans la stratosphère, absorbe une grande partie des UV dangereux.",
     "Quelle force nous retient au sol ?|L'attraction de la Terre (le poids);La force magnétique;La force électrique|La Terre attire tous les objets vers son centre : c'est cette attraction qui nous donne un poids.",
-    "Dans quelle unité mesure-t-on la puissance électrique ?|Le watt;Le volt;L'ampère|La puissance se mesure en watts (W). Le volt mesure la tension et l'ampère l'intensité."
+    "Dans quelle unité mesure-t-on la puissance électrique ?|Le watt;Le volt;L'ampère|La puissance se mesure en watts (W). Le volt mesure la tension et l'ampère l'intensité.",
+    "Quelle force nous retient au sol ?|La gravitation;Le magnétisme;L'électricité statique|La Terre attire tous les objets vers son centre : c'est la gravitation, qui nous donne notre poids."
   ],
   hg: [
     "Que s'est-il passé le 11 novembre 1918 ?|L'armistice de la Première Guerre mondiale;Le début de la Seconde Guerre mondiale;La chute du mur de Berlin|Les combats s'arrêtent sur le front.",
@@ -283,7 +291,8 @@ Object.assign(window.ECOLE, {
     "Qu'est-ce que la laïcité ?|La séparation des religions et de l'État;L'interdiction des religions;Une religion d'État|Loi de 1905 : l'État est neutre, chacun croit ou ne croit pas.",
     "Combien d'États membres compte l'ONU ?|193;27;50|L'ONU a été créée en 1945.",
     "En quelle année est signé le traité de Rome qui crée la Communauté économique européenne ?|1957;1945;1992|En 1957, six pays dont la France signent le traité de Rome.",
-    "En quelle année la Ve République a-t-elle été fondée ?|1958;1946;1968|La Constitution de la Ve République date du 4 octobre 1958, à l'initiative du général de Gaulle."
+    "En quelle année la Ve République a-t-elle été fondée ?|1958;1946;1968|La Constitution de la Ve République date du 4 octobre 1958, à l'initiative du général de Gaulle.",
+    "Qui a été le premier président de la Ve République ?|Charles de Gaulle;Georges Pompidou;François Mitterrand|Charles de Gaulle a été président de 1959 à 1969."
   ],
   en: [
     "Complète : If I were rich, I ___ travel the world.|would;will;am|Condition imaginaire : if + prétérit, would + verbe.",
